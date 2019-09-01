@@ -1,0 +1,28 @@
+# Troubleshooting with adding game server
+## Choosing game type
+* For **Killing Floor 2** - Source ( Half-Life 2 )
+* For **Unturned** - Source ( Half-Life 2 )
+* For **Rust** - Source ( Half-Life 2 )
+## My server won't working!!
+Before you say that LGSL isn't works:
+1. Make sure you're entered right connection port and query port.
+1. Make sure your server is working now and also server's ports is opened.
+1. For some servers uses slightly different query port than connection port. Try to enter query port as "**connection port + 1**". For example: Connection port 27015, so you trying to enter Query port 27016. That often meets with Killing floor, Unturned and some other servers.
+
+# Changing visuals
+## How do I change style?
+Go to **lgsl_config.php**
+Find _**$lgsl_config['style'] = "breeze_style.css";**_ and replace at _**$lgsl_config['style'] = "darken_style.css";**_ for example.
+
+You can find styles at **/lgsl_files/styles/** folder.
+## How do I change language?
+Go to **lgsl_config.php**
+Find _****include("languages/english.php");****_ at very end of file and replace at _**include("languages/russian.php");**_ for example.
+
+You can find styles at **/lgsl_files/languages/** folder.
+
+Can't find your language? Contribute us your own translation!
+## How can I make my own style?
+You need to know CSS3 or so. Make file ***your_file_name*.css** at **/lgsl_files/styles/** folder. Change style in **lgsl_config.php** and now you have your own custom style of LGSL!
+## How can I help with .. ?
+Any your changes you can suggest to Issues page.
