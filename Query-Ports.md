@@ -1,4 +1,4 @@
-# Usual Query Ports
+# Specific Query Ports
 ## DayZ SA
 Join Port	 - 	Query Port
 * 2302	 - 	27016
