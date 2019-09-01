@@ -3,6 +3,7 @@
 * For **Killing Floor 2** - Source ( Half-Life 2 )
 * For **Unturned** - Source ( Half-Life 2 )
 * For **Rust** - Source ( Half-Life 2 )
+* For **7 Days To Die** - Source ( Half-Life 2 )
 ## My server won't working!!
 Before you say that LGSL isn't works:
 1. Make sure you're entered right connection port and query port.
