@@ -7,6 +7,7 @@
 * For **DayZ Standalone** - Source ( Half-Life 2 ) or Arma 3
 ## My server won't working!!
 Before you say that LGSL isn't works:
+1. Make sure your web hosting has open ports and allow to sending requests to game servers.
 1. Make sure you're entered right connection port and query port.
 1. Make sure your server is working now and also server's ports is opened.
 1. For some servers uses slightly different query port than connection port. Try to enter query port as "**connection port + 1**". For example: Connection port 27015, so you trying to enter Query port 27016. That often meets with Killing floor, Unturned and some other servers.
