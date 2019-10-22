@@ -1,5 +1,6 @@
 # Troubleshooting with adding game server
 ## Choosing game type
+* For **Counter-Strike 1.6** - Half-Life or Half-Life WON
 * For **Counter-Strike: Global Offensive** - Source ( Half-Life 2 )
 * For **Garry's Mod** - Source ( Half-Life 2 )
 * For **Killing Floor 2** - Source ( Half-Life 2 )
