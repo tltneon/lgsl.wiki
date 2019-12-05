@@ -25,7 +25,7 @@ You can find styles at **[/lgsl_files/styles/](https://github.com/tltneon/lgsl/t
 Go to **lgsl_config.php**
 Find _****include("languages/english.php");****_ at very end of file and replace at _**include("languages/russian.php");**_ for example.
 
-You can find styles at **[/lgsl_files/languages/](https://github.com/tltneon/lgsl/tree/master/lgsl/lgsl_files/languages)** folder.
+You can find languages at **[/lgsl_files/languages/](https://github.com/tltneon/lgsl/tree/master/lgsl/lgsl_files/languages)** folder.
 
 Can't find your language? Contribute us your own translation!
 ## How can I make my own style?
