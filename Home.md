@@ -17,18 +17,22 @@ Before you say that LGSL isn't works:
 
 # Changing visuals
 ## How do I change style?
-Go to **lgsl_config.php**
-Find _**$lgsl_config['style'] = "breeze_style.css";**_ and replace at _**$lgsl_config['style'] = "darken_style.css";**_ for example.
+* Go to **lgsl_config.php**
+* Find _**$lgsl_config['style'] = "breeze_style.css";**_ and replace at _**$lgsl_config['style'] = "darken_style.css";**_ for example.
 
 You can find styles at **[/lgsl_files/styles/](https://github.com/tltneon/lgsl/tree/master/lgsl/lgsl_files/styles)** folder.
+
 ## How do I change language?
-Go to **lgsl_config.php**
-Find _****include("languages/english.php");****_ at very end of file and replace at _**include("languages/russian.php");**_ for example.
+* Go to **lgsl_config.php**
+* Find _****include("languages/english.php");****_ at very end of file and replace at _**include("languages/russian.php");**_ for example.
 
 You can find languages at **[/lgsl_files/languages/](https://github.com/tltneon/lgsl/tree/master/lgsl/lgsl_files/languages)** folder.
 
 Can't find your language? Contribute us your own translation!
 ## How can I make my own style?
-You need to know CSS3 or so. Make file ***your_file_name*.css** at **/lgsl_files/styles/** folder. Change style in **lgsl_config.php** and now you have your own custom style of LGSL!
+You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** or so.
+
+* Make file ***your_file_name*.css** at **/lgsl_files/styles/** folder.
+* Change style in **lgsl_config.php** and now you have your own custom style of LGSL!
 ## How can I help with .. ?
-Any your changes you can suggest to Issues page.
+Any your changes you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page.
