@@ -1,13 +1,15 @@
 # Troubleshooting with adding game server
 ## Choosing game type
-* For **Counter-Strike 1.6** - Half-Life or Half-Life WON
-* For **Counter-Strike: Global Offensive** - Source ( Half-Life 2 )
-* For **Garry's Mod** - Source ( Half-Life 2 )
-* For **Killing Floor 2** - Source ( Half-Life 2 )
-* For **Unturned** - Source ( Half-Life 2 )
-* For **Rust** - Source ( Half-Life 2 )
-* For **7 Days To Die** - Source ( Half-Life 2 )
-* For **DayZ Standalone** - Source ( Half-Life 2 ) or Arma 3
+* For **7 Days To Die** - Source Protocol ( Half-Life 2, etc. )
+* For **Ark Survival Envolved** - Source Protocol ( Half-Life 2, etc. )
+* For **Counter-Strike 1.6** - Half-Life - Steam Protocol
+* For **Counter-Strike: Global Offensive** - Source Protocol ( Half-Life 2, etc. )
+* For **DayZ Standalone** - Source Protocol ( Half-Life 2, etc. ) or Arma 3
+* For **Garry's Mod** - Source Protocol ( Half-Life 2, etc. )
+* For **Killing Floor 2** - Source Protocol ( Half-Life 2, etc. )
+* For **Rust** - Source Protocol ( Half-Life 2, etc. )
+* For **Space Engineers** - Source Protocol ( Half-Life 2, etc. )
+* For **Unturned** - Source Protocol ( Half-Life 2, etc. )
 ## My server won't working!!
 Before you say that LGSL isn't works:
 1. Make sure your web hosting has open ports and allow to sending requests to game servers.
