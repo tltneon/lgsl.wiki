@@ -1,4 +1,10 @@
 # Troubleshooting with adding game server
+## How to install LGSL?
+[Guide: How to install](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
+## How to go to Admin panel?
+There are two ways you can enter the Admin panel: _(Note that you need to install LGSL first)_
+1. Just typing http://*your_website*/lgsl_folder/admin.php
+2. Clicking on the top right corner of the page. Cheers, you just found a hidden link, ha-ha.
 ## Choosing game type
 * For **7 Days To Die** - Source Protocol ( Half-Life 2, etc. )
 * For **Ark Survival Envolved** - Source Protocol ( Half-Life 2, etc. )
