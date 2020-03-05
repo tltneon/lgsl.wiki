@@ -13,6 +13,7 @@ There are two ways you can enter the Admin panel: _(Note that you need to instal
 * For **DayZ Standalone** - Source Protocol ( Half-Life 2, etc. ) or Arma 3
 * For **Garry's Mod** - Source Protocol ( Half-Life 2, etc. )
 * For **Killing Floor 2** - Source Protocol ( Half-Life 2, etc. )
+* For **Project Zomboid** - Source Protocol ( Half-Life 2, etc. )
 * For **Rust** - Source Protocol ( Half-Life 2, etc. )
 * For **Space Engineers** - Source Protocol ( Half-Life 2, etc. )
 * For **Unturned** - Source Protocol ( Half-Life 2, etc. )
