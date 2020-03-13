@@ -28,3 +28,5 @@ Currently available styles:
  ![lgsl Server List on mobile device](https://i.imgur.com/wOvyZHV.png)
 
 ## Classic Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl3/index.php)
+## Material Design Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl6/index.php)
+## Disc FF Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl7/index.php)
