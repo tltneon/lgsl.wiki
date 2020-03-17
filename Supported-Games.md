@@ -1,114 +1,127 @@
-<pre>
-"source"        => "7 Days To Die",
-"aarmy"         => "Americas Army",
-"aarmy3"        => "Americas Army 3",
-"arcasimracing" => "Arca Sim Racing",
-"arma"          => "ArmA: Armed Assault",
-"arma2"         => "ArmA 2",
-"arma3"         => "ArmA 3",
-"avp2"          => "Aliens VS. Predator 2",
-"avp2010"       => "Aliens VS. Predator ( 2010 By Rebellion )",
-"bfbc2"         => "Battlefield Bad Company 2",
-"bfvietnam"     => "Battlefield Vietnam",
-"bf1942"        => "Battlefield 1942",
-"bf2"           => "Battlefield 2",
-"bf3"           => "Battlefield 3",
-"bf4"           => "Battlefield 4",
-"bf2142"        => "Battlefield 2142",
-"callofduty"    => "Call Of Duty",
-"callofdutyuo"  => "Call Of Duty: United Offensive",
-"callofdutywaw" => "Call Of Duty: World at War",
-"callofduty2"   => "Call Of Duty 2",
-"callofduty4"   => "Call Of Duty 4",
-"cncrenegade"   => "Command and Conquer: Renegade",
-"crysis"        => "Crysis",
-"crysiswars"    => "Crysis Wars",
-"halflifewon"   => "Counter-Strike 1.6",
-"cs2d"          => "Counter-Strike 2D",
-"source"        => "Counter-Strike: Global Offensive",
-"cube"          => "Cube Engine",
-"arma3"         => "DayZ Standalone",
-"doomskulltag"  => "Doom - Skulltag",
-"doomzdaemon"   => "Doom - ZDaemon",
-"doom3"         => "Doom 3",
-"dh2005"        => "Deer Hunter 2005",
-"quakewars"     => "Enemy Territory: Quake Wars",
-"farcry"        => "Far Cry",
-"fear"          => "F.E.A.R.",
-"flashpoint"    => "Operation Flashpoint",
-"freelancer"    => "Freelancer",
-"frontlines"    => "Frontlines: Fuel Of War",
-"f1c9902"       => "F1 Challenge 99-02",
-"source"        => "Garry's Mod",
-"gamespy1"      => "Generic GameSpy 1",
-"ghostrecon"    => "Ghost Recon",
-"graw"          => "Ghost Recon: Advanced Warfighter",
-"graw2"         => "Ghost Recon: Advanced Warfighter 2",
-"gtr2"          => "GTR 2",
-"had2"          => "Hidden and Dangerous 2",
-"halflife"      => "Half-Life",
-"halo"          => "Halo",
-"il2"           => "IL-2 Sturmovik",
-"jediknight2"   => "JediKnight 2: Jedi Outcast",
-"jediknightja"  => "JediKnight: Jedi Academy",
-"killingfloor"  => "Killing Floor",
-"source"	=> "Killing Floor 2",
-"kingpin"       => "Kingpin: Life of Crime",
-"minecraft"     => "Minecraft", /* Supported partially */
-"mohaa"         => "Medal of Honor: Allied Assault",
-"mohaab"        => "Medal of Honor: Allied Assault Breakthrough",
-"mohaas"        => "Medal of Honor: Allied Assault Spearhead",
-"mohpa"         => "Medal of Honor: Pacific Assault",
-"mta"           => "Multi Theft Auto",
-"nascar2004"    => "Nascar Thunder 2004",
-"neverwinter"   => "NeverWinter Nights",
-"neverwinter2"  => "NeverWinter Nights 2",
-"nexuiz"        => "Nexuiz",
-"openttd"       => "Open Transport Tycoon Deluxe",
-"painkiller"    => "PainKiller",
-"plainsight"    => "Plain Sight",
-"prey"          => "Prey",
-"quake2"        => "Quake 2",
-"quake3"        => "Quake 3",
-"quake4"        => "Quake 4",
-"quakeworld"    => "Quake World",
-"ravenshield"   => "Raven Shield",
-"redorchestra"  => "Red Orchestra",
-"rfactor"       => "RFactor",
-"source"       	=> "Rust",
-"samp"          => "San Andreas Multiplayer",
-"savage"        => "Savage",
-"savage2"       => "Savage 2",
-"serioussam"    => "Serious Sam",
-"serioussam2"   => "Serious Sam 2",
-"shatteredh"    => "Shattered Horizon",
-"sof2"          => "Soldier of Fortune 2",
-"soldat"        => "Soldat",
-"source"        => "Source ( Half-Life 2 )",
-"stalker"       => "S.T.A.L.K.E.R.",
-"stalkercs"     => "S.T.A.L.K.E.R. Clear Sky",
-"startrekef"    => "StarTrek Elite-Force",
-"starwarsbf"    => "Star Wars: Battlefront",
-"starwarsbf2"   => "Star Wars: Battlefront 2",
-"starwarsrc"    => "Star Wars: Republic Commando",
-"swat4"         => "SWAT 4",
-"teeworlds"     => "Teeworlds",
-"tribes"        => "Tribes ( Starsiege )",
-"tribes2"       => "Tribes 2",
-"tribesv"       => "Tribes Vengeance",
-"ts"            => "Teamspeak",
-"ts3"           => "Teamspeak 3",
-"urbanterror"   => "UrbanTerror",
-"ut"            => "Unreal Tournament",
-"ut2003"        => "Unreal Tournament 2003",
-"ut2004"        => "Unreal Tournament 2004",
-"ut3"           => "Unreal Tournament 3",
-"source"        => "Unturned",
-"vcmp"          => "Vice City Multiplayer",
-"vietcong"      => "Vietcong",
-"vietcong2"     => "Vietcong 2",
-"warsow"        => "Warsow",
-"wolfet"        => "Wolfenstein: Enemy Territory",
-"wolfrtcw"      => "Wolfenstein: Return To Castle Wolfenstein",
-"wolf2009"      => "Wolfenstein ( 2009 By Raven )");
- </pre>
+* 7 Days To Die - **Source Protocol ( Half-Life 2, etc. )**
+* Aliens VS. Predator
+* Aliens VS. Predator 2
+* Americas Army
+* Americas Army 3
+* Arca Sim Racing
+* Ark Survival Envolved - **Source Protocol ( Half-Life 2, etc. )**
+* ArmA 2
+* ArmA 3
+* ArmA: Armed Assault
+* Battlefield 1942
+* Battlefield 2
+* Battlefield 2142
+* Battlefield 3
+* Battlefield 4
+* Battlefield Bad Company 2
+* Battlefield Vietnam
+* Call Of Duty
+* Call of Duty 2
+* Call Of Duty 2
+* Call Of Duty 4
+* Call of Duty 4	
+* Call Of Duty: United Offensive
+* Call Of Duty: World at War
+* Command and Conquer: Renegade
+* Counter Strike: Source
+* Counter-Strike 1.6
+* Counter-Strike 2D
+* Counter-Strike Condition Zero
+* Counter-Strike: Global Offensive - **Source Protocol ( Half-Life 2, etc. )**
+* Crysis
+* Crysis Wars
+* Cube Engine
+* DayZ Standalone - **Source Protocol ( Half-Life 2, etc. )**
+* Deer Hunter 2005
+* Doom - Skulltag
+* Doom - ZDaemon
+* Doom 3
+* Enemy Territory: Quake Wars
+* F.E.A.R.
+* F1 Challenge 99-02
+* Far Cry
+* Freelancer
+* Frontlines: Fuel Of War
+* Garry's Mod - **Source Protocol ( Half-Life 2, etc. )**
+* Generic GameSpy 1
+* Ghost Recon
+* Ghost Recon: Advanced Warfighter
+* Ghost Recon: Advanced Warfighter 2
+* GTR 2
+* Half Life 
+* Half-Life
+* Half-Life - Steam Protocol
+* Halo
+* Hidden and Dangerous 2
+* IL-2 Sturmovik
+* Insurgency - **Source Protocol ( Half-Life 2, etc. )**
+* Insurgency: Sandstorm - **Source Protocol ( Half-Life 2, etc. )**
+* JediKnight 2: Jedi Outcast
+* JediKnight: Jedi Academy
+* Killing Floor
+* Killing Floor 2 - **Source Protocol ( Half-Life 2, etc. )**
+* Kingpin: Life of Crime
+* Left 4 Dead	
+* Left 4 Dead 2
+* Medal of Honor: Allied Assault
+* Medal of Honor: Allied Assault Breakthrough
+* Medal of Honor: Allied Assault Spearhead
+* Medal of Honor: Pacific Assault
+* Minecraft
+* Multi Theft Auto
+* Nascar Thunder 2004
+* NeverWinter Nights
+* NeverWinter Nights 2
+* Nexuiz
+* Open Transport Tycoon Deluxe
+* Operation Flashpoint
+* PainKiller
+* Plain Sight
+* Prey
+* Project Zomboid - **Source Protocol ( Half-Life 2, etc. )**
+* Quake 2
+* Quake 3
+* Quake 4
+* Quake World
+* Raven Shield
+* Red Orchestra
+* RFactor
+* Rust - **Source Protocol ( Half-Life 2, etc. )**
+* S.T.A.L.K.E.R.
+* S.T.A.L.K.E.R. Clear Sky
+* San Andreas Multiplayer
+* Savage
+* Savage 2
+* Serious Sam
+* Serious Sam 2
+* Shattered Horizon
+* Soldat
+* Soldier of Fortune 2
+* Space Engineers - **Source Protocol ( Half-Life 2, etc. )**
+* Star Wars: Battlefront
+* Star Wars: Battlefront 2
+* Star Wars: Republic Commando
+* Starbound
+* StarTrek Elite-Force
+* SWAT 4
+* Team Fortress 2
+* Teamspeak
+* TeamSpeak 3
+* Teeworlds
+* Tribes ( Starsiege )
+* Tribes 2
+* Tribes Vengeance
+* Unreal Tournament
+* Unreal Tournament
+* Unreal Tournament 2003
+* Unreal Tournament 2004
+* Unreal Tournament 3
+* Unturned - **Source Protocol ( Half-Life 2, etc. )**
+* UrbanTerror
+* Vice City Multiplayer
+* Vietcong
+* Vietcong 2
+* Warsow
+* Wolfenstein
+* Wolfenstein: Enemy Territory
+* Wolfenstein: Return To Castle Wolfenstein
