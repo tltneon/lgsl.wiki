@@ -1,15 +1,15 @@
-# Troubleshooting with adding game server
 ## How to install LGSL?
-[Guide: How to install](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
+### [Guide: How to install LGSL](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
 ## How to upgrade LGSL?
 1. Download [stable version](https://github.com/tltneon/lgsl/releases) or [latest commit](https://github.com/tltneon/lgsl/archive/master.zip). _(*Note that commit can have any bugs)_
 2. Backup your LGSL.
 3. Extract new LGSL into your LGSL folder with replacing (**DO NOT replace lgsl_config.php**)
 4. If everything is good - now you have most latest version of LGSL.
 * In other cases just roll back to your backup version.
+# Troubleshooting with adding game server
 ## How to go to Admin panel?
 There are two ways you can enter the Admin panel: _(Note that you need to install LGSL first)_
-1. Just typing http://*your_website*/lgsl_folder/admin.php
+1. Just typing http://*your_website*/lgsl_folder/admin.php (For example: http://lgsl-demo.freesite.vip/lgsl6/admin.php)
 2. Clicking on the top right corner of the page. Cheers, you just found a hidden link, ha-ha.
 ## Choosing game type
 * For **7 Days To Die** - Source Protocol ( Half-Life 2, etc. )
@@ -35,19 +35,19 @@ Before you say that LGSL isn't works:
 * Go to **lgsl_config.php**
 * Find _**$lgsl_config['style'] = "breeze_style.css";**_ and replace at _**$lgsl_config['style'] = "darken_style.css";**_ for example.
 
-You can find styles at **[/lgsl_files/styles/](https://github.com/tltneon/lgsl/tree/master/lgsl/lgsl_files/styles)** folder.
+You can find styles at **[/lgsl_files/styles/](https://github.com/tltneon/lgsl/tree/master/lgsl_files/styles)** folder.
 
 ## How do I change language?
 * Go to **lgsl_config.php**
 * Find _****include("languages/english.php");****_ at very end of file and replace at _**include("languages/russian.php");**_ for example.
 
-You can find languages at **[/lgsl_files/languages/](https://github.com/tltneon/lgsl/tree/master/lgsl/lgsl_files/languages)** folder.
+You can find languages at **[/lgsl_files/languages/](https://github.com/tltneon/lgsl/tree/master/lgsl_files/languages)** folder.
 
-Can't find your language? Contribute us your own translation!
+Can't find your language? [Contribute](https://github.com/tltneon/lgsl/pulls) us your own translation! (_You can use Google Translator if you need_)
 ## How can I make my own style?
 You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** or so.
 
 * Make file ***your_file_name*.css** at **/lgsl_files/styles/** folder.
 * Change style in **lgsl_config.php** and now you have your own custom style of LGSL!
 ## How can I help with .. ?
-Any your changes you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page.
+Any your ideas you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page. Also you can fork LGSL repository and give a star. Thanks!
