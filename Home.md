@@ -1,6 +1,12 @@
 # Troubleshooting with adding game server
 ## How to install LGSL?
 [Guide: How to install](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
+## How to upgrade LGSL?
+1. Download [stable version](https://github.com/tltneon/lgsl/releases) or [latest commit](https://github.com/tltneon/lgsl/archive/master.zip). _(*Note that commit can have any bugs)_
+2. Backup your LGSL.
+3. Extract new LGSL into your LGSL folder with replacing (**DO NOT replace lgsl_config.php**)
+4. If everything is good - now you have most latest version of LGSL.
+* In other cases just roll back to your backup version.
 ## How to go to Admin panel?
 There are two ways you can enter the Admin panel: _(Note that you need to install LGSL first)_
 1. Just typing http://*your_website*/lgsl_folder/admin.php
