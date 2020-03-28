@@ -12,6 +12,7 @@
 ### Quake 3 Query port: `27960`
 ### Chivalry: Medieval Warfare Query port: `7778`
 ### ARK: Survival Evolved Query port: `27016`
+### Teamspeak 3 Query port: `10011`
 
 > And at the last, try connection port + 1.
 > For example: connection port - 27015 and query port - 27016.
