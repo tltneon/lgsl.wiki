@@ -51,3 +51,12 @@ You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** or
 * Change style in **lgsl_config.php** and now you have your own custom style of LGSL!
 ## How can I help with .. ?
 Any your ideas you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page. Also you can fork LGSL repository and give a star. Thanks!
+
+## How can I add map images?
+* All of map images stores at /lgsl_files/maps/
+* Images should be only **.png**, **.gif**, **.jpg**
+* Since LGSL v5.10.2 you can add images with various resolutions (but keep in mind that can affects on page loading speed) 
+
+For example, we have any CS:GO server with map de_dust2. So to add map image we need to look at game type, game name and map name. CS:GO has gametype "**source**", game name "**csgo**" and map name "**de_dust2**". After we get that we can upload map image called de_dust2.jpg into /lgsl_files/maps/**source**/**csgo**/ folder. If it isn't exists - just create! That's all! If you correctly made it default map image will be replaced with yours new.
+
+Most common images you can download from [here](https://www.dropbox.com/s/0zzbybp8cokngs6/lgsl_map_images_standard.zip?dl=0).
