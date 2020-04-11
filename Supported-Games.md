@@ -1,4 +1,7 @@
+Here is a list of supported games so far. Some gamemodes not included yet. If you see bold text on the right side that's query type you need to choose for that game.
+
 * 7 Days To Die - **Source Protocol ( Half-Life 2, etc. )**
+* Age of Chivalry - **Source Protocol ( Half-Life 2, etc. )**
 * Aliens VS. Predator
 * Aliens VS. Predator 2
 * Americas Army
@@ -6,6 +9,7 @@
 * Arca Sim Racing
 * Ark Survival Envolved - **Source Protocol ( Half-Life 2, etc. )**
 * ArmA 2
+* ArmA 2: DayZ Mod - **ArmA 2**
 * ArmA 3
 * ArmA: Armed Assault
 * Battlefield 1942
@@ -23,6 +27,7 @@
 * Call Of Duty: United Offensive
 * Call Of Duty: World at War
 * Command and Conquer: Renegade
+* Contagion - **Source Protocol ( Half-Life 2, etc. )**
 * Counter Strike: Source
 * Counter-Strike 1.6
 * Counter-Strike 2D
@@ -40,6 +45,7 @@
 * F.E.A.R.
 * F1 Challenge 99-02
 * Far Cry
+* Fistful of Frags - **Source Protocol ( Half-Life 2, etc. )**
 * Freelancer
 * Frontlines: Fuel Of War
 * Garry's Mod - **Source Protocol ( Half-Life 2, etc. )**
@@ -48,9 +54,8 @@
 * Ghost Recon: Advanced Warfighter
 * Ghost Recon: Advanced Warfighter 2
 * GTR 2
-* Half Life 
-* Half-Life
 * Half-Life - Steam Protocol
+* Half-Life - WON Protocol
 * Halo
 * Hidden and Dangerous 2
 * IL-2 Sturmovik
@@ -68,15 +73,19 @@
 * Medal of Honor: Allied Assault Spearhead
 * Medal of Honor: Pacific Assault
 * Minecraft
+* Mordhau - **Source Protocol ( Half-Life 2, etc. )**
 * Multi Theft Auto
 * Nascar Thunder 2004
 * NeverWinter Nights
 * NeverWinter Nights 2
 * Nexuiz
+* No More Room In Hell - **Source Protocol ( Half-Life 2, etc. )**
 * Open Transport Tycoon Deluxe
 * Operation Flashpoint
 * PainKiller
+* Pirates, Vikings and Knights II - **Source Protocol ( Half-Life 2, etc. )**
 * Plain Sight
+* Post Scriptum - **Source Protocol ( Half-Life 2, etc. )**
 * Prey
 * Project Zomboid - **Source Protocol ( Half-Life 2, etc. )**
 * Quake 2
@@ -92,7 +101,8 @@
 * San Andreas Multiplayer
 * Savage
 * Savage 2
-* Serious Sam
+* Serious Sam: The First Encounter
+* Serious Sam: The Second Encounter
 * Serious Sam 2
 * Shattered Horizon
 * Soldat
@@ -103,8 +113,9 @@
 * Star Wars: Republic Commando
 * Starbound
 * StarTrek Elite-Force
+* Sven Co-op - **Half-Life - Steam Protocol**
 * SWAT 4
-* Team Fortress 2
+* Team Fortress 2 - **Source Protocol ( Half-Life 2, etc. )**
 * Teamspeak
 * TeamSpeak 3
 * Teeworlds
@@ -125,3 +136,8 @@
 * Wolfenstein
 * Wolfenstein: Enemy Territory
 * Wolfenstein: Return To Castle Wolfenstein
+* Zombie Master 2 - **Source Protocol ( Half-Life 2, etc. )**
+* Zombie Panic! - **Half-Life - Steam Protocol**
+* Zombie Panic: Source - **Source Protocol ( Half-Life 2, etc. )**
+
+Still trouble? Try read [that](https://github.com/tltneon/lgsl/wiki/Query-Ports) article.
