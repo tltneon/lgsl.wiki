@@ -2,6 +2,7 @@
 * [How to upgrade](https://github.com/tltneon/lgsl/wiki#how-to-upgrade-lgsl)
 * [Changelog](https://github.com/tltneon/lgsl/wiki/Changelog)
 * [Supported games](https://github.com/tltneon/lgsl/wiki/Supported-Games)
+* [Feedback form](https://docs.google.com/forms/d/e/1FAIpQLScx9zlMNvjpR3xUE-OZSttdGRojmncMU037LOk-c9mYIFYBdQ/viewform?usp=sf_link)
 
 #### [Trouble with adding server](https://github.com/tltneon/lgsl/wiki/Query-Ports#if-any-of-this-numbers-doesnt-make-any-effect-be-sure)
 
