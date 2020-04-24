@@ -23,3 +23,4 @@
 1. Your webhost has open ports.
 1. Your webhost has enabled FSOCKOPEN extension.
 1. You choose right query protocol (game type).
+1. Your gameserver has open ports (UDP protocol).
