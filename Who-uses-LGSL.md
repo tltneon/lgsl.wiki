@@ -10,3 +10,4 @@
 * https://servers.avaloncs.group/
 * https://saika.lt/serveriai/
 * http://hd.cloudx.me/
+* http://anti.site.nfoservers.com/
