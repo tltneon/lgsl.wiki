@@ -11,3 +11,4 @@
 * https://saika.lt/serveriai/
 * http://hd.cloudx.me/
 * http://anti.site.nfoservers.com/
+* https://www.mdqservers.net/servidores/
