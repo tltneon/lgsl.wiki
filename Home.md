@@ -43,7 +43,9 @@ You can find styles at **[/lgsl_files/styles/](https://github.com/tltneon/lgsl/t
 
 You can find languages at **[/lgsl_files/languages/](https://github.com/tltneon/lgsl/tree/master/lgsl_files/languages)** folder.
 
-Can't find your language? [Contribute](https://github.com/tltneon/lgsl/pulls) us your translation with your native language! (_You can use [Google Translator](https://translate.google.com/) if you need_)
+Can't find your language? [Contribute](https://github.com/tltneon/lgsl/pulls) us your translation with your native language!
+
+(_You can use [Google Translate](https://translate.google.com/) if you need_)
 ## How can I make my own style?
 You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** or so.
 
