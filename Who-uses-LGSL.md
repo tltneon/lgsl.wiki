@@ -1,5 +1,6 @@
 #### There are list of sites who uses LGSL [and doesn't remove credentials <== thanks for that! :) ]
 
+* http://gamesector.eu/
 * http://srv2.love2play.ro/
 * http://uchan.pp.ua/blog/lgsl/
 * https://merric-gaming.co.uk/lgsl/
@@ -12,3 +13,4 @@
 * http://hd.cloudx.me/
 * http://anti.site.nfoservers.com/
 * https://www.mdqservers.net/servidores/
+* http://gamer4life.org/
