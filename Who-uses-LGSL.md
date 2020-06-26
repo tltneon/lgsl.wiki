@@ -12,5 +12,9 @@
 * https://saika.lt/serveriai/
 * http://hd.cloudx.me/
 * http://anti.site.nfoservers.com/
+* https://www.anti-clan.com/index.php
 * https://www.mdqservers.net/servidores/
 * http://gamer4life.org/
+* https://www.gubbkullen.se/lgsl/
+* https://www.fungameraltersheim.de/lgsl-master/
+* https://zero-game.ir/lgsl/index.php
