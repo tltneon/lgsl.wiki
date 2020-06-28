@@ -1,20 +1,21 @@
 #### There are list of sites who uses LGSL [and doesn't remove credentials <== thanks for that! :) ]
 
-* http://gamesector.eu/
-* http://srv2.love2play.ro/
-* http://uchan.pp.ua/blog/lgsl/
-* https://merric-gaming.co.uk/lgsl/
-* http://urt.dynu.com/LGSL/
-* http://www.bimmelbommel-clan.de/index.php/lgsl/index/index
-* https://lastremain.de/Serverlist/servers/
-* https://herni-archa.cz/lgsl/
-* https://servers.avaloncs.group/
-* https://saika.lt/serveriai/
-* http://hd.cloudx.me/
-* http://anti.site.nfoservers.com/
-* https://www.anti-clan.com/index.php
-* https://www.mdqservers.net/servidores/
-* http://gamer4life.org/
-* https://www.gubbkullen.se/lgsl/
-* https://www.fungameraltersheim.de/lgsl-master/
-* https://zero-game.ir/lgsl/index.php
+Website | Uses LGSL since version
+-|-
+http://gamesector.eu/ | v 5.9.4
+http://srv2.love2play.ro/ | v 5.9.6
+http://uchan.pp.ua/blog/lgsl/ | v 5.9.6
+https://merric-gaming.co.uk/lgsl/ | v 5.9.6
+http://urt.dynu.com/LGSL/ | v 5.9.6
+https://lastremain.de/Serverlist/servers/ | v 5.9.6
+https://herni-archa.cz/lgsl/ | v 5.9.6
+https://servers.avaloncs.group/ | v 5.10.0
+https://saika.lt/serveriai/ | v 5.10.0
+http://hd.cloudx.me/ | v 5.10.1
+http://anti.site.nfoservers.com/ | v 5.10.1
+https://www.anti-clan.com/index.php | v 5.10.1
+https://www.mdqservers.net/servidores/ | v 5.10.1
+http://gamer4life.org/ | v 5.10.2
+https://www.gubbkullen.se/lgsl/ | v 5.10.2
+https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
+https://zero-game.ir/lgsl/index.php | v 5.10.2
