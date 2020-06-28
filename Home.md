@@ -22,11 +22,22 @@
 3. Extract new LGSL into your LGSL folder with replacing (**DO NOT replace lgsl_config.php**)
 4. If everything is good - now you have most latest version of LGSL.
 * In other cases just roll back to your backup version.
-# Troubleshooting with adding game server
 ## How to go to Admin panel?
 There are two ways you can enter the Admin panel: _(Note that you need to install LGSL first)_
 1. Just typing http://*your_website*/lgsl_folder/admin.php (For example: http://lgsl-demo.freesite.vip/lgsl6/admin.php)
 2. Clicking on the top right corner of the page. Cheers, you just found a hidden link, ha-ha.
+## How to add servers to website's sidebar?
+1. Set zone option to 1 at servers you need to show (at admin panel)
+2. Add code to your website:
+```php
+<?php
+  $lgsl_zone_number = 1;
+  $output = "";
+  require "lgsl/lgsl_files/lgsl_zone.php"; // note: you need to check route to that file!
+  echo $output;
+?> 
+```
+# Troubleshooting with adding game server
 ## Choosing game type
 * For **7 Days To Die** - Source Protocol ( Half-Life 2, etc. )
 * For **Ark Survival Envolved** - Source Protocol ( Half-Life 2, etc. )
