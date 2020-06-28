@@ -1,5 +1,21 @@
-## How to install LGSL?
+# Hello and welcome to LGSL Wiki!
+### Visit for the first time? > Leave the Star and Fork LGSL Repo!
+[![GitHub followers](https://img.shields.io/github/followers/tltneon?style=for-the-badge)](https://github.com/tltneon?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/stargazers) [![GitHub forks](https://img.shields.io/github/forks/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/fork)
+### Requirements
+![PHP](https://img.shields.io/badge/PHP-5.4--7.4-brightgreen?style=for-the-badge&logo=php)
+![MySQL](https://img.shields.io/badge/MySQL-5.5.27--8.0.x-brightgreen?style=for-the-badge&logo=mysql) or
+![MariaDB](https://img.shields.io/badge/MariaDB-5.5--10.5.x-brightgreen?style=for-the-badge&logo=mariadb)
+
+
 ### [Guide: How to install LGSL](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
+### [Guide: Make custom style](https://github.com/tltneon/lgsl/wiki/How-to-Make-own-style)
+### [Help us: Translate LGSL](https://github.com/tltneon/lgsl/wiki#how-do-i-change-language)
+### [Leave the feedback](https://docs.google.com/forms/d/e/1FAIpQLScx9zlMNvjpR3xUE-OZSttdGRojmncMU037LOk-c9mYIFYBdQ/viewform)
+
+
+[![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/archive/master.zip)
+[![Packagist](https://img.shields.io/packagist/l/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/blob/master/LICENSE)
+
 ## How to upgrade LGSL?
 1. Download [stable version](https://github.com/tltneon/lgsl/releases) or [latest commit](https://github.com/tltneon/lgsl/archive/master.zip). _(*Note that commit can have any bugs)_
 2. Backup your LGSL.
