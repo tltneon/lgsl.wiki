@@ -45,6 +45,7 @@ Here is a list of supported games so far. Some gamemodes not included yet. If yo
 * F.E.A.R.
 * F1 Challenge 99-02
 * Far Cry
+* FiveM
 * Fistful of Frags - **Source Protocol ( Half-Life 2, etc. )**
 * Freelancer
 * Frontlines: Fuel Of War
@@ -92,6 +93,7 @@ Here is a list of supported games so far. Some gamemodes not included yet. If yo
 * Quake 3
 * Quake 4
 * Quake World
+* Rage:MP
 * Raven Shield
 * Red Orchestra
 * RFactor
@@ -132,6 +134,7 @@ Here is a list of supported games so far. Some gamemodes not included yet. If yo
 * Vice City Multiplayer
 * Vietcong
 * Vietcong 2
+* Warfork - **Source Protocol ( Half-Life 2, etc. )**
 * Warsow
 * Wolfenstein
 * Wolfenstein: Enemy Territory
