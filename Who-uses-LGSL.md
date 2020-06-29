@@ -19,3 +19,5 @@ http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
 https://zero-game.ir/lgsl/index.php | v 5.10.2
+http://synergy.tf/servers/ | v 5.10.2
+http://stats.oyunsen.com/ | v 5.10.2
