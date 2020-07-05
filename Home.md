@@ -70,6 +70,8 @@ You can find styles at **[/lgsl_files/styles/](https://github.com/tltneon/lgsl/t
 
 You can find languages at **[/lgsl_files/languages/](https://github.com/tltneon/lgsl/tree/master/lgsl_files/languages)** folder.
 
+And a few lines at file **[install.php](https://github.com/tltneon/lgsl/blob/master/install.php#L310)**
+
 Can't find your language? [Contribute](https://github.com/tltneon/lgsl/pulls) us your translation with your native language!
 
 (_You can use [Google Translate](https://translate.google.com/) if you need_)
