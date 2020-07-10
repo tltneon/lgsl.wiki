@@ -3,6 +3,7 @@
 Website | Uses LGSL since version
 -|-
 http://gamesector.eu/ | v 5.9.4
+http://gseu.info/ | v 5.9.4
 http://srv2.love2play.ro/ | v 5.9.6
 http://uchan.pp.ua/blog/lgsl/ | v 5.9.6
 https://merric-gaming.co.uk/lgsl/ | v 5.9.6
@@ -21,3 +22,4 @@ https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
 https://zero-game.ir/lgsl/index.php | v 5.10.2
 http://synergy.tf/servers/ | v 5.10.2
 http://stats.oyunsen.com/ | v 5.10.2
+http://persian-games.ir/serverlist.php | v 5.10.2
