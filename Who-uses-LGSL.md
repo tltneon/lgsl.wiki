@@ -23,3 +23,4 @@ https://zero-game.ir/lgsl/index.php | v 5.10.2
 http://synergy.tf/servers/ | v 5.10.2
 http://stats.oyunsen.com/ | v 5.10.2
 http://persian-games.ir/serverlist.php | v 5.10.2
+https://ternet.hu/lgsl/ | v 5.10.3
