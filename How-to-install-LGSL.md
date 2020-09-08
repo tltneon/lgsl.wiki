@@ -1,30 +1,33 @@
 **Note that your hosting have to be able to send queries to gameservers!**
 
 ### Preparation
-1. Setup mysql (or mariadb).
-2. Create database.
+1. Download and Setup prefered database: [MySQL](https://dev.mysql.com/downloads/mysql/) or [MariaDB](https://mariadb.org/download/).
+2. Create empty database. (for example: **lgsl**)
 
 ### Installation
-1. Download [latest](https://github.com/tltneon/lgsl/archive/master.zip) version of LGSL.
-2. Unzip on your website. For example to: //html/lgsl
-3. Open http://your_website_.com/lgsl/install.php
+1. Download [stable version](https://github.com/tltneon/lgsl/releases) or [latest commit](https://github.com/tltneon/lgsl/archive/master.zip).   of LGSL. _(*Note that commit can have any bugs)_
+2. Unzip on your website. (for example to: **//wwwroot/lgsl**)
 
-*There's should be something like:* 
-![Installation page](https://i.imgur.com/PDrlism.png)
+![](https://i.imgur.com/91fj3ve.png)
 
-4. Fill inputs with your mysql credentials (mysql server, mysql username, mysql password, database name)
-5. Choose LGSL table name and click on "Install tables".
-* * If everything goes right you shouldn't see any warning messages
+3. Open your LGSL (for example: **http://**_your.awesome.website.com_**/lgsl/**)
 
+![](https://i.imgur.com/xj0knDu.png)
+
+4. Go to **Installation page** and fill inputs with your database credentials (db server ip, db username, db password, database name)
+
+![](https://i.imgur.com/PCn9one.png)
+
+5. Choose LGSL table name and click on "**Create table**".
 6. Fill remaining inputs (lgsl admin name, password), choose LGSL style, language and other options.
-7. Click on "Generate config"
+7. Click on "**Generate config**"
 8. Copy entire text to **lgsl_files/lgsl_config.php** and save.
 9. !! **Delete install.php**
 
 ### Adding servers
-1. Go to http://your_website_.com/lgsl/admin.php
+1. Go to **http://**_your.awesome.website.com_**/lgsl/admin.php**
 2. Use your admin login and password.
-3. On the next page add IP and connection port, choose game type (protocol) and click on "Save - Clear cache"
+3. On the next page add IP and connection port, choose game type (protocol) and click on "**Save - Clear cache**"
 
 
 ***
