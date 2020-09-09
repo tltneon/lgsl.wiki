@@ -1,8 +1,22 @@
 **Note that your hosting have to be able to send queries to gameservers!**
 
 ### Preparation
-1. Download and Setup prefered database: [MySQL](https://dev.mysql.com/downloads/mysql/) or [MariaDB](https://mariadb.org/download/).
-2. Create empty database. (for example: **lgsl**)
+* Download and Setup WebServer ([NginX](https://nginx.org/en/download.html) or [Apache](http://httpd.apache.org/download.cgi))
+* Download and Setup PHP ([PHP](https://www.php.net/downloads))
+> Uncomment lines in **\php\php.ini**:
+>
+>`extension=bz2`
+>
+> `extension=curl`
+>
+> `extension=gd2`
+>
+> `extension=mysqli`
+
+* Download and Setup prefered database: [MySQL](https://dev.mysql.com/downloads/mysql/) or [MariaDB](https://mariadb.org/download/).
+> Create empty database (for example: **lgsl**)
+
+_Note: For easiest way you may use [WinNMP](https://sourceforge.net/projects/wtnmp/) or [XAMPP](https://www.apachefriends.org/download.html) or [AMMPS](http://www.ampps.com/downloads)_
 
 ### Installation
 1. Download [stable version](https://github.com/tltneon/lgsl/releases) or [latest commit](https://github.com/tltneon/lgsl/archive/master.zip).   of LGSL. _(*Note that commit can have any bugs)_
@@ -49,3 +63,22 @@
 >   `cache_time` TEXT          NOT NULL,\
 >   PRIMARY KEY (`id`)\
 > ) ENGINE=MyISAM CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+
+***
+
+## Troubleshooting
+### Fatal error: Uncaught Error: Call to undefined function mysqli_connect() in ***\html\lgsl\lgsl_files\lgsl_class.php:109
+To solve that problem you need to uncomment next line into **php.ini**:
+
+`;extension=mysqli`
+
+turn into:
+
+`extension=mysqli`
+
+_If it doesn't help you, you should find **php\ext** folder and set absolute path to mysqli lib like for example_
+
+`extension=C:\nginx\php\ext\php_mysqli.dll`
+### Unknown database 'lgsl'
+Your LGSL is not installed. First you need to create database and after it create a lgsl table. _Or you just have wrong configuration settings in config.php._
