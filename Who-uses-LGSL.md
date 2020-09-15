@@ -9,13 +9,13 @@ http://uchan.pp.ua/blog/lgsl/ | v 5.9.6
 https://merric-gaming.co.uk/lgsl/ | v 5.9.6
 http://urt.dynu.com/LGSL/ | v 5.9.6
 https://lastremain.de/Serverlist/servers/ | v 5.9.6
-https://herni-archa.cz/lgsl/ | v 5.9.6
 https://servers.avaloncs.group/ | v 5.10.0
 https://saika.lt/serveriai/ | v 5.10.0
 http://hd.cloudx.me/ | v 5.10.1
 http://anti.site.nfoservers.com/ | v 5.10.1
 https://www.anti-clan.com/index.php | v 5.10.1
 https://www.mdqservers.net/servidores/ | v 5.10.1
+https://orengames.ru/lgsl/ | v 5.10.1
 http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
@@ -23,4 +23,12 @@ https://zero-game.ir/lgsl/index.php | v 5.10.2
 http://synergy.tf/servers/ | v 5.10.2
 http://stats.oyunsen.com/ | v 5.10.2
 http://persian-games.ir/serverlist.php | v 5.10.2
+https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
+https://redsky-romania.ro | v 5.10.2
 https://ternet.hu/lgsl/ | v 5.10.3
+https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3
+https://servers.unleashed.one | v 5.10.3
+
+
+### Special thanks to:
+[@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
