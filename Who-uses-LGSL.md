@@ -16,6 +16,7 @@ http://anti.site.nfoservers.com/ | v 5.10.1
 https://www.anti-clan.com/index.php | v 5.10.1
 https://www.mdqservers.net/servidores/ | v 5.10.1
 https://orengames.ru/lgsl/ | v 5.10.1
+http://hesapdukkani.net/ | v 5.10.1
 http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
@@ -28,7 +29,7 @@ https://redsky-romania.ro | v 5.10.2
 https://ternet.hu/lgsl/ | v 5.10.3
 https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3
 https://servers.unleashed.one | v 5.10.3
-
+http://crosman-web.hu/index.php | v 5.10.3
 
 ### Special thanks to:
 [@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
