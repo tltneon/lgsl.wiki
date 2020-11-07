@@ -26,10 +26,12 @@ http://stats.oyunsen.com/ | v 5.10.2
 http://persian-games.ir/serverlist.php | v 5.10.2
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
 https://redsky-romania.ro | v 5.10.2
+http://serverslist.ir/ | v 5.10.2
 https://ternet.hu/lgsl/ | v 5.10.3
 https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3
 https://servers.unleashed.one | v 5.10.3
 http://crosman-web.hu/index.php | v 5.10.3
+http://list.a6.ae/ | v 5.10.3
 
 ### Special thanks to:
 [@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
