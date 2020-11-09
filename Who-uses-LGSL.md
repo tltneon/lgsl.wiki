@@ -17,6 +17,7 @@ https://www.anti-clan.com/index.php | v 5.10.1
 https://www.mdqservers.net/servidores/ | v 5.10.1
 https://orengames.ru/lgsl/ | v 5.10.1
 http://hesapdukkani.net/ | v 5.10.1
+https://orengames.ru/index.php/monitoring-3 | v 5.10.1
 http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
