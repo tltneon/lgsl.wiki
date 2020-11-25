@@ -33,6 +33,11 @@ https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3
 https://servers.unleashed.one | v 5.10.3
 http://crosman-web.hu/index.php | v 5.10.3
 http://list.a6.ae/ | v 5.10.3
+http://rustmafia.eu/LGSL/ | v 5.10.3
+https://www.recklessgaming.co.uk/lgsl/ | v 5.10.3
+https://synergy.tf/servers/ | v 5.10.3
+https://dixigame.com/servers/ | v 5.10.3
+http://teamagoo.uk/lgsl/ | v 5.10.3
 
 ### Special thanks to:
 [@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
