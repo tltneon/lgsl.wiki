@@ -1,3 +1,29 @@
+[![GitHub followers](https://img.shields.io/github/followers/tltneon?style=for-the-badge)](https://github.com/tltneon?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/fork)
+[![Packagist](https://img.shields.io/packagist/l/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/blob/master/LICENSE)
+
+## [Download releases](https://github.com/tltneon/lgsl/releases)
+
+#### v5.10.3
+- **LGSL now has update page**
+- **Added Rage:MP protocol**
+- **Added FiveM protocol**
+- **Added Discord protocol**
+- **Added few game icons**
+- **Improvements for installation page**
+- **Major changes for Wallpaper style**
+- **Better view on mobile devices**
+#### v5.10.2
+- **LGSL now with IMG Mod!**
+	- *Author playzone46@yandex.ru*
+- **Added Material Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl6/index.php)]
+- **Improvements to all styles**
+- **Better installation page with various settings**
+- **Rewrited main info table**
+- **Default icons now has bigger resolution**
+	- *Now you can use bigger map images*
+- **Added Wallpaper Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl8/index.php)]
 #### v5.10.1
 - **Menu in the top of page** (_also now you can enter the admin page thru the clicking on top right corner of the page_)
 - **Further adaptiveness to different resolutions**
