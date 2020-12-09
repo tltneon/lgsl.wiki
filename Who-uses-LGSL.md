@@ -4,7 +4,7 @@ Website | Uses LGSL since version
 -|-
 http://gamesector.eu/ | v 5.9.4
 http://gseu.info/ | v 5.9.4
-http://srv2.love2play.ro/ | v 5.9.6
+http://isti.ca/lgsl/ | v 5.9.6
 http://uchan.pp.ua/blog/lgsl/ | v 5.9.6
 https://merric-gaming.co.uk/lgsl/ | v 5.9.6
 http://urt.dynu.com/LGSL/ | v 5.9.6
