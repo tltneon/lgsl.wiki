@@ -29,3 +29,5 @@ There's all images and icons that no belongs to categories below:
 * icon_unknown.gif - Shows to games where is no icon
 * map_no_image.jpg - Any map with no map image
 * map_no_response.jpg - Image when server restarts or shutted down
+
+Also you can try custom resources from [here](https://mega.nz/folder/IxxFxSAQ#GvonnB4gWdIWH2CaLqvmgg).
