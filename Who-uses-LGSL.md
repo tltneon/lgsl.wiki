@@ -28,6 +28,7 @@ http://persian-games.ir/serverlist.php | v 5.10.2
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
 https://redsky-romania.ro | v 5.10.2
 http://serverslist.ir/ | v 5.10.2
+https://emptyspot.net/servidores/ | v 5.10.2
 https://ternet.hu/lgsl/ | v 5.10.3
 https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3
 https://servers.unleashed.one | v 5.10.3
@@ -38,6 +39,7 @@ https://www.recklessgaming.co.uk/lgsl/ | v 5.10.3
 https://synergy.tf/servers/ | v 5.10.3
 https://dixigame.com/servers/ | v 5.10.3
 http://teamagoo.uk/lgsl/ | v 5.10.3
+https://gamenice.sk/LGSL/ | v 5.10.3
 http://www.warfork.net | v 6.0.0
 http://ak47.ro/lgsl/ | v 6.0.0
 https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0
