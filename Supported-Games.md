@@ -65,6 +65,7 @@ Half-Life | Half-Life - WON Protocol | 27015
 Half-Life 2 Deathmatch | **Source Protocol ( Half-Life 2, etc. )** | 27015
 Halo | Halo | 
 Hidden and Dangerous 2 | Hidden and Dangerous 2 | 
+Hurtworld | **Source Protocol ( Half-Life 2, etc. )** |
 IL-2 Sturmovik | IL-2 Sturmovik | 
 Insurgency | **Source Protocol ( Half-Life 2, etc. )** | 
 Insurgency: Sandstorm | **Source Protocol ( Half-Life 2, etc. )** | 27015
