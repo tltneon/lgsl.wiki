@@ -38,6 +38,11 @@ https://www.recklessgaming.co.uk/lgsl/ | v 5.10.3
 https://synergy.tf/servers/ | v 5.10.3
 https://dixigame.com/servers/ | v 5.10.3
 http://teamagoo.uk/lgsl/ | v 5.10.3
+http://www.warfork.net | v 6.0.0
+http://ak47.ro/lgsl/ | v 6.0.0
+https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0
+https://anotherway.lt/index.php/servers/ | v 6.0.0
+http://bans.noaim.cloud/gs/ | v 6.0.0
 
 ### Special thanks to:
 [@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
