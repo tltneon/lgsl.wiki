@@ -114,9 +114,9 @@ Shattered Horizon | Shattered Horizon |
 Soldat | Soldat | 
 Soldier of Fortune 2 | Soldier of Fortune 2 | 
 Space Engineers | **Source Protocol ( Half-Life 2, etc. )** | 27016
-Star Wars: Battlefront |  | 
-Star Wars: Battlefront 2 |  | 
-Star Wars: Republic Commando |  | 
+Star Wars: Battlefront | Star Wars: Battlefront | 
+Star Wars: Battlefront 2 | Star Wars: Battlefront 2 | 
+Star Wars: Republic Commando | Star Wars: Republic Commando | 
 Starbound | Starbound | 
 StarTrek Elite-Force | StarTrek Elite-Force | 
 Sven Co-op | **Half-Life - Steam Protocol** | 27015
