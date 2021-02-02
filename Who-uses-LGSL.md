@@ -1,23 +1,27 @@
 #### There are list of sites who uses LGSL [and doesn't remove credentials <== thanks for that! :) ]
 
-Website | Uses LGSL since version
--|-
-http://gamesector.eu/ | v 5.9.4
-http://gseu.info/ | v 5.9.4
-http://isti.ca/lgsl/ | v 5.9.6
-http://uchan.pp.ua/blog/lgsl/ | v 5.9.6
-https://merric-gaming.co.uk/lgsl/ | v 5.9.6
-http://urt.dynu.com/LGSL/ | v 5.9.6
-https://lastremain.de/Serverlist/servers/ | v 5.9.6
-https://servers.avaloncs.group/ | v 5.10.0
-https://saika.lt/serveriai/ | v 5.10.0
-http://hd.cloudx.me/ | v 5.10.1
-http://anti.site.nfoservers.com/ | v 5.10.1
-https://www.anti-clan.com/index.php | v 5.10.1
-https://www.mdqservers.net/servidores/ | v 5.10.1
-https://orengames.ru/lgsl/ | v 5.10.1
-http://hesapdukkani.net/ | v 5.10.1
-https://orengames.ru/index.php/monitoring-3 | v 5.10.1
+### Special thanks to:
+[@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
+
+Website | From | Features
+-|-|-
+http://www.warfork.net | v 6.0.0
+http://ak47.ro/lgsl/ | v 6.0.0
+https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0
+https://anotherway.lt/index.php/servers/ | v 6.0.0 | LGSL as Wordpress page; custom style
+http://bans.noaim.cloud/gs/ | v 6.0.0
+||
+https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3 | LGSL as module for e107
+https://servers.unleashed.one | v 5.10.3
+http://crosman-web.hu/index.php | v 5.10.3
+http://list.a6.ae/ | v 5.10.3
+http://rustmafia.eu/LGSL/ | v 5.10.3
+https://www.recklessgaming.co.uk/lgsl/ | v 5.10.3
+https://synergy.tf/servers/ | v 5.10.3
+https://dixigame.com/servers/ | v 5.10.3
+http://teamagoo.uk/lgsl/ | v 5.10.3
+https://gamenice.sk/LGSL/ | v 5.10.3 | LGSL as module for e107
+||
 http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
@@ -29,22 +33,24 @@ https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
 https://redsky-romania.ro | v 5.10.2
 http://serverslist.ir/ | v 5.10.2
 https://emptyspot.net/servidores/ | v 5.10.2
-https://ternet.hu/lgsl/ | v 5.10.3
-https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3
-https://servers.unleashed.one | v 5.10.3
-http://crosman-web.hu/index.php | v 5.10.3
-http://list.a6.ae/ | v 5.10.3
-http://rustmafia.eu/LGSL/ | v 5.10.3
-https://www.recklessgaming.co.uk/lgsl/ | v 5.10.3
-https://synergy.tf/servers/ | v 5.10.3
-https://dixigame.com/servers/ | v 5.10.3
-http://teamagoo.uk/lgsl/ | v 5.10.3
-https://gamenice.sk/LGSL/ | v 5.10.3
-http://www.warfork.net | v 6.0.0
-http://ak47.ro/lgsl/ | v 6.0.0
-https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0
-https://anotherway.lt/index.php/servers/ | v 6.0.0
-http://bans.noaim.cloud/gs/ | v 6.0.0
+||
+http://hd.cloudx.me/ | v 5.10.1
+http://anti.site.nfoservers.com/ | v 5.10.1
+https://www.anti-clan.com/index.php | v 5.10.1 | LGSL as module for Nuke Evolution
+https://www.mdqservers.net/servidores/ | v 5.10.1
+https://orengames.ru/lgsl/ | v 5.10.1
+http://hesapdukkani.net/ | v 5.10.1
+||
+https://servers.avaloncs.group/ | v 5.10.0
+https://saika.lt/serveriai/ | v 5.10.0
+||
+http://isti.ca/lgsl/ | v 5.9.6
+http://uchan.pp.ua/blog/lgsl/ | v 5.9.6
+http://urt.dynu.com/LGSL/ | v 5.9.6
+https://lastremain.de/Serverlist/servers/ | v 5.9.6
+||
+http://gseu.info/ | v 5.9.4
+||
+||
 
-### Special thanks to:
-[@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
+_Sites who removed credits (not shutted down) was dropped from that list_
