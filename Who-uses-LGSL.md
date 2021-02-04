@@ -5,6 +5,7 @@
 
 Website | From | Features
 -|-|-
+https://llgboost.ro/ | v 6.0.0
 http://www.warfork.net | v 6.0.0
 http://ak47.ro/lgsl/ | v 6.0.0
 https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0
