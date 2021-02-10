@@ -21,6 +21,7 @@ Battlefield 3 | Battlefield 3 |
 Battlefield 4 | Battlefield 4 | 
 Battlefield Bad Company 2 | Battlefield Bad Company 2 | 
 Battlefield Vietnam | Battlefield Vietnam | 
+Black Mesa | **Source Protocol ( Half-Life 2, etc. )** |
 Call Of Duty | Call Of Duty | 
 Call of Duty 2 | Call of Duty 2 | 
 Call Of Duty 4 | Call Of Duty 4 | 
@@ -44,6 +45,7 @@ Doom | Doom - Skulltag |
 Doom | Doom - ZDaemon | 
 Doom 3 | Doom 3 | 
 Enemy Territory: Quake Wars | Enemy Territory: Quake Wars | 
+Exterminatus | **Source Protocol ( Half-Life 2, etc. )**
 F.E.A.R. | F.E.A.R. | 
 F1 Challenge 99-02 | F1 Challenge 99-02 | 
 Far Cry | Far Cry | 
@@ -83,6 +85,7 @@ Medal of Honor: Pacific Assault | Medal of Honor: Pacific Assault |
 Minecraft | Minecraft | 25565
 Mordhau | **Source Protocol ( Half-Life 2, etc. )** | 27015
 Nascar Thunder 2004 | Nascar Thunder 2004 | 
+NeoTokyo | **Source Protocol ( Half-Life 2, etc. )**
 NeverWinter Nights | NeverWinter Nights | 
 NeverWinter Nights 2 | NeverWinter Nights 2 | 
 Nexuiz | Nexuiz | 
@@ -110,6 +113,9 @@ Savage 2 | Savage 2 |
 Serious Sam: The First Encounter | Serious Sam: The First Encounter | 
 Serious Sam: The Second Encounter | Serious Sam: The Second Encounter | 
 Serious Sam 2 | Serious Sam 2 | 
+Serious Sam: The First Encounter HD | **Source Protocol ( Half-Life 2, etc. )** | 
+Serious Sam: The Second Encounter HD | **Source Protocol ( Half-Life 2, etc. )** | 
+Serious Sam 3 | **Source Protocol ( Half-Life 2, etc. )** | 
 Shattered Horizon | Shattered Horizon | 
 Soldat | Soldat | 
 Soldier of Fortune 2 | Soldier of Fortune 2 | 
@@ -121,6 +127,7 @@ Starbound | Starbound |
 StarTrek Elite-Force | StarTrek Elite-Force | 
 Sven Co-op | **Half-Life - Steam Protocol** | 27015
 SWAT 4 | SWAT 4 | 
+Synergy | **Source Protocol ( Half-Life 2, etc. )**
 Team Fortress Classic | **Half-Life - Steam Protocol** | 27015
 Team Fortress 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015
 Teamspeak | Teamspeak | 
