@@ -19,14 +19,12 @@ http://crosman-web.hu/index.php | v 5.10.3
 http://list.a6.ae/ | v 5.10.3
 http://rustmafia.eu/LGSL/ | v 5.10.3
 https://www.recklessgaming.co.uk/lgsl/ | v 5.10.3
-https://synergy.tf/servers/ | v 5.10.3
 https://dixigame.com/servers/ | v 5.10.3
 http://teamagoo.uk/lgsl/ | v 5.10.3
 https://gamenice.sk/LGSL/ | v 5.10.3 | LGSL as module for e107
 ||
 http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
-https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
 https://zero-game.ir/lgsl/index.php | v 5.10.2
 http://synergy.tf/servers/ | v 5.10.2
 http://stats.oyunsen.com/ | v 5.10.2
