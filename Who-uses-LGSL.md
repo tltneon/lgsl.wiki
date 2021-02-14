@@ -12,6 +12,7 @@ http://ak47.ro/lgsl/ | v 6.0.0
 https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0
 https://anotherway.lt/index.php/servers/ | v 6.0.0 | LGSL as Wordpress page; custom style
 http://bans.noaim.cloud/gs/ | v 6.0.0
+https://valek.net.ru/stats/ | v 6.0.0
 ||
 https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3 | LGSL as module for e107
 https://servers.unleashed.one | v 5.10.3
@@ -22,6 +23,7 @@ https://www.recklessgaming.co.uk/lgsl/ | v 5.10.3
 https://dixigame.com/servers/ | v 5.10.3
 http://teamagoo.uk/lgsl/ | v 5.10.3
 https://gamenice.sk/LGSL/ | v 5.10.3 | LGSL as module for e107
+http://anarchist-fortress.com/servers/ | v 5.10.3
 ||
 http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
