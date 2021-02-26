@@ -6,6 +6,7 @@
 Website | From | Features
 -|-|-
 https://surfcommunity.eu/websites/new/dashboard-servers.php | v 6.0.0 | Custom Style
+https://www.cozworld.com/lgsl-master/ | v 6.0.0
 https://llgboost.ro/ | v 6.0.0
 http://www.warfork.net | v 6.0.0
 http://ak47.ro/lgsl/ | v 6.0.0
