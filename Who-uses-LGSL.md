@@ -5,6 +5,11 @@
 
 Website | From | Features
 -|-|-
+https://www.w00tgames.de/gameserver/ | v 6.0.1 | Custom Style; Integrated as Iframe
+https://h-townmadness.com/forum2/cpms_index.php?pageid=Servers | v 6.0.1 | Integrated as Iframe
+https://cshub.ru | v 6.0.1 | Integrated as Iframe
+http://www.fkgaming.xyz | v 6.0.1
+||
 https://surfcommunity.eu/websites/new/dashboard-servers.php | v 6.0.0 | Custom Style
 https://www.cozworld.com/lgsl-master/ | v 6.0.0
 https://llgboost.ro/ | v 6.0.0
