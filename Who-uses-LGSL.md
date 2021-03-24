@@ -5,6 +5,11 @@
 
 Website | From | Features
 -|-|-
+http://hrajto.eu/servers/ | v 6.0.1 | Custom Style
+http://inferno-hosting.com | v 6.0.1 | 
+https://serveri.dajkaiekipa.com | v 6.0.1 | 
+http://dajka.srbijasajt.com | v 6.0.1 | 
+https://www.noobfrag.co.uk/index.php?/lgsl/ | v 6.0.1 | Custom Style; Integrated as Iframe
 https://www.w00tgames.de/gameserver/ | v 6.0.1 | Custom Style; Integrated as Iframe
 https://h-townmadness.com/forum2/cpms_index.php?pageid=Servers | v 6.0.1 | Integrated as Iframe
 https://cshub.ru | v 6.0.1 | Integrated as Iframe
