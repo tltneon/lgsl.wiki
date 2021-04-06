@@ -5,6 +5,10 @@
 
 Website | From | Features
 -|-|-
+https://febier.de/serverliste/ | v 6.0.1 | 
+https://www.beyazcs.com/cs16lgsl/index.php | v 6.0.1 | 
+https://svlist.five-host.com/ | v 6.0.1 | 
+http://server.samp-gaming.net/ | v 6.0.1 | 
 http://hrajto.eu/servers/ | v 6.0.1 | Custom Style
 http://inferno-hosting.com | v 6.0.1 | 
 https://serveri.dajkaiekipa.com | v 6.0.1 | 
