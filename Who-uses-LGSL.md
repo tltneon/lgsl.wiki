@@ -5,6 +5,9 @@
 
 Website | From | Features
 -|-|-
+https://status.pars-strike.ir | v 6.0.1 | 
+https://svlist.five-host.com | v 6.0.1 | 
+https://fs2017.gmus.fr | v 6.0.1 | 
 https://febier.de/serverliste/ | v 6.0.1 | 
 https://www.beyazcs.com/cs16lgsl/index.php | v 6.0.1 | 
 https://svlist.five-host.com/ | v 6.0.1 | 
