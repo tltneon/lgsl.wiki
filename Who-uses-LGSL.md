@@ -5,17 +5,17 @@
 
 Website | From | Features
 -|-|-
+https://zombimod.ro/servers/ | v 6.0.1 | 
+https://static.gmus.fr | v 6.0.1 | 
+https://www.roeske-web.de/gameserver/ | v 6.0.1 | 
 https://status.pars-strike.ir | v 6.0.1 | 
-https://svlist.five-host.com | v 6.0.1 | 
 https://fs2017.gmus.fr | v 6.0.1 | 
 https://febier.de/serverliste/ | v 6.0.1 | 
 https://www.beyazcs.com/cs16lgsl/index.php | v 6.0.1 | 
 https://svlist.five-host.com/ | v 6.0.1 | 
 http://server.samp-gaming.net/ | v 6.0.1 | 
-http://hrajto.eu/servers/ | v 6.0.1 | Custom Style
 http://inferno-hosting.com | v 6.0.1 | 
 https://serveri.dajkaiekipa.com | v 6.0.1 | 
-http://dajka.srbijasajt.com | v 6.0.1 | 
 https://www.noobfrag.co.uk/index.php?/lgsl/ | v 6.0.1 | Custom Style; Integrated as Iframe
 https://www.w00tgames.de/gameserver/ | v 6.0.1 | Custom Style; Integrated as Iframe
 https://h-townmadness.com/forum2/cpms_index.php?pageid=Servers | v 6.0.1 | Integrated as Iframe
@@ -28,7 +28,7 @@ https://llgboost.ro/ | v 6.0.0
 http://www.warfork.net | v 6.0.0
 http://ak47.ro/lgsl/ | v 6.0.0
 https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0
-https://anotherway.lt/index.php/servers/ | v 6.0.0 | LGSL as Wordpress page; custom style
+https://anotherway.lt/lgsl/ | v 6.0.0 | LGSL as Wordpress page; custom style
 http://bans.noaim.cloud/gs/ | v 6.0.0
 https://valek.net.ru/stats/ | v 6.0.0
 ||
