@@ -2,7 +2,7 @@
 ### Visit for the first time? > Leave the Star and Fork LGSL Repo!
 [![GitHub followers](https://img.shields.io/github/followers/tltneon?style=for-the-badge)](https://github.com/tltneon?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/stargazers) [![GitHub forks](https://img.shields.io/github/forks/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/fork)
 ### Requirements
-![PHP](https://img.shields.io/badge/PHP-5.4--7.4-brightgreen?style=for-the-badge&logo=php)
+![PHP](https://img.shields.io/badge/PHP-5.4--8.x-brightgreen?style=for-the-badge&logo=php)
 ![MySQL](https://img.shields.io/badge/MySQL-5.5.27--8.0.x-brightgreen?style=for-the-badge&logo=mysql) or
 ![MariaDB](https://img.shields.io/badge/MariaDB-5.5--10.5.x-brightgreen?style=for-the-badge&logo=mariadb)
 
@@ -38,8 +38,21 @@ There are two ways you can enter the Admin panel: _(Note that you need to instal
   echo $output;
 ?> 
 ```
+## How to make backup?
+1. Open http://*your_website*/lgsl_files/lgsl_export.php
+2. Copy whereever you need and save.
+
+Possible parameters:
+* Print as JSON: http://*your_website*/lgsl_files/lgsl_export.php?json=1
+* Print as XML: http://*your_website*/lgsl_files/lgsl_export.php?xml=1
+* Download as txt file: http://*your_website*/lgsl_files/lgsl_export.php?download=1
+* Only online: http://*your_website*/lgsl_files/lgsl_export.php?online=1
+* Only enabled: http://*your_website*/lgsl_files/lgsl_export.php?nodisabled=1
+* Sorting by ip or type: http://*your_website*/lgsl_files/lgsl_export.php?sort=ip
+
+For example, you can export enabled servers sorted by type as xml: http://lgsl-demo.freesite.vip/lgsl9/lgsl_files/lgsl_export.php?xml=1&nodisabled=1&sort=type
 # Troubleshooting with adding game server
-## Choosing game type
+## Choosing the right game type
 * For **7 Days To Die** - Source Protocol ( Half-Life 2, etc. )
 * For **Ark Survival Envolved** - Source Protocol ( Half-Life 2, etc. )
 * For **Counter-Strike 1.6** - Half-Life - Steam Protocol
@@ -51,6 +64,8 @@ There are two ways you can enter the Admin panel: _(Note that you need to instal
 * For **Rust** - Source Protocol ( Half-Life 2, etc. )
 * For **Space Engineers** - Source Protocol ( Half-Life 2, etc. )
 * For **Unturned** - Source Protocol ( Half-Life 2, etc. )
+
+Full list: https://github.com/tltneon/lgsl/wiki/Supported-Games
 ## My server won't working!!
 Before you say that LGSL isn't works:
 1. Make sure your web hosting has open ports and allow to sending requests to game servers.
@@ -82,7 +97,11 @@ You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** or
 * Make file ***your_file_name*.css** at **/lgsl_files/styles/** folder.
 * Change style in **lgsl_config.php** and now you have your own custom style of LGSL!
 ## How can I help with .. ?
-Any your ideas you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page. Also you can fork LGSL repository and give a star. Thanks!
+Mainly we need to help with finding bugs and to help to translate to any language.
+
+Any your ideas (such as new style, game type, new feature) you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page.
+
+Also you can fork LGSL repository and give a star. Thanks!
 
 ## How can I add map images?
 * All of map images stores at /lgsl_files/maps/
