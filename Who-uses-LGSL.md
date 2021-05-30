@@ -47,8 +47,8 @@ https://zero-game.ir/lgsl/index.php | v 5.10.2
 http://synergy.tf/servers/ | v 5.10.2
 http://stats.oyunsen.com/ | v 5.10.2
 http://persian-games.ir/serverlist.php | v 5.10.2
-https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
-https://redsky-romania.ro | v 5.10.2
+https://www.clan.fungameraltersheim.de/lgsl-master/ | v 5.10.2
+https://redsky-romania.ro | v 5.10.2 | Custom style
 http://serverslist.ir/ | v 5.10.2
 https://emptyspot.net/servidores/ | v 5.10.2
 ||
