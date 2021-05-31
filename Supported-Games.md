@@ -57,6 +57,7 @@ Garry's Mod | **Source Protocol ( Half-Life 2, etc. )** | 27016
 Ghost Recon | Ghost Recon | 2348
 Ghost Recon: Advanced Warfighter | Ghost Recon: Advanced Warfighter | 
 Ghost Recon: Advanced Warfighter 2 | Ghost Recon: Advanced Warfighter 2 | 34298
+GTA: Criminal Russia (CR:MP) | **San Andreas Multiplayer** | 7777
 GTA: Multi Theft Auto (MTA) | Multi Theft Auto | 22126
 GTA: RAGE Multiplayer | Rage:MP | 22005
 GTA: San Andreas Multiplayer (SA:MP) | San Andreas Multiplayer | 7777
