@@ -5,10 +5,10 @@
 
 Website | From | Features
 -|-|-
+https://www.stephensgaming.org | v 6.0.1 | 
 https://zombimod.ro/servers/ | v 6.0.1 | 
 https://static.gmus.fr | v 6.0.1 | 
 https://www.roeske-web.de/gameserver/ | v 6.0.1 | 
-https://fs2017.gmus.fr | v 6.0.1 | 
 https://febier.de/serverliste/ | v 6.0.1 | 
 https://www.beyazcs.com/cs16lgsl/index.php | v 6.0.1 | 
 https://svlist.five-host.com/ | v 6.0.1 | 
