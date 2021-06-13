@@ -5,6 +5,7 @@
 
 Website | From | Features
 -|-|-
+https://cybercod.org/gamemonitor/ | v 6.0.1 | Custom Style; Integrated
 https://www.stephensgaming.org | v 6.0.1 | 
 https://zombimod.ro/servers/ | v 6.0.1 | 
 https://static.gmus.fr | v 6.0.1 | 
@@ -29,6 +30,7 @@ https://anotherway.lt/lgsl/ | v 6.0.0 | LGSL as Wordpress page; custom style
 http://bans.noaim.cloud/gs/ | v 6.0.0
 https://valek.net.ru/stats/ | v 6.0.0
 ||
+https://www.urbangamers.dk/LGSL/ | v 5.10.3 | LGSL as module for e107
 https://187th-legion.com/e107_plugins/lgsl/index.php | v 5.10.3 | LGSL as module for e107
 https://servers.unleashed.one | v 5.10.3
 http://crosman-web.hu/index.php | v 5.10.3
@@ -40,6 +42,7 @@ http://teamagoo.uk/lgsl/ | v 5.10.3
 https://gamenice.sk/LGSL/ | v 5.10.3 | LGSL as module for e107
 http://anarchist-fortress.com/servers/ | v 5.10.3
 ||
+http://www.adryady.ro/lgs/ | v 5.10.2
 http://su-data.com/lgsl/ | v 5.10.2
 http://gamer4life.org/ | v 5.10.2
 https://www.gubbkullen.se/lgsl/ | v 5.10.2
