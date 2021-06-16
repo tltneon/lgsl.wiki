@@ -5,6 +5,7 @@
 
 Website | From | Features
 -|-|-
+http://gt.serbia-gaming.com | v 6.0.1 | 
 https://cybercod.org/gamemonitor/ | v 6.0.1 | Custom Style; Integrated
 https://www.stephensgaming.org | v 6.0.1 | 
 https://zombimod.ro/servers/ | v 6.0.1 | 
@@ -42,6 +43,7 @@ http://teamagoo.uk/lgsl/ | v 5.10.3
 https://gamenice.sk/LGSL/ | v 5.10.3 | LGSL as module for e107
 http://anarchist-fortress.com/servers/ | v 5.10.3
 ||
+https://wellyou-bg.com/lgsl/ | v 5.10.2
 http://www.adryady.ro/lgs/ | v 5.10.2
 http://su-data.com/lgsl/ | v 5.10.2
 http://gamer4life.org/ | v 5.10.2
