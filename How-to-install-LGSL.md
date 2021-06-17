@@ -1,19 +1,24 @@
 **Note that your hosting have to be able to send queries to gameservers!**
 # Install with Composer:
-`composer require tltneon/lgsl:~6.0.0`
+```javascript
+composer require tltneon/lgsl: "~6.0.0"
+```
 
 After that you can use LGSL as regular or as library:
 ### Example 1:
-
-`include('lgsl/lgsl_files/lgsl_class.php');`<br />
-`$result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");`<br />
-`print_r($result);`
+```php
+include('lgsl/lgsl_files/lgsl_class.php');
+$result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
+print_r($result);
+```
 
 ### Example 2:
 
-`include('lgsl/lgsl_files/lgsl_class.php');`<br />
-`$result = lgsl_query_live('discord', 'nDuNTC6', 1, 1, 0, "sep");`<br />
-`print_r($result);`
+```php
+include('lgsl/lgsl_files/lgsl_class.php');
+$result = lgsl_query_live('discord', 'nDuNTC6', 1, 1, 0, "sep");
+print_r($result);
+```
 
 
 # Default install:
@@ -55,23 +60,23 @@ _Note: For easiest way you may use [WinNMP](https://sourceforge.net/projects/wtn
 ***
 
 ### If you need, you can create the table manually using that SQL query:
-
-> CREATE TABLE `lgsl` ( \
->   `id`         INT     (11)  NOT NULL auto_increment,\
->   `type`       VARCHAR (50)  NOT NULL DEFAULT '',\
->   `ip`         VARCHAR (255) NOT NULL DEFAULT '',\
->   `c_port`     VARCHAR (5)   NOT NULL DEFAULT '0',\
->   `q_port`     VARCHAR (5)   NOT NULL DEFAULT '0',\
->   `s_port`     VARCHAR (5)   NOT NULL DEFAULT '0',\
->   `zone`       VARCHAR (255) NOT NULL DEFAULT '',\
->   `disabled`   TINYINT (1)   NOT NULL DEFAULT '0',\
->   `comment`    VARCHAR (255) NOT NULL DEFAULT '',\
->   `status`     TINYINT (1)   NOT NULL DEFAULT '0',\
->   `cache`      TEXT          NOT NULL,\
->   `cache_time` TEXT          NOT NULL,\
->   PRIMARY KEY (`id`)\
-> ) ENGINE=MyISAM CHARSET=utf8 COLLATE=utf8_unicode_ci;
-
+```sql
+CREATE TABLE `lgsl` ( \
+  `id`         INT     (11)  NOT NULL auto_increment,\
+  `type`       VARCHAR (50)  NOT NULL DEFAULT '',\
+  `ip`         VARCHAR (255) NOT NULL DEFAULT '',\
+  `c_port`     VARCHAR (5)   NOT NULL DEFAULT '0',\
+  `q_port`     VARCHAR (5)   NOT NULL DEFAULT '0',\
+  `s_port`     VARCHAR (5)   NOT NULL DEFAULT '0',\
+  `zone`       VARCHAR (255) NOT NULL DEFAULT '',\
+  `disabled`   TINYINT (1)   NOT NULL DEFAULT '0',\
+  `comment`    VARCHAR (255) NOT NULL DEFAULT '',\
+  `status`     TINYINT (1)   NOT NULL DEFAULT '0',\
+  `cache`      TEXT          NOT NULL,\
+  `cache_time` TEXT          NOT NULL,\
+  PRIMARY KEY (`id`)\
+) ENGINE=MyISAM CHARSET=utf8 COLLATE=utf8_unicode_ci;
+```
 
 ***
 
