@@ -6,21 +6,32 @@
 ![MySQL](https://img.shields.io/badge/MySQL-5.5.27--8.0.x-brightgreen?style=for-the-badge&logo=mysql) or
 ![MariaDB](https://img.shields.io/badge/MariaDB-5.5--10.5.x-brightgreen?style=for-the-badge&logo=mariadb)
 
-
-### [Guide: How to install LGSL](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
+# Main links
+### [Guide: How to install LGSL (standalone)](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
 ### [Guide: Make custom style](https://github.com/tltneon/lgsl/wiki/How-to-Make-own-style)
 ### [Help us: Translate LGSL](https://github.com/tltneon/lgsl/wiki#how-do-i-change-language)
 ### [Leave the feedback](https://docs.google.com/forms/d/e/1FAIpQLScx9zlMNvjpR3xUE-OZSttdGRojmncMU037LOk-c9mYIFYBdQ/viewform)
 ### [Donate on Patreon!](https://www.patreon.com/user?u=22162275&fan_landing=true)
 
-
 [![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/archive/master.zip)
 [![Packagist](https://img.shields.io/packagist/l/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/blob/master/LICENSE)
 
+# FAQ
+## Fast start? (using LGSL as PHP library)
+1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl: "~6.1.0"`
+2. Example of using LGSL:<br />
+```php
+<?php
+  include('lgsl/lgsl_files/lgsl_class.php');
+  $result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
+  print_r($result);
+?>
+```
 ## How to upgrade LGSL?
 1. Download [stable version](https://github.com/tltneon/lgsl/releases) or [latest commit](https://github.com/tltneon/lgsl/archive/master.zip). _(*Note that commit can have any bugs)_
 2. Backup your LGSL.
-3. Extract new LGSL into your LGSL folder with replacing (**DO NOT replace lgsl_config.php**)
+3. Extract new LGSL into your LGSL folder with replacing (**DO NOT replace lgsl_config.php**)<br />
+3.1 Check out your **lgsl_config.php** and new one - there are can be several changes.
 4. If everything is good - now you have most latest version of LGSL.
 * In other cases just roll back to your backup version.
 ## How to go to Admin panel?
@@ -52,20 +63,8 @@ Possible parameters:
 
 For example, you can export enabled servers sorted by type as xml: http://lgsl-demo.freesite.vip/lgsl9/lgsl_files/lgsl_export.php?xml=1&nodisabled=1&sort=type
 # Troubleshooting with adding game server
-## Choosing the right game type
-* For **7 Days To Die** - Source Protocol ( Half-Life 2, etc. )
-* For **Ark Survival Envolved** - Source Protocol ( Half-Life 2, etc. )
-* For **Counter-Strike 1.6** - Half-Life - Steam Protocol
-* For **Counter-Strike: Global Offensive** - Source Protocol ( Half-Life 2, etc. )
-* For **DayZ Standalone** - Source Protocol ( Half-Life 2, etc. ) or Arma 3
-* For **Garry's Mod** - Source Protocol ( Half-Life 2, etc. )
-* For **Killing Floor 2** - Source Protocol ( Half-Life 2, etc. )
-* For **Project Zomboid** - Source Protocol ( Half-Life 2, etc. )
-* For **Rust** - Source Protocol ( Half-Life 2, etc. )
-* For **Space Engineers** - Source Protocol ( Half-Life 2, etc. )
-* For **Unturned** - Source Protocol ( Half-Life 2, etc. )
-
-Full list: https://github.com/tltneon/lgsl/wiki/Supported-Games
+## There is no game that I want to add!
+Note that most of games builded on similar query protocols so they are grouped. Note that most of games builded on similar query protocols so they are grouped. To choose right game type, go to: https://github.com/tltneon/lgsl/wiki/Supported-Games
 ## My server won't working!!
 Before you say that LGSL isn't works:
 1. Make sure your web hosting has open ports and allow to sending requests to game servers.
@@ -92,16 +91,10 @@ Can't find your language? [Contribute](https://github.com/tltneon/lgsl/pulls) us
 
 (_You can use [Google Translate](https://translate.google.com/) if you need_)
 ## How can I make my own style?
-You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** or so.
+You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** and use Developer Tools (e.g. [DevTools](https://developer.mozilla.org/en-US/docs/Tools/Style_Editor) into Mozilla Firefox).
 
 * Make file ***your_file_name*.css** at **/lgsl_files/styles/** folder.
 * Change style in **lgsl_config.php** and now you have your own custom style of LGSL!
-## How can I help with .. ?
-Mainly we need to help with finding bugs and to help to translate to any language.
-
-Any your ideas (such as new style, game type, new feature) you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page.
-
-Also you can fork LGSL repository and give a star. Thanks!
 
 ## How can I add map images?
 * All of map images stores at /lgsl_files/maps/
@@ -113,3 +106,9 @@ For example, we have any CS:GO server with map de_dust2. So to add map image we 
 Custom stuff will be places here: http://lgsl-demo.freesite.vip/custom
 
 Most common images you can download from [here](https://www.dropbox.com/s/0zzbybp8cokngs6/lgsl_map_images_standard.zip?dl=0).
+
+
+## How can I help with .. ?
+Mainly we need to help with finding bugs and to help to translate to any language.<br />
+Any your ideas (such as new style, game type, new feature) you can suggest to [Issues](https://github.com/tltneon/lgsl/issues) page.<br />
+Also you can fork LGSL repository and give a star. Thanks!
