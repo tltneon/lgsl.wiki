@@ -1,17 +1,25 @@
 **Note that your hosting have to be able to send queries to gameservers!**
+# Install with Composer:
+`composer require tltneon/lgsl:~6.0.0`
 
-### Preparation
+After that you can use LGSL as regular or as library:
+### Example 1:
+
+`include('lgsl/lgsl_files/lgsl_class.php');`<br />
+`$result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");`<br />
+`print_r($result);`
+
+### Example 2:
+
+`include('lgsl/lgsl_files/lgsl_class.php');`<br />
+`$result = lgsl_query_live('discord', 'nDuNTC6', 1, 1, 0, "sep");`<br />
+`print_r($result);`
+
+
+# Default install:
+### If you want to setup on your PC
 * Download and Setup WebServer ([NginX](https://nginx.org/en/download.html) or [Apache](http://httpd.apache.org/download.cgi))
 * Download and Setup PHP ([PHP](https://www.php.net/downloads))
-> Uncomment lines in **\php\php.ini**:
->
->`extension=bz2`
->
-> `extension=curl`
->
-> `extension=gd2`
->
-> `extension=mysqli`
 
 * Download and Setup prefered database: [MySQL](https://dev.mysql.com/downloads/mysql/) or [MariaDB](https://mariadb.org/download/).
 > Create empty database (for example: **lgsl**)
