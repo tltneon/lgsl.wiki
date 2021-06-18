@@ -2,7 +2,7 @@
 * [How to upgrade](https://github.com/tltneon/lgsl/wiki#how-to-upgrade-lgsl)
 * [Releases](https://github.com/tltneon/lgsl/releases) & [Changelog](https://github.com/tltneon/lgsl/wiki/Changelog)
 * [Server banners](https://github.com/tltneon/lgsl/wiki/Server-banners)
-* [Supported games](https://github.com/tltneon/lgsl/wiki/Supported-Games)
+* [Supported games](https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports)
 * [Feedback](https://github.com/tltneon/lgsl/discussions)
 * [Who uses LGSL](https://github.com/tltneon/lgsl/wiki/Who-uses-LGSL)
 
