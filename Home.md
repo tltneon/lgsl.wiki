@@ -18,7 +18,7 @@
 
 # FAQ
 ## Fast start? (using LGSL as PHP library)
-1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl: "~6.1.0"`
+1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl`
 2. Example of using LGSL:<br />
 ```php
 <?php
