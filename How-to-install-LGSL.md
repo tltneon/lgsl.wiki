@@ -1,7 +1,7 @@
 **Note that your hosting have to be able to send queries to gameservers!**
 # Install with Composer:
 ```javascript
-composer require tltneon/lgsl: "~6.0.0"
+composer require tltneon/lgsl
 ```
 
 After that you can use LGSL as regular or as library:
