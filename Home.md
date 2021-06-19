@@ -62,6 +62,35 @@ Possible parameters:
 * Sorting by ip or type: http://*your_website*/lgsl_files/lgsl_export.php?sort=ip
 
 For example, you can export enabled servers sorted by type as xml: http://lgsl-demo.freesite.vip/lgsl9/lgsl_files/lgsl_export.php?xml=1&nodisabled=1&sort=type
+
+## Page loads slowly
+ If you have more than 20 servers in your list, and you need the server information to be
+ more accurate as to current players and map information, then you can schedule updates.
+
+ Since LGSL updates when viewed, there has to be a limit on the update time otherwise the
+ page would take a long time to load while it polls all the servers.
+
+ By scheduling the webserver to 'view' LGSL at regular intervals, the server information
+ is cached ready for when a visitor views LGSL.  Scheduling on webservers is known as a 'cron job'.
+
+ Setting up a cron differs between hosts, so you may need find out what method your host supports,
+ but here are examples of cron commands that I have used in the past.
+
+ `curl --compressed -s -o /dev/null http://URL/lgsl/lgsl_files/lgsl_cron.php`<br />
+ `wget -q -O /dev/null http://URL/lgsl/lgsl_files/lgsl_cron.php`<br />
+ `php -q /public_html/lgsl/lgsl_files/lgsl_cron.php`<br />
+
+ Before setting up the cron, its recommended that you view the lgsl_cron.php in your browser to
+ make sure that there are no errors, and you can see how long it takes to update the servers.
+
+## The icons and other images are not showing
+
+  First make sure the icons uploaded properly and that you can directly open them in your browser.
+  If LGSL is looking for them in the wrong place, manually set the path to /lgsl_files/ in
+  the LGSL_CONFIG.php remembering to include the trailing slash, for example:
+
+  $lgsl_config['url_path'] = "http://your_website/folder/gameservers/lgsl_files/";
+
 # Troubleshooting with adding game server
 ## There is no game that I want to add!
 Note that most of games builded on similar query protocols so they are grouped. Note that most of games builded on similar query protocols so they are grouped. To choose right game type, go to: https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports
