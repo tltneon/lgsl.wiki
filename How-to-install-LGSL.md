@@ -72,7 +72,7 @@ CREATE TABLE `lgsl` ( \
   `disabled`   TINYINT (1)   NOT NULL DEFAULT '0',\
   `comment`    VARCHAR (255) NOT NULL DEFAULT '',\
   `status`     TINYINT (1)   NOT NULL DEFAULT '0',\
-  `cache`      TEXT          NOT NULL,\
+  `cache`      MEDIUMTEXT    NOT NULL,\
   `cache_time` TEXT          NOT NULL,\
   PRIMARY KEY (`id`)\
 ) ENGINE=MyISAM CHARSET=utf8 COLLATE=utf8_unicode_ci;
