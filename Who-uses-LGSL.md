@@ -5,6 +5,9 @@
 
 Website | From | Features
 -|-|-
+https://server.spassteas.de | v 6.0.1 | 
+http://infogames.ndrp.fr | v 6.0.1 | 
+-|-|-
 http://gt.serbia-gaming.com | v 6.0.1 | 
 https://cybercod.org/gamemonitor/ | v 6.0.1 | Custom Style; Integrated
 https://www.stephensgaming.org | v 6.0.1 | 
