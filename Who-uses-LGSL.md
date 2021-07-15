@@ -5,9 +5,12 @@
 
 Website | From | Features
 -|-|-
+http://emopremium.com | v 6.1.0 | Integrated
+https://goldengamersunited.com/serverlist/ | v 6.1.0 | 
+http://foxsvhost.com/Servidores.php | v 6.1.0 | Integrated
 https://server.spassteas.de | v 6.1.0 | 
 http://infogames.ndrp.fr | v 6.1.0 | 
--|-|-
+||
 http://gt.serbia-gaming.com | v 6.0.1 | 
 https://cybercod.org/gamemonitor/ | v 6.0.1 | Custom Style; Integrated
 https://www.stephensgaming.org | v 6.0.1 | 
