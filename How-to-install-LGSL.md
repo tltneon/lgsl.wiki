@@ -7,17 +7,25 @@ composer require tltneon/lgsl
 After that you can use LGSL as regular or as library:
 ### Example 1:
 ```php
-include('lgsl/lgsl_files/lgsl_class.php');
+include('../vendor/tltneon/lgsl/lgsl_files/lgsl_class.php');
 $result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
-print_r($result);
+// print_r($result); // show full info
+echo('Status:  '. ($result['b']['status'] == 1 ? 'ONLINE' : 'OFFLINE') . '<br />');
+echo('Name:    '.  $result['s']['name'] . '<br />');
+echo('Map:     '.  $result['s']['map'] . '<br />');
+echo('Players: '.  $result['s']['players'] . '/' . $result['s']['playersmax'] . '<br />');
 ```
 
 ### Example 2:
 
 ```php
-include('lgsl/lgsl_files/lgsl_class.php');
+include('../vendor/tltneon/lgsl/lgsl_files/lgsl_class.php');
 $result = lgsl_query_live('discord', 'nDuNTC6', 1, 1, 0, "sep");
-print_r($result);
+// print_r($result); // show full info
+echo('Status:  '. ($result['b']['status'] == 1 ? 'ONLINE' : 'OFFLINE') . '<br />');
+echo('Name:    '.  $result['s']['name'] . '<br />');
+echo('Map:     '.  $result['s']['map'] . '<br />');
+echo('Players: '.  $result['s']['players'] . '/' . $result['s']['playersmax'] . '<br />');
 ```
 
 
