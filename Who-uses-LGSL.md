@@ -1,6 +1,7 @@
 #### There are list of sites who uses LGSL [and doesn't remove credentials <== thanks for that! :) ]
 
 ### Special thanks to:
+[@poxmel](https://profiles.wordpress.org/poxmel/) https://fancs.ru for active testing of LGSL - https://lgsl.fancs.ru<br />
 [@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
 
 Website | From | Features
