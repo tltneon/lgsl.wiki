@@ -6,6 +6,9 @@
 
 Website | From | Features
 -|-|-
+https://darkwarriors.me/lgsl/ | v 6.1.0 | 
+http://www.insanegaming.se/lgsl/ | v 6.1.0 | 
+https://lgsl.fancs.ru | v 6.1.0 | Custom style
 http://srbijasajt.com | v 6.1.0 | 
 http://emopremium.com | v 6.1.0 | Integrated
 https://goldengamersunited.com/serverlist/ | v 6.1.0 | 
