@@ -55,6 +55,7 @@ http://teamagoo.uk/lgsl/ | v 5.10.3
 https://gamenice.sk/LGSL/ | v 5.10.3 | LGSL as module for e107
 http://anarchist-fortress.com/servers/ | v 5.10.3
 ||
+https://lgsl.pgaming.hu/ | v 5.10.2
 https://wellyou-bg.com/lgsl/ | v 5.10.2
 http://www.adryady.ro/lgs/ | v 5.10.2
 http://su-data.com/lgsl/ | v 5.10.2
