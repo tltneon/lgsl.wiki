@@ -1,3 +1,4 @@
+## Youtube video: [How to install LGSL](https://youtu.be/uT2mfsECUrA)
 **Note that your hosting have to be able to send queries to gameservers!**
 # Install with Composer:
 ```javascript
