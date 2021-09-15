@@ -131,8 +131,7 @@ You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** an
 * Since LGSL v5.10.2 you can add images with various resolutions (but keep in mind that can affects on page loading speed) 
 
 For example, we have any CS:GO server with map de_dust2. So to add map image we need to look at game type, game name and map name. CS:GO has gametype "**source**", game name "**csgo**" and map name "**de_dust2**". After we get that we can upload map image called de_dust2.jpg into /lgsl_files/maps/**source**/**csgo**/ folder. If it isn't exists - just create! That's all! If you correctly made it default map image will be replaced with yours new.
-
-Custom stuff will be places here: http://lgsl-demo.freesite.vip/custom
+[Watch in YouTube](https://www.youtube.com/watch?v=3u30DyWpSh8)
 
 Most common images you can download from [here](https://www.dropbox.com/s/0zzbybp8cokngs6/lgsl_map_images_standard.zip?dl=0).
 
