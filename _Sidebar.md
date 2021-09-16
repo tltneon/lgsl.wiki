@@ -3,6 +3,7 @@ _[Releases](https://github.com/tltneon/lgsl/releases) & [Changelog](https://gith
 * [Live DEMO](https://github.com/tltneon/lgsl/wiki/Who-uses-LGSL)
 * [How to install](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
 * [How to upgrade](https://github.com/tltneon/lgsl/wiki#how-to-upgrade-lgsl)
+* [LGSL Integration](https://github.com/tltneon/lgsl/wiki/CMS-Integration)
 * [Supported games](https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports)
 
 ### Features
