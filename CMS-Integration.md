@@ -29,7 +29,8 @@ CMS Name | CMS Version | Link | Author
 -|-|-|-
 PHPNuke | v8 | [Download](https://drive.google.com/file/d/1S7BLFIKuoV_rZe50gtL1qhysnZdXkB9j/view?usp=sharing) | Richard Perry
 e107 | v0.7 | [Download](https://drive.google.com/file/d/1qHjWKHyseW3--60CauBnagQ4NpwEulR4/view?usp=sharing) | Richard Perry
-Joomla | v2 | [Download](https://drive.google.com/file/d/1VLuz-y2ERZmCSIFNf1_DrSnN-RY9zIR-/view?usp=sharing)  | Richard Perry
+Joomla | v2 | [Download](https://drive.google.com/file/d/1B535xu8uqaGInuulkhCW6cC2uOh2XSMj/view?usp=sharing)  | Richard Perry
 Drupal | v6 | [Download](https://drive.google.com/file/d/1JqtSAC_kWYXDzsdF64I53yjSgjqEdjz3/view?usp=sharing) | Richard Perry
 IPB | v3 | [Download](https://drive.google.com/file/d/10h8VI8_V61cWSaPaf_CH7XazLfyFArJ0/view?usp=sharing) |
 vBulletin | v3.7-3.8 | [Download](https://drive.google.com/file/d/1mltc7RH-O5ILEsIqNZNXKiRxqhNEQslL/view?usp=sharing) |
+vBulletin | v4.2 | [Download](https://github.com/Destructor/vBGamEz) | [@Destructor](https://github.com/Destructor)
