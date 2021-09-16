@@ -1,9 +1,24 @@
-### Actual
+### CMS Integration
 CMS | Version | Link
 -|-|-
 e107 | v2.3+ | [Download](https://e107.org/plugins/?id=967)
 
-#### Outdated
+### As library
+1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl`
+2. Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:
+**protocol** - _server query protocol_, **ip** - _your server ip_, **connect_port** - _server connection port_, **query_port** - _server query port_, **software_port** - _server software port (mostly equal to 0)_, **flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
+**Example of using LGSL:**<br />
+```php
+<?php
+  include('lgsl/lgsl_files/lgsl_class.php');
+  $result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
+  print_r($result); // there is will be an array of result of querying
+?>
+```
+
+***
+
+#### Outdated (need to upgrade)
 CMS | Version | Link
 -|-|-
 PHPNuke |  | [Download](https://drive.google.com/file/d/1S7BLFIKuoV_rZe50gtL1qhysnZdXkB9j/view?usp=sharing)
