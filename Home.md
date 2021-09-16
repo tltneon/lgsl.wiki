@@ -19,12 +19,14 @@
 # FAQ
 ## Fast start? (using LGSL as PHP library)
 1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl`
-2. Example of using LGSL:<br />
+2. Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:
+**protocol** - _server query protocol_, **ip** - _your server ip_, **connect_port** - _server connection port_, **query_port** - _server query port_, **software_port** - _server software port (mostly equal to 0)_, **flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
+**Example of using LGSL:**<br />
 ```php
 <?php
   include('lgsl/lgsl_files/lgsl_class.php');
   $result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
-  print_r($result);
+  print_r($result); // there is will be an array of result of querying
 ?>
 ```
 ## How to upgrade LGSL?
@@ -36,7 +38,7 @@
 * In other cases just roll back to your backup version.
 ## How to go to Admin panel?
 There are two ways you can enter the Admin panel: _(Note that you need to install LGSL first)_
-1. Just typing http://*your_website*/lgsl_folder/admin.php (For example: http://lgsl-demo.freesite.vip/lgsl6/admin.php)
+1. Just typing http://*your_website*/lgsl_folder/admin.php (For example: http://*your_website*/lgsl/admin.php)
 2. Clicking on the top right corner of the page. Cheers, you just found a hidden link, ha-ha.
 ## How to add servers to website's sidebar?
 1. Set zone option to 1 at servers you need to show (at admin panel)
@@ -61,7 +63,7 @@ Possible parameters:
 * Only enabled: http://*your_website*/lgsl_files/lgsl_export.php?nodisabled=1
 * Sorting by ip or type: http://*your_website*/lgsl_files/lgsl_export.php?sort=ip
 
-For example, you can export enabled servers sorted by type as xml: http://lgsl-demo.freesite.vip/lgsl9/lgsl_files/lgsl_export.php?xml=1&nodisabled=1&sort=type
+For example, you can export enabled servers sorted by type as xml: http://*your_website*/lgsl/lgsl_files/lgsl_export.php?xml=1&nodisabled=1&sort=type
 
 ## Page loads slowly
  If you have more than 20 servers in your list, and you need the server information to be
@@ -76,8 +78,8 @@ For example, you can export enabled servers sorted by type as xml: http://lgsl-d
  Setting up a cron differs between hosts, so you may need find out what method your host supports,
  but here are examples of cron commands that I have used in the past.
 
- `curl --compressed -s -o /dev/null http://URL/lgsl/lgsl_files/lgsl_cron.php`<br />
- `wget -q -O /dev/null http://URL/lgsl/lgsl_files/lgsl_cron.php`<br />
+ `curl --compressed -s -o /dev/null http://*your_website*/lgsl/lgsl_files/lgsl_cron.php`<br />
+ `wget -q -O /dev/null http://*your_website*/lgsl/lgsl_files/lgsl_cron.php`<br />
  `php -q /public_html/lgsl/lgsl_files/lgsl_cron.php`<br />
 
  Before setting up the cron, its recommended that you view the lgsl_cron.php in your browser to
@@ -89,7 +91,7 @@ For example, you can export enabled servers sorted by type as xml: http://lgsl-d
   If LGSL is looking for them in the wrong place, manually set the path to /lgsl_files/ in
   the LGSL_CONFIG.php remembering to include the trailing slash, for example:
 
-  $lgsl_config['url_path'] = "http://your_website/folder/gameservers/lgsl_files/";
+  $lgsl_config['url_path'] = "http://*your_website*/folder/gameservers/lgsl_files/";
 
 # Troubleshooting with adding game server
 ## There is no game that I want to add!
