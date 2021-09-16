@@ -6,6 +6,7 @@
 
 Website | From | Features
 -|-|-
+http://servers.oniplay.eu | v 6.1.0 | 
 http://cs.jungleee.eu/index.php | v 6.1.0 | 
 https://fenix-amora-community.de/lgsl/ | v 6.1.0 | 
 https://darkwarriors.me/lgsl/ | v 6.1.0 | 
