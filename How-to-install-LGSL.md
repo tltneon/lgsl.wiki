@@ -5,7 +5,14 @@
 composer require tltneon/lgsl
 ```
 
-After that you can use LGSL as regular or as library:
+After that you can use LGSL as regular or as library.
+Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:<br /><br />
+**protocol** - _server query protocol_, <br />
+**ip** - _your server ip_, <br />
+**connect_port** - _server connection port_, <br />
+**query_port** - _server query port_, <br />
+**software_port** - _server software port (mostly equal to 0)_, <br />
+**flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
 ### Example 1:
 ```php
 include('../vendor/tltneon/lgsl/lgsl_files/lgsl_class.php');
