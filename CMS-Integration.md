@@ -1,7 +1,8 @@
 ### CMS Integration
-CMS Name | CMS Version| Link
--|-|-
-e107 | v2.3+ | [Download](https://e107.org/plugins/?id=967)
+CMS Name | CMS Version| Link | Author
+-|-|-|-
+e107 | v2.3+ | [Download](https://e107.org/plugins/?id=967) | [@Jimmi08](https://github.com/Jimmi08)
+PHPBB | v3.2+ | [Download](https://github.com/impossibleartist/phpBB_LGSL) / [Mirror](https://drive.google.com/file/d/12Wl9OKtGlDMKX4x22hGUVXsAkmisR2yE/view?usp=sharing) | [@impossibleartist](https://github.com/impossibleartist)
 
 ### As library
 1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl`
@@ -24,11 +25,11 @@ e107 | v2.3+ | [Download](https://e107.org/plugins/?id=967)
 ***
 
 #### Outdated (need to upgrade)
-CMS Name | CMS Version | Link
--|-|-
-PHPNuke | v8 | [Download](https://drive.google.com/file/d/1S7BLFIKuoV_rZe50gtL1qhysnZdXkB9j/view?usp=sharing)
-e107 | v0.7 | [Download](https://drive.google.com/file/d/1qHjWKHyseW3--60CauBnagQ4NpwEulR4/view?usp=sharing)
-Joomla | v2 | [Download](https://drive.google.com/file/d/1VLuz-y2ERZmCSIFNf1_DrSnN-RY9zIR-/view?usp=sharing) 
-Drupal | v6 | [Download](https://drive.google.com/file/d/1JqtSAC_kWYXDzsdF64I53yjSgjqEdjz3/view?usp=sharing)
-IPB | v3 | [Download](https://drive.google.com/file/d/10h8VI8_V61cWSaPaf_CH7XazLfyFArJ0/view?usp=sharing)
-vBulletin | v3.7-3.8 | [Download](https://drive.google.com/file/d/1mltc7RH-O5ILEsIqNZNXKiRxqhNEQslL/view?usp=sharing)
+CMS Name | CMS Version | Link | Author
+-|-|-|-
+PHPNuke | v8 | [Download](https://drive.google.com/file/d/1S7BLFIKuoV_rZe50gtL1qhysnZdXkB9j/view?usp=sharing) | Richard Perry
+e107 | v0.7 | [Download](https://drive.google.com/file/d/1qHjWKHyseW3--60CauBnagQ4NpwEulR4/view?usp=sharing) | Richard Perry
+Joomla | v2 | [Download](https://drive.google.com/file/d/1VLuz-y2ERZmCSIFNf1_DrSnN-RY9zIR-/view?usp=sharing)  | Richard Perry
+Drupal | v6 | [Download](https://drive.google.com/file/d/1JqtSAC_kWYXDzsdF64I53yjSgjqEdjz3/view?usp=sharing) | Richard Perry
+IPB | v3 | [Download](https://drive.google.com/file/d/10h8VI8_V61cWSaPaf_CH7XazLfyFArJ0/view?usp=sharing) |
+vBulletin | v3.7-3.8 | [Download](https://drive.google.com/file/d/1mltc7RH-O5ILEsIqNZNXKiRxqhNEQslL/view?usp=sharing) |
