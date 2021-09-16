@@ -1,12 +1,17 @@
 ### CMS Integration
-CMS | Version | Link
+CMS Name | CMS Version| Link
 -|-|-
 e107 | v2.3+ | [Download](https://e107.org/plugins/?id=967)
 
 ### As library
 1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl`
-2. Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:
-**protocol** - _server query protocol_, **ip** - _your server ip_, **connect_port** - _server connection port_, **query_port** - _server query port_, **software_port** - _server software port (mostly equal to 0)_, **flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
+2. Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:<br /><br />
+**protocol** - _server query protocol_, <br />
+**ip** - _your server ip_, <br />
+**connect_port** - _server connection port_, <br />
+**query_port** - _server query port_, <br />
+**software_port** - _server software port (mostly equal to 0)_, <br />
+**flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
 **Example of using LGSL:**<br />
 ```php
 <?php
@@ -19,11 +24,11 @@ e107 | v2.3+ | [Download](https://e107.org/plugins/?id=967)
 ***
 
 #### Outdated (need to upgrade)
-CMS | Version | Link
+CMS Name | CMS Version | Link
 -|-|-
-PHPNuke |  | [Download](https://drive.google.com/file/d/1S7BLFIKuoV_rZe50gtL1qhysnZdXkB9j/view?usp=sharing)
-e107 |  | [Download](https://drive.google.com/file/d/1qHjWKHyseW3--60CauBnagQ4NpwEulR4/view?usp=sharing)
+PHPNuke | v8 | [Download](https://drive.google.com/file/d/1S7BLFIKuoV_rZe50gtL1qhysnZdXkB9j/view?usp=sharing)
+e107 | v0.7 | [Download](https://drive.google.com/file/d/1qHjWKHyseW3--60CauBnagQ4NpwEulR4/view?usp=sharing)
 Joomla | v2 | [Download](https://drive.google.com/file/d/1VLuz-y2ERZmCSIFNf1_DrSnN-RY9zIR-/view?usp=sharing) 
-Drupal | | [Download](https://drive.google.com/file/d/1JqtSAC_kWYXDzsdF64I53yjSgjqEdjz3/view?usp=sharing)
-Invision Power Board | | [Download](https://drive.google.com/file/d/10h8VI8_V61cWSaPaf_CH7XazLfyFArJ0/view?usp=sharing)
+Drupal | v6 | [Download](https://drive.google.com/file/d/1JqtSAC_kWYXDzsdF64I53yjSgjqEdjz3/view?usp=sharing)
+IPB | v3 | [Download](https://drive.google.com/file/d/10h8VI8_V61cWSaPaf_CH7XazLfyFArJ0/view?usp=sharing)
 vBulletin | v3.7-3.8 | [Download](https://drive.google.com/file/d/1mltc7RH-O5ILEsIqNZNXKiRxqhNEQslL/view?usp=sharing)
