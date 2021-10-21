@@ -6,6 +6,9 @@
 
 Website | From | Features
 -|-|-
+https://gameserver.egu-community.eu | v 6.1.0 | 
+https://game.lhy.life | v 6.1.0 | 
+http://cs.rgk.ro | v 6.1.0 | 
 http://servers.oniplay.eu | v 6.1.0 | 
 http://cs.jungleee.eu/index.php | v 6.1.0 | 
 https://fenix-amora-community.de/lgsl/ | v 6.1.0 | 
