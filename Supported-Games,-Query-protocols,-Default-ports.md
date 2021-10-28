@@ -142,6 +142,7 @@ Teamspeak | Teamspeak | 51234
 TeamSpeak 3 | TeamSpeak 3 | 10011
 TeaSpeak | TeaSpeak | 10101
 Teeworlds | Teeworlds | 8303
+Terraria | Terraria | 7878
 Tribes ( Starsiege ) | Tribes ( Starsiege ) | 7778
 Tribes 2 | Tribes 2 | 7778
 Tribes Vengeance | Tribes Vengeance | 7778
