@@ -1,6 +1,6 @@
 Currently available styles:
 
-## Breeze Style: [Link (Live Demo)](http://lgsl-demo.freesite.vip/lgsl/index.php)
+## Breeze Style:
 ### Server List
  ![lgsl Server List](https://i.imgur.com/sbp4bHw.png)
 ### Details of server
@@ -10,7 +10,7 @@ Currently available styles:
 ### Server List on mobile device
  ![lgsl server list](https://i.imgur.com/DZ6vOao.png)
 
- ## Darken Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl2/index.php)
+ ## Darken Style:
  ### Server List
  ![lgsl Server List](https://i.imgur.com/5s2JHzO.png)
  ### Details of server
@@ -18,7 +18,7 @@ Currently available styles:
  ### Server List on mobile device
  ![lgsl Server List on mobile device](https://i.imgur.com/ynsGREg.png)
 
-## OGP Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl4/index.php)
+## OGP Style:
 ### Server List
  ![lgsl Server List](https://i.imgur.com/2L9SmNZ.png)
 ### Details of server
@@ -26,7 +26,7 @@ Currently available styles:
 ### Server List on mobile device
  ![lgsl Server List on mobile device](https://i.imgur.com/BNzGBkz.png)
 
-## Parallax Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl5/index.php)
+## Parallax Style:
 ### Server List
  ![lgsl Server List](https://i.imgur.com/scPbv80.jpg)
 ### Details of server
@@ -34,7 +34,7 @@ Currently available styles:
 ### Server List on mobile device
  ![lgsl Server List on mobile device](https://i.imgur.com/DmBCabU.png)
 
-## Classic Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl3/index.php)
+## Classic Style:
 ### Server List
  ![lgsl server list](https://i.imgur.com/DaYvyh2.png)
 ### Details of server
@@ -42,7 +42,7 @@ Currently available styles:
 ### Server List on mobile device
  ![lgsl server list](https://i.imgur.com/IdJ77gf.png)
 
-## Material Design Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl6/index.php)
+## Material Design Style:
 ### Server List
  ![lgsl server list](https://i.imgur.com/xwLavii.png)
 ### Details of server
@@ -50,9 +50,9 @@ Currently available styles:
 ### Server List on mobile device
  ![lgsl server list](https://i.imgur.com/GtPRvm6.png)
 
-## Disc FF Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl7/index.php)
+## Disc FF Style:
 
-## Wallpaper Style: [Link: (Live Demo)](http://lgsl-demo.freesite.vip/lgsl8/index.php)
+## Wallpaper Style:
 ### Server List
  ![lgsl Server List](https://i.imgur.com/YCsKIvj.png)
 ### Details of server
