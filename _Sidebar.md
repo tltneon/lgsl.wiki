@@ -1,6 +1,6 @@
 ### Main
 _[Releases](https://github.com/tltneon/lgsl/releases) & [Changelog](https://github.com/tltneon/lgsl/wiki/Changelog)_
-* [Live DEMO](https://github.com/tltneon/lgsl/wiki/Who-uses-LGSL)
+* [Live DEMOs](https://github.com/tltneon/lgsl/wiki/Who-uses-LGSL)
 * [How to install](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
 * [How to upgrade](https://github.com/tltneon/lgsl/wiki#how-to-upgrade-lgsl)
 * [LGSL Integration](https://github.com/tltneon/lgsl/wiki/CMS-Integration)
@@ -13,4 +13,5 @@ _[Releases](https://github.com/tltneon/lgsl/releases) & [Changelog](https://gith
 
 ### Customizing
 * [Make own style](https://github.com/tltneon/lgsl/wiki/How-to-Make-own-style)
+* [[Replace default images]]
 * [Feedback](https://github.com/tltneon/lgsl/discussions)
