@@ -6,18 +6,19 @@
 
 Website | From | Features
 -|-|-
+http://servery.hornofmedia.cz | v 6.1.0 | 
 http://crazybagira.ddns.net/monitoring/ | v 6.1.0 | 
 http://server.rebelsofgaming.net | v 6.1.0 | 
 https://gameserver.egu-community.eu | v 6.1.0 | 
 https://game.lhy.life | v 6.1.0 | 
 http://cs.rgk.ro | v 6.1.0 | 
 http://servers.oniplay.eu | v 6.1.0 | 
-http://cs.jungleee.eu/index.php | v 6.1.0 | 
+http://cs.jungleee.eu/servers/index.php | v 6.1.0 | 
 https://fenix-amora-community.de/lgsl/ | v 6.1.0 | 
 https://darkwarriors.me/lgsl/ | v 6.1.0 | 
 http://www.insanegaming.se/lgsl/ | v 6.1.0 | 
 https://lgsl.fancs.ru | v 6.1.0 | Custom style
-http://srbijasajt.com | v 6.1.0 | 
+https://tracker.srbijasajt.com | v 6.1.0 | 
 http://emopremium.com | v 6.1.0 | Integrated
 https://goldengamersunited.com/serverlist/ | v 6.1.0 | 
 http://foxsvhost.com/Servidores.php | v 6.1.0 | Integrated
@@ -37,7 +38,6 @@ http://server.samp-gaming.net/ | v 6.0.1 |
 https://serveri.dajkaiekipa.com | v 6.0.1 | 
 https://www.w00tgames.de/gameserver/ | v 6.0.1 | Custom Style; Integrated as Iframe
 https://h-townmadness.com/forum2/cpms_index.php?pageid=Servers | v 6.0.1 | Integrated as Iframe
-https://cshub.ru | v 6.0.1 | Integrated as Iframe
 http://www.fkgaming.xyz | v 6.0.1
 ||
 https://surfcommunity.eu/websites/new/dashboard-servers.php | v 6.0.0 | Custom Style
