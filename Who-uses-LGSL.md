@@ -6,6 +6,8 @@
 
 Website | From | Features
 -|-|-
+http://crazybagira.ddns.net/monitoring/ | v 6.1.0 | 
+http://server.rebelsofgaming.net | v 6.1.0 | 
 https://gameserver.egu-community.eu | v 6.1.0 | 
 https://game.lhy.life | v 6.1.0 | 
 http://cs.rgk.ro | v 6.1.0 | 
