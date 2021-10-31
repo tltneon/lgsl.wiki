@@ -6,6 +6,7 @@
 
 Website | From | Features
 -|-|-
+http://server.rebelsofgaming.net | v 6.1.1 |  
 http://servery.hornofmedia.cz | v 6.1.0 | 
 http://crazybagira.ddns.net/monitoring/ | v 6.1.0 | 
 http://server.rebelsofgaming.net | v 6.1.0 | 
