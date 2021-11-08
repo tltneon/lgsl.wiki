@@ -28,6 +28,7 @@ Call of Duty 2 | Call of Duty 2 |
 Call Of Duty 4 | Call Of Duty 4 | 
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
 Call Of Duty: World at War | Call Of Duty: World at War | 
+Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Command and Conquer: Renegade | Command and Conquer: Renegade |
 Conan Exiles | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Contagion | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -54,6 +55,7 @@ F1 Challenge 99-02 | F1 Challenge 99-02 |
 Far Cry | Far Cry | 49124
 FiveM | FiveM / RedM | 30120 | cUrl
 Fistful of Frags | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
+Fortress Forever | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Freelancer | Freelancer | 
 Frontlines: Fuel Of War | Frontlines: Fuel Of War | 5478
 Garry's Mod | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -68,8 +70,10 @@ GTA: Underground Multiplayer (UG:MP) | **San Andreas Multiplayer** | 7777
 GTA: Vice City Multiplayer (VC:MP) | Vice City Multiplayer | 
 GTR 2 | GTR 2 | 
 Half-Life | Half-life Steam Protocol (CS 1.6, etc)<br />Half-Life WON Protocol [OLD] (CS 1.5) | 27015
+Half-Life: Opposing Force | Half-life Steam Protocol (CS 1.6, etc) | 27015
 Half-Life 2 Deathmatch | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Halo | Halo | 
+Hidden: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Hidden and Dangerous 2 | Hidden and Dangerous 2 | 
 Hurtworld | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
 IL-2 Sturmovik | IL-2 Sturmovik | 
@@ -80,12 +84,14 @@ JediKnight: Jedi Academy | JediKnight: Jedi Academy |
 Killing Floor | Killing Floor | 7708<br />7709
 Killing Floor 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Kingpin: Life of Crime | Kingpin: Life of Crime | 31500
+Lambda Wars | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Left 4 Dead<br />Left 4 Dead 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Medal of Honor: Allied Assault | Medal of Honor: Allied Assault | 12300
 Medal of Honor: Allied Assault Breakthrough | Medal of Honor: Allied Assault Breakthrough | 12300
 Medal of Honor: Allied Assault Spearhead | Medal of Honor: Allied Assault Spearhead | 12300
 Medal of Honor: Pacific Assault | Medal of Honor: Pacific Assault | 13300
-Minecraft | Minecraft | 25565
+Mafia II Multiplayer | Mafia II Multiplayer |
+Minecraft<br />Minecraft: Pocket Edition<br />Minecraft: Bedrock Edition | Minecraft | 25565
 Mordhau | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Nascar Thunder 2004 | Nascar Thunder 2004 | 
 NeoTokyo | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -93,6 +99,7 @@ NeverWinter Nights | NeverWinter Nights |
 NeverWinter Nights 2 | NeverWinter Nights 2 | 
 Nexuiz | Nexuiz | 
 No More Room In Hell | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
+Obsidian Conflict | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
 Open Transport Tycoon Deluxe | Open Transport Tycoon Deluxe | 
 Operation Flashpoint | Operation Flashpoint | 
 PainKiller | PainKiller | 3578
@@ -110,6 +117,7 @@ Red Orchestra | Red Orchestra | 7759
 Red Orchestra 2 | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
 RedM | FiveM / RedM | 30120 | cUrl
 rFactor | RFactor | 34297
+Ricochet | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Rust | **Source Protocol ( Half-Life 2, etc. )** | 28025 | bz2
 S.T.A.L.K.E.R. | S.T.A.L.K.E.R. | 5445
 S.T.A.L.K.E.R. Clear Sky | S.T.A.L.K.E.R. Clear Sky | 5445
@@ -152,6 +160,7 @@ Unreal Tournament 2004 | Unreal Tournament 2004 | 7778<br />7787
 Unreal Tournament 3 | Unreal Tournament 3 | 6500
 Unturned | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
 UrbanTerror | UrbanTerror | 27960<br />27970
+Valheim | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Vietcong | Vietcong | 15425
 Vietcong 2 | Vietcong 2 | 19967
 Warfork | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
