@@ -81,6 +81,7 @@ Insurgency | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Insurgency: Sandstorm | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
 JediKnight 2: Jedi Outcast | JediKnight 2: Jedi Outcast | 
 JediKnight: Jedi Academy | JediKnight: Jedi Academy | 
+Just Cause 2 Multiplayer | **Source Protocol ( Half-Life 2, etc. )** | 
 Killing Floor | Killing Floor | 7708<br />7709
 Killing Floor 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Kingpin: Life of Crime | Kingpin: Life of Crime | 31500
