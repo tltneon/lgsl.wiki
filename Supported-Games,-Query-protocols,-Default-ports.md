@@ -14,6 +14,7 @@ ARK: Survival Evolved | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
 ArmA: Armed Assault | ArmA: Armed Assault | 
 ArmA 2<br />ArmA 2: DayZ Mod | ArmA 2 | 
 ArmA 3 | ArmA 3 / DayZ | 2303
+Atlas | **Source Protocol ( Half-Life 2, etc. )** | 57561
 Battlefield 1942 | Battlefield 1942 | 23000
 Battlefield 2 | Battlefield 2 | 29900
 Battlefield 2142 | Battlefield 2142 | 29900
@@ -26,6 +27,7 @@ BrainBreed 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Call Of Duty | Call Of Duty | 
 Call of Duty 2 | Call of Duty 2 | 
 Call Of Duty 4 | Call Of Duty 4 | 
+Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
 Call Of Duty: World at War | Call Of Duty: World at War | 
 Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -53,6 +55,7 @@ Exterminatus | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 F.E.A.R. | F.E.A.R. | 
 F1 Challenge 99-02 | F1 Challenge 99-02 | 
 Far Cry | Far Cry | 49124
+Farming Simulator 19 | Farming Simulator | 8080
 FiveM | FiveM / RedM | 30120 | cUrl
 Fistful of Frags | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Fortress Forever | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -120,7 +123,8 @@ RedM | FiveM / RedM | 30120 | cUrl
 rFactor | RFactor | 34297
 Ricochet | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Rust | **Source Protocol ( Half-Life 2, etc. )** | 28025 | bz2
-S.T.A.L.K.E.R. | S.T.A.L.K.E.R. | 5445
+S.T.A.L.K.E.R.| S.T.A.L.K.E.R. | 5445
+S.T.A.L.K.E.R. Call of Pripyat | S.T.A.L.K.E.R. Call of Pripyat | 5445
 S.T.A.L.K.E.R. Clear Sky | S.T.A.L.K.E.R. Clear Sky | 5445
 Savage | Savage | 
 Savage 2 | Savage 2 | 
@@ -152,6 +156,7 @@ TeamSpeak 3 | TeamSpeak 3 | 10011
 TeaSpeak | TeaSpeak | 10101
 Teeworlds | Teeworlds | 8303
 Terraria | Terraria | 7878
+The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016
 Tribes ( Starsiege ) | Tribes ( Starsiege ) | 7778
 Tribes 2 | Tribes 2 | 7778
 Tribes Vengeance | Tribes Vengeance | 7778
