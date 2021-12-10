@@ -6,6 +6,11 @@
 
 Website | From | Current | Features
 -|-|-|-
+https://hostservers.ro/servere/ | v 6.1.1 | v 6.1.1 |
+http://wkzcommunity.ddns.net/lgsl/ | v 6.1.1 | v 6.1.1 |
+https://geedium.com/apps/lgsl/ | v 6.1.1 | v 6.1.1 |
+http://servers.the-shed.nn.pe | v 6.1.1 | v 6.1.1 |
+https://lgsl.pgaming.hu | v 6.1.1 | v 6.1.1 |
 http://g-tracker.de | v 6.1.1 | v 6.1.1 |
 ||
 servery.hornofmedia.cz | v 6.1.0 | Down
@@ -73,7 +78,7 @@ zero-game.ir/lgsl/index.php | v 5.10.2 | Down
 http://synergy.tf/servers/ | v 5.10.2 | v 5.10.3
 stats.oyunsen.com/ | v 5.10.2 | Down
 persian-games.ir/serverlist.php | v 5.10.2 | Down
-https://www.clan.fungameraltersheim.de/lgsl-master/ | v 5.10.2 | v 5.10.2
+https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2 | v 6.1.1
 redsky-romania.ro | v 5.10.2 | Down | Custom style
 https://emptyspot.net/servidores/ | v 5.10.2 | v 5.10.2
 ||
