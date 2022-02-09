@@ -6,6 +6,13 @@
 
 Website | From | Current | Features
 -|-|-|-
+http://www.livepokemap.fr | v 6.1.1 | v 6.1.1 |
+http://icezone.ro | v 6.1.1 | v 6.1.1 |
+https://supercentral.co/server.php | v 6.1.1 | v 6.1.1 | Custom style
+https://hostservers.ro/servere/ | v 6.1.1 | v 6.1.1 |
+https://geedium.com/lgsl/ | v 6.1.1 | v 6.1.1 |
+https://servers.atomicgamerz.com | v 6.1.1 | v 6.1.1 |
+https://saltybawls.com/lgsl/ | v 6.1.1 | v 6.1.1 |
 https://hostservers.ro/servere/ | v 6.1.1 | v 6.1.1 |
 http://wkzcommunity.ddns.net/lgsl/ | v 6.1.1 | v 6.1.1 |
 https://geedium.com/apps/lgsl/ | v 6.1.1 | v 6.1.1 |
@@ -54,7 +61,7 @@ http://www.warfork.net | v 6.0.0 | v 6.1.0
 ak47.ro/lgsl/ | v 6.0.0 | Down
 https://www.dustarena.net/csgo-server-listesi/ | v 6.0.0 | v 6.0.0
 https://anotherway.lt/lgsl/ | v 6.0.0 | v 6.0.0 | LGSL as Wordpress page; Custom style
-http://bans.noaim.cloud/gs/ | v 6.0.0 | v 6.0.0 | Custom style
+http://bans.noaim.cloud/gs/ | v 6.0.0 | v 6.1.1 | Custom style
 https://valek.net.ru/stats/ | v 6.0.0 | v 6.1.1
 ||
 https://www.urbangamers.dk/LGSL/ | v 5.10.3 | v 5.10.3 | LGSL as module for e107; Custom style
