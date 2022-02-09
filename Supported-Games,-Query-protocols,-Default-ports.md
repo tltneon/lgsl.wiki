@@ -18,7 +18,7 @@ Atlas | **Source Protocol ( Half-Life 2, etc. )** | 57561
 Battlefield 1942 | Battlefield 1942 | 23000
 Battlefield 2 | Battlefield 2 | 29900
 Battlefield 2142 | Battlefield 2142 | 29900
-Battlefield 3 | Battlefield 3 | 
+Battlefield 3 | Battlefield 3 | 47200
 Battlefield 4 | Battlefield 4 | 
 Battlefield Bad Company 2 | Battlefield Bad Company 2 | 48888
 Battlefield Vietnam | Battlefield Vietnam | 23000
@@ -27,6 +27,7 @@ BrainBreed 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Call Of Duty | Call Of Duty | 
 Call of Duty 2 | Call of Duty 2 | 
 Call Of Duty 4 | Call Of Duty 4 | 
+Call of Duty: Black Ops 3 | Call of Duty: Black Ops 3 | 27017
 Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
 Call Of Duty: World at War | Call Of Duty: World at War | 
@@ -54,8 +55,9 @@ Enemy Territory: Quake Wars | Enemy Territory: Quake Wars |
 Exterminatus | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 F.E.A.R. | F.E.A.R. | 
 F1 Challenge 99-02 | F1 Challenge 99-02 | 
+Factorio | Factorio | 34197
 Far Cry | Far Cry | 49124
-Farming Simulator 19 | Farming Simulator | 8080
+Farming Simulator 19 | Farming Simulator _(only ping + name)_ | 8080
 FiveM | FiveM / RedM | 30120 | cUrl
 Fistful of Frags | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Fortress Forever | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -126,6 +128,7 @@ Rust | **Source Protocol ( Half-Life 2, etc. )** | 28025 | bz2
 S.T.A.L.K.E.R.| S.T.A.L.K.E.R. | 5445
 S.T.A.L.K.E.R. Call of Pripyat | S.T.A.L.K.E.R. Call of Pripyat | 5445
 S.T.A.L.K.E.R. Clear Sky | S.T.A.L.K.E.R. Clear Sky | 5445
+Satisfactory | Satisfactory _(only ping + version)_ | 15777
 Savage | Savage | 
 Savage 2 | Savage 2 | 
 SCUM | SCUM |  | cUrl
@@ -174,6 +177,7 @@ Warsow | Warsow |
 Wolfenstein | Wolfenstein | 
 Wolfenstein: Enemy Territory | Wolfenstein: Enemy Territory | 
 Wolfenstein: Return To Castle Wolfenstein | Wolfenstein: Return To Castle Wolfenstein | 
+World of Warcraft | World of Warcraft _(only ping)_ | 8085
 Zombie Master 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Zombie Panic! | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Zombie Panic: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
