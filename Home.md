@@ -11,7 +11,7 @@
 ### [Guide: Make custom style](https://github.com/tltneon/lgsl/wiki/How-to-Make-own-style)
 ### [Help us: Translate LGSL](https://github.com/tltneon/lgsl/wiki#how-do-i-change-language)
 ### [Leave the feedback](https://docs.google.com/forms/d/e/1FAIpQLScx9zlMNvjpR3xUE-OZSttdGRojmncMU037LOk-c9mYIFYBdQ/viewform)
-### [Donate on Patreon!](https://www.patreon.com/user?u=22162275&fan_landing=true)
+### [Donate on Patreon!](https://www.patreon.com/ru_neon)
 
 [![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/archive/master.zip)
 [![Packagist](https://img.shields.io/packagist/l/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/blob/master/LICENSE)
