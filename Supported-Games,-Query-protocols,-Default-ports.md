@@ -26,7 +26,7 @@ Black Mesa | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 BrainBreed 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Call Of Duty | Call Of Duty | 
 Call of Duty 2 | Call of Duty 2 | 
-Call Of Duty 4<br />CoD4X Mod | Call Of Duty 4 |
+Call Of Duty 4<br />CoD4X Mod | Call Of Duty 4 / CoD4X |
 Call of Duty: Black Ops 3 | Call of Duty: Black Ops 3 | 27017
 Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
