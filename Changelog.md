@@ -5,6 +5,15 @@
 
 ## [Download releases](https://github.com/tltneon/lgsl/releases)
 
+#### v6.2.0 (upcoming)
+- **Added Factorio, Black Ops 3, S.T.A.L.K.E.R. COP, Mafia 2: MP, Just Cause 2: MP support**
+- **Added Satisfactory, World of Warcraft, Farming Simulator support (only online-offline status)**
+- **Fixed FiveM, Battlefield 3, Minecraft protocols**
+- **New game icons**
+- **Userbar & Charts improvements**
+- **Romanian language**
+	- *Thanks to [@BaxAndrei](https://github.com/BaxAndrei)*
+- * Tested on PHP 8.2.0-dev
 #### v6.1.0
 - **LGSL now has native history chart: records server status and players count at last 24 hours**
 - **Available Flag-icon script: replacing standard icons to svg from flag-icon-css**
@@ -12,9 +21,8 @@
 - **Added RedM support**
 - **New game icons**
 - **Minor fixes**
-- * Tested on PHP 8.1.0-dev
 #### v6.0.1
-- **New Style: Cards** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl9/index.php)]
+- **New Style: Cards** [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#cards-style)]
 - **Selecting active scripts on install page**
 - **Available Map Preview script**
 - **New game icons**
@@ -40,13 +48,13 @@
 #### v5.10.2
 - **LGSL now with IMG Mod!**
 	- *Author playzone46@yandex.ru*
-- **Added Material Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl6/index.php)]
+- **Added Material Style** [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#material-design-style)]
 - **Improvements to all styles**
 - **Better installation page with various settings**
 - **Rewrited main info table**
 - **Default icons now has bigger resolution**
 	- *Now you can use bigger map images*
-- **Added Wallpaper Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl8/index.php)]
+- **Added Wallpaper Style** [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#wallpaper-style)]
 #### v5.10.1
 - **Menu in the top of page** (_also now you can enter the admin page thru the clicking on top right corner of the page_)
 - **Further adaptiveness to different resolutions**
@@ -56,14 +64,14 @@
 - **Styles now has better view on mobile devices**
 - **Most popular game icons changed to 64x64 resolution**
 #### v5.9.6
-- **Added Parallax Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl5/index.php)]
+- **Added Parallax Style** [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#parallax-style)]
 - **Added German languages**
 	- *Thanks to [@ctannurella](https://github.com/ctannurella)*
 - **Default style was changed to: Darken**
 - **Added support to including js files in _lgsl_config.php_**
 #### v5.9.4
 - **More custom CSS classes for changing styles**
-- **Added OGP Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl4/index.php)]
+- **Added OGP Style** [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#ogp-style)]
 	- *Author [@oNdsen](https://github.com/oNdsen)*
 - **Added a few game icons**
 - **Added French and Spanish languages**
@@ -71,17 +79,17 @@
 - **Added Czech, Bulgarian language**
 - **Changed HL Game Links to _steam://ip:port_ protocol**
 #### v5.9.3
-- **Added Darken Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl2/index.php)]
+- **Added Darken Style** [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#darken-style)]
 - **Added favicon to _\lgsl_files\other\favicon.ico_**
 - **Added translation feature**
 	- [*You can help to translate LGSL to your language!*](https://github.com/tltneon/lgsl/tree/master/lgsl/lgsl_files/languages)
 - **Added Russian language**
 #### v5.9.2
 - **Now LGSL can use custom styles**
-- **Added Breeze Style** [[Live Demo](http://lgsl-demo.freesite.vip/lgsl/index.php)]
+- **Added Breeze Style** [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#breeze-style)]
 - **Default style was changed to: Breeze**
 	- *Suggest your custom styles!*
-	- *Classic style is still exists to use* [[Live Demo](http://lgsl-demo.freesite.vip/lgsl3/index.php)]
+	- *Classic style is still exists to use* [[Screenshots](https://github.com/tltneon/lgsl/wiki/Styles#classic-style)]
 #### v5.8.2
 - **LGSL now working with PHP 7+**
 - **Added game types:**
