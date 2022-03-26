@@ -1,5 +1,21 @@
 Here is a list of supported games so far. Some gamemodes not included yet. If you see bold text on the right side that's query type you need to choose for that game.
 
+## Introduction
+Before adding game to your LGSL you need to choose right query protocol.
+
+Query protocol name may not equal to game name.
+
+Even if game not presented in that list you can try to look any similar protocol that can be worked.
+
+Explanation of entries of table:
+* Game - game name of server that you play.
+* Query protocol - query protocol that need to be choosed for that game
+* Default Query Port - default port that can frequently servers uses. **C = Q** is when connection port equals to query port.
+* Required PHP Libs - some games can't be queried without certain libs. You need to enable it in php.ini
+
+**Tip:** Press Ctrl + F for search game name.
+
+## List of games
 Game | Query Protocol | Default<br />Query<br />Port | Required<br />PHP<br />Libs
 -|-|-|-
 7 Days To Die | **Source Protocol ( Half-Life 2, etc. )** | 26900 | bz2
@@ -26,11 +42,12 @@ Black Mesa | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 BrainBreed 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Call Of Duty | Call Of Duty | 
 Call of Duty 2 | Call of Duty 2 | 
-Call Of Duty 4<br />CoD4X Mod | Call Of Duty 4 / CoD4X |
+Call Of Duty 4<br />CoD4X Mod<br />IW3xo | Call Of Duty 4 / CoD4X | C = Q
 Call of Duty: Black Ops 3 | Call of Duty: Black Ops 3 | 27017
+Call of Duty: Modern Warfare 2<br />IW4x | **Call Of Duty 4 / CoD4X** | C = Q
 Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
-Call Of Duty: World at War | Call Of Duty: World at War | 
+Call Of Duty: World at War<br />T4M | Call Of Duty: World at War | 
 Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Command and Conquer: Renegade | Command and Conquer: Renegade |
 Conan Exiles | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -57,7 +74,7 @@ F.E.A.R. | F.E.A.R. |
 F1 Challenge 99-02 | F1 Challenge 99-02 | 
 Factorio | Factorio | 34197
 Far Cry | Far Cry | 49124
-Farming Simulator 19 | Farming Simulator _(only ping + name)_ | 8080
+Farming Simulator 19 | Farming Simulator<br />_(only online status + name)_ | 8080
 FiveM | FiveM / RedM | 30120 | cUrl
 Fistful of Frags | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Fortress Forever | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
@@ -128,7 +145,7 @@ Rust | **Source Protocol ( Half-Life 2, etc. )** | 28025 | bz2
 S.T.A.L.K.E.R.| S.T.A.L.K.E.R. | 5445
 S.T.A.L.K.E.R. Call of Pripyat | S.T.A.L.K.E.R. Call of Pripyat | 5445
 S.T.A.L.K.E.R. Clear Sky | S.T.A.L.K.E.R. Clear Sky | 5445
-Satisfactory | Satisfactory _(only ping + version)_ | 15777
+Satisfactory | Satisfactory<br />_(only online status + version)_ | 15777
 Savage | Savage | 
 Savage 2 | Savage 2 | 
 SCUM | SCUM |  | cUrl
@@ -177,10 +194,11 @@ Warsow | Warsow |
 Wolfenstein | Wolfenstein | 
 Wolfenstein: Enemy Territory | Wolfenstein: Enemy Territory | 
 Wolfenstein: Return To Castle Wolfenstein | Wolfenstein: Return To Castle Wolfenstein | 
-World of Warcraft | World of Warcraft _(only ping)_ | 8085
+World of Warcraft | World of Warcraft<br />_(only online status)_ | 8085
 Zombie Master 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Zombie Panic! | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Zombie Panic: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
+
 
 Still trouble?
 > Try query port as connection port + 1.
