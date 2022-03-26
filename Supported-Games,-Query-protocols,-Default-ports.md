@@ -44,10 +44,12 @@ Call Of Duty | Call Of Duty |
 Call of Duty 2 | Call of Duty 2 | 
 Call Of Duty 4<br />CoD4X Mod<br />IW3xo | Call Of Duty 4 / CoD4X | C = Q
 Call of Duty: Black Ops 3 | Call of Duty: Black Ops 3 | 27017
+Call of Duty: Ghosts<br />IW6x | Call Of Duty (IW5, IW6x) | C = Q
 Call of Duty: Modern Warfare 2<br />IW4x | **Call Of Duty 4 / CoD4X** | C = Q
 Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017
+Call of Duty: MW3 IW5 | Call Of Duty (IW5, IW6x) | C = Q
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
-Call Of Duty: World at War<br />T4M | Call Of Duty: World at War | 
+Call Of Duty: World at War<br />T4M | Call Of Duty: World at War | C = Q
 Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Command and Conquer: Renegade | Command and Conquer: Renegade |
 Conan Exiles | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
