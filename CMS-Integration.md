@@ -12,7 +12,7 @@ PHPBB | v3.2+ | [Download](https://github.com/impossibleartist/phpBB_LGSL) / [Mi
 **connect_port** - _server connection port_, <br />
 **query_port** - _server query port_, <br />
 **software_port** - _server software port (mostly equal to 0)_, <br />
-**flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
+**flags** - _"s" for main info, "e" for extra data and settings, "p" for players data, "c" for cached data_.<br /><br />
 **Example of using LGSL:**<br />
 ```php
 <?php
@@ -22,6 +22,9 @@ PHPBB | v3.2+ | [Download](https://github.com/impossibleartist/phpBB_LGSL) / [Mi
 ?>
 ```
 
+### Examples
+
+#### Laravel: https://github.com/tltneon/lgsl/issues/94#issuecomment-1038129731
 ***
 
 #### Outdated (need to upgrade)
