@@ -31,6 +31,7 @@ ArmA: Armed Assault | ArmA: Armed Assault |
 ArmA 2<br />ArmA 2: DayZ Mod | ArmA 2 | 
 ArmA 3 | ArmA 3 / DayZ | 2303
 Atlas | **Source Protocol ( Half-Life 2, etc. )** | 57561
+Battalion 1944 | **Source Protocol ( Half-Life 2, etc. )** | 7777 | C + 3
 Battlefield 1942 | Battlefield 1942 | 23000
 Battlefield 2 | Battlefield 2 | 29900
 Battlefield 2142 | Battlefield 2142 | 29900
@@ -63,6 +64,7 @@ Counter-Strike: Global Offensive |  **Source Protocol ( Half-Life 2, etc. )** | 
 Crysis | Crysis | 
 Crysis Wars | Crysis Wars | 
 Cube Engine<br />AssaultCube<br />Cube 2: Sauerbraten<br />Blood Frontier | Cube Engine | 28786
+Dark and Light | **Source Protocol ( Half-Life 2, etc. )** | 7777 | 27015
 Day of Defeat | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Day of Defeat: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 DayZ Standalone | **Source Protocol ( Half-Life 2, etc. )** | 27016<br />27116<br />27216 | bz2
