@@ -4,19 +4,28 @@
 [@poxmel](https://profiles.wordpress.org/poxmel/) https://fancs.ru for active testing of LGSL - https://lgsl.fancs.ru<br />
 [@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
 
+### Oldies
+Website | Since
+-|-
+http://isti.ca/lgsl/ | v 5.9.6
+https://servers.avaloncs.group/ | v 5.10.0
+https://emptyspot.net/servidores/ | v 5.10.2
+https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2
+http://www.adryady.ro/lgs/ | v 5.10.2
+https://lgsl.pgaming.hu/ | v 5.10.2 | v 5.10.2
+
+### Newbies
+
 Website | From | Current | Features
 -|-|-|-
-http://www.livepokemap.fr | v 6.1.1 | v 6.1.1 |
+https://www.foxtare.com/lgsl/ | v 6.1.1 | v 6.1.1 |
+livepokemap.fr | v 6.1.1 | Down |
 http://icezone.ro | v 6.1.1 | v 6.1.1 |
-https://supercentral.co/server.php | v 6.1.1 | v 6.1.1 | Custom style
-https://hostservers.ro/servere/ | v 6.1.1 | v 6.1.1 |
 https://geedium.com/lgsl/ | v 6.1.1 | v 6.1.1 |
 https://servers.atomicgamerz.com | v 6.1.1 | v 6.1.1 |
 https://saltybawls.com/lgsl/ | v 6.1.1 | v 6.1.1 |
-https://hostservers.ro/servere/ | v 6.1.1 | v 6.1.1 |
-http://wkzcommunity.ddns.net/lgsl/ | v 6.1.1 | v 6.1.1 |
-https://geedium.com/apps/lgsl/ | v 6.1.1 | v 6.1.1 |
-http://servers.the-shed.nn.pe | v 6.1.1 | v 6.1.1 |
+wkzcommunity.ddns.net/lgsl/ | v 6.1.1 | Down |
+servers.the-shed.nn.pe | v 6.1.1 | Down |
 https://lgsl.pgaming.hu | v 6.1.1 | v 6.1.1 |
 http://g-tracker.de | v 6.1.1 | v 6.1.1 |
 ||
@@ -27,7 +36,7 @@ https://gameserver.egu-community.eu | v 6.1.0 | v 6.1.0 |
 https://game.lhy.life | v 6.1.0 | v 6.1.0 | 
 cs.rgk.ro | v 6.1.0 | Down 
 servers.oniplay.eu | v 6.1.0 | Down
-http://cs.jungleee.eu/servers/index.php | v 6.1.0 | v 6.1.0 | 
+cs.jungleee.eu/servers/index.php | v 6.1.0 | Down | 
 fenix-amora-community.de/lgsl/ | v 6.1.0 | Down
 https://darkwarriors.me/lgsl/ | v 6.1.0 | v 6.1.0 | 
 http://www.insanegaming.se/lgsl/ | v 6.1.0 | v 6.1.0 | 
@@ -78,7 +87,7 @@ http://anarchist-fortress.com/servers/ | v 5.10.3 | v 5.10.3
 ||
 https://lgsl.pgaming.hu/ | v 5.10.2 | v 5.10.2
 http://www.adryady.ro/lgs/ | v 5.10.2 | v 5.10.2
-http://su-data.com/lgsl/ | v 5.10.2 | v 5.10.2
+su-data.com/lgsl/ | v 5.10.2 | Down
 gamer4life.org/ | v 5.10.2 | Down
 gubbkullen.se/lgsl/ | v 5.10.2 | Down
 zero-game.ir/lgsl/index.php | v 5.10.2 | Down
@@ -89,7 +98,7 @@ https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2 | v 6.1.1
 redsky-romania.ro | v 5.10.2 | Down | Custom style
 https://emptyspot.net/servidores/ | v 5.10.2 | v 5.10.2
 ||
-hd.cloudx.me/ | v 5.10.1
+hd.cloudx.me/ | v 5.10.1 | Down
 anti.site.nfoservers.com/ | v 5.10.1 | Down
 anti-clan.com/index.php | v 5.10.1 | Down | LGSL as module for Nuke Evolution
 orengames.ru/lgsl/ | v 5.10.1 | Down
