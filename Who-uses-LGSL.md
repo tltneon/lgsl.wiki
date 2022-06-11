@@ -18,6 +18,9 @@ https://lgsl.pgaming.hu/ | v 5.10.2 | v 5.10.2
 
 Website | From | Current | Features
 -|-|-|-
+http://soulnetworks.kryptonnetworks.net/lgsl/ | v 6.2.0 | v 6.2.0 |
+https://looscommunity.xyz/servers/ | v 6.2.0 | v 6.2.0 |
+||
 https://www.foxtare.com/lgsl/ | v 6.1.1 | v 6.1.1 |
 livepokemap.fr | v 6.1.1 | Down |
 http://icezone.ro | v 6.1.1 | v 6.1.1 |
