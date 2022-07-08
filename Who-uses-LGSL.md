@@ -34,7 +34,7 @@ http://g-tracker.de | v 6.1.1 | v 6.1.1 |
 ||
 servery.hornofmedia.cz | v 6.1.0 | Down
 crazybagira.ddns.net/monitoring/ | v 6.1.0 | Down
-http://server.rebelsofgaming.net | v 6.1.0 | v 6.1.1 | 
+http://server.rebelsofgaming.net | v 6.1.0 | v 6.2.0 | 
 https://gameserver.egu-community.eu | v 6.1.0 | v 6.1.0 | 
 https://game.lhy.life | v 6.1.0 | v 6.1.0 | 
 cs.rgk.ro | v 6.1.0 | Down 
