@@ -45,8 +45,8 @@ Call Of Duty | Call Of Duty |
 Call of Duty 2 | Call of Duty 2 | 
 Call Of Duty 4<br />CoD4X Mod<br />IW3xo | Call Of Duty 4 / CoD4X | C = Q
 Call of Duty: Black Ops 3 | Call of Duty: Black Ops 3 | 27017
-Call of Duty: Ghosts<br />IW6x | Call Of Duty (IW5, IW6x) | C = Q
-Call of Duty: Modern Warfare 2<br />IW4x | **Call Of Duty 4 / CoD4X** | C = Q
+Call of Duty: Ghosts<br />IW4x<br />IW6x | Call Of Duty (IW5, IW6x) | C = Q
+Call of Duty: Modern Warfare 2 | **Call Of Duty 4 / CoD4X** | C = Q
 Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017
 Call of Duty: MW3 IW5 | Call Of Duty (IW5, IW6x) | C = Q
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
@@ -73,6 +73,7 @@ Discord | Discord | - | cUrl
 Doom | Doom - Skulltag<br />Doom - ZDaemon | 
 Doom 3 | Doom 3 | 
 Enemy Territory: Quake Wars | Enemy Territory: Quake Wars | 
+Euro Truck Simulator 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015<br />Q = C + 1
 Exterminatus | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 F.E.A.R. | F.E.A.R. | 
 F1 Challenge 99-02 | F1 Challenge 99-02 | 
