@@ -5,7 +5,19 @@
 
 ## [Download releases](https://github.com/tltneon/lgsl/releases)
 
-#### v6.2.0 (upcoming)
+#### v7.0.0 ([wip](https://github.com/tltneon/lgsl/tree/lgsl7))
+- **Rewrited LGSL using OOP**
+- **Added dynamic sorting by server name, players count, map and address**
+- **Added Details sort plugin: sorting by clicking on headings of column**
+- **Minor fixes**
+#### v6.2.1 (upcoming)
+- **Added Euro Truck Simulator 2, Mumble, ECO support**
+- **Updating languages**
+	- *Thanks to [@AunePVP](https://github.com/AunePVP)*
+	- *Thanks to [@BaxAndrei](https://github.com/BaxAndrei)*
+	- *Thanks to [@TolikCorp](https://github.com/TolikCorp)*
+- **Minor fixes**
+#### v6.2.0
 - **Added Factorio, Black Ops 3, S.T.A.L.K.E.R. COP, Mafia 2: MP, Just Cause 2: MP support**
 - **Added Satisfactory, World of Warcraft, Farming Simulator support (only online-offline status)**
 - **Fixed FiveM, Battlefield 3, Minecraft protocols**
