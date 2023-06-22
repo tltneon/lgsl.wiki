@@ -137,6 +137,7 @@ For example, we have any CS:GO server with map de_dust2. So to add map image we 
 
 Most common images you can download from [here](https://www.dropbox.com/s/0zzbybp8cokngs6/lgsl_map_images_standard.zip?dl=0).
 
+[lgsl-v6.2.0.zip](https://github.com/tltneon/lgsl/files/11834953/lgsl-v6.2.0.zip)
 
 ## How can I help with .. ?
 Mainly we need to help with finding bugs and to help to translate to any language.<br />
