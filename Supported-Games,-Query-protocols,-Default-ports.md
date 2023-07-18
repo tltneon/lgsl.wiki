@@ -60,6 +60,7 @@ Counter-Strike 2D | Counter-Strike 2D | 36963
 Counter-Strike Condition Zero | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Counter Strike: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Counter-Strike: Global Offensive |  **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
+Cryofall | Cryofall | C = Q | 
 Crysis | Crysis | 
 Crysis Wars | Crysis Wars | 
 Cube Engine<br />AssaultCube<br />Cube 2: Sauerbraten<br />Blood Frontier | Cube Engine | 28786
