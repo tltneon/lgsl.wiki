@@ -43,14 +43,13 @@ Black Mesa | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 BrainBreed 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Call Of Duty | Call Of Duty | 
 Call of Duty 2 | Call of Duty 2 | 
-Call Of Duty 4<br />CoD4X Mod<br />IW3xo | Call Of Duty 4 / CoD4X | C = Q
+Call Of Duty 4: Modern Warfare (CoD4X Mod)<br />Call of Duty: Black Ops 2 (T6) | Call Of Duty 4 / CoD4X | C = Q
 Call of Duty: Black Ops 3 | Call of Duty: Black Ops 3 | 27017
-Call of Duty: Ghosts<br />IW4x<br />IW6x | Call Of Duty (IW5, IW6x) | C = Q
+Call Of Duty 4: Modern Warfare (IW3xo)<br>Call of Duty: Advanced Warfare (S1)<br>Call of Duty: Ghosts (IW6)<br>Call of Duty: Modern Warfare 2 (IW4x)<br>Call of Duty: Modern Warfare 3 (IW5)<br />Call Of Duty: World at War (IW6x)<br>Call Of Duty: Modern Warfare Remastered (H1) | Call Of Duty (IW5, IW6x) | C = Q
 Call of Duty: Modern Warfare 2 | **Call Of Duty 4 / CoD4X** | C = Q
 Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017
-Call of Duty: MW3 IW5 | Call Of Duty (IW5, IW6x) | C = Q
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
-Call Of Duty: World at War<br />T4M | Call Of Duty: World at War | C = Q
+Call Of Duty: World at War | Call Of Duty: World at War | C = Q
 Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Command and Conquer: Renegade | Command and Conquer: Renegade |
 Conan Exiles | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
