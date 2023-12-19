@@ -2,7 +2,7 @@
 
 ### Special thanks to:
 [@poxmel](https://profiles.wordpress.org/poxmel/) https://fancs.ru for active testing of LGSL - https://lgsl.fancs.ru<br />
-[@Jimmi08](https://github.com/Jimmi08) https://wastedgoats.com/ for updating LGSL for e107 CMS - https://e107.org/plugins/?id=967
+[@Jimmi08](https://github.com/Jimmi08) https://urbangamers.dk/ for updating LGSL for e107 CMS - https://github.com/Jimako-e107-plugins/lgsl
 
 ### Oldies
 Website | Since
