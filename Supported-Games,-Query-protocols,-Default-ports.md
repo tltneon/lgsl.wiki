@@ -89,11 +89,10 @@ Garry's Mod | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Ghost Recon | Ghost Recon | 2348
 Ghost Recon: Advanced Warfighter | Ghost Recon: Advanced Warfighter | 
 Ghost Recon: Advanced Warfighter 2 | Ghost Recon: Advanced Warfighter 2 | 34298
-GTA: Criminal Russia (CR:MP) | **San Andreas Multiplayer** | 7777<br />C = Q
+GTA Connected | GTA Connected | 22000
 GTA: Multi Theft Auto (MTA) | Multi Theft Auto | 22126
+GTA: San Andreas Multiplayer (SA:MP)<br>GTA: Criminal Russia (CR:MP)<br>GTA: Underground Multiplayer (UG:MP) | **San Andreas Multiplayer** | 7777<br />C = Q
 GTA: RAGE Multiplayer | Rage:MP | 22005 | cUrl
-GTA: San Andreas Multiplayer (SA:MP) | San Andreas Multiplayer | 7777<br />C = Q
-GTA: Underground Multiplayer (UG:MP) | **San Andreas Multiplayer** | 7777<br />C = Q
 GTA: Vice City Multiplayer (VC:MP) | Vice City Multiplayer | 8192<br />C = Q
 GTR 2 | GTR 2 | 
 Half-Life | Half-life Steam Protocol (CS 1.6, etc)<br />Half-Life WON Protocol [OLD] (CS 1.5) | 27015
@@ -118,9 +117,10 @@ Medal of Honor: Allied Assault | Medal of Honor: Allied Assault | 12300
 Medal of Honor: Allied Assault Breakthrough | Medal of Honor: Allied Assault Breakthrough | 12300
 Medal of Honor: Allied Assault Spearhead | Medal of Honor: Allied Assault Spearhead | 12300
 Medal of Honor: Pacific Assault | Medal of Honor: Pacific Assault | 13300
+Mafia Connected | Mafia Connected | 
 Mafia II Multiplayer | Mafia II Multiplayer |
-Minecraft<br />Minecraft: Pocket Edition | Minecraft | 25565
-Minecraft: Bedrock Edition | **Minecraft** | 19132
+Minecraft | Minecraft | 25565
+Minecraft: Bedrock Edition<br />Minecraft: Pocket Edition | **Minecraft** | 19132
 Mordhau | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Mumble <br>_(Mumble must have [CVP](https://wiki.mumble.info/wiki/Channel_Viewer_Protocol))_ | Mumble | 64738 | 
 Nascar Thunder 2004 | Nascar Thunder 2004 | 
@@ -163,6 +163,7 @@ Serious Sam: The First Encounter HD | **Source Protocol ( Half-Life 2, etc. )** 
 Serious Sam: The Second Encounter HD | **Source Protocol ( Half-Life 2, etc. )** |   | bz2
 Serious Sam 3 | **Source Protocol ( Half-Life 2, etc. )** |  | bz2
 Shattered Horizon | Shattered Horizon | 
+Sonic Robo Blast 2 | Sonic Robo Blast 2 | 5029
 Soldat | Soldat | 23196
 Soldier of Fortune 2 | Soldier of Fortune 2 | 
 Space Engineers | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
