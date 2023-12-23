@@ -1,12 +1,61 @@
-# Hello and welcome to LGSL Wiki!
-### Visit for the first time? > Leave the Star and Fork LGSL Repo!
-[![GitHub followers](https://img.shields.io/github/followers/tltneon?style=for-the-badge)](https://github.com/tltneon?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/stargazers) [![GitHub forks](https://img.shields.io/github/forks/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/fork)
-### Requirements
-![PHP](https://img.shields.io/badge/PHP-5.4--8.x-brightgreen?style=for-the-badge&logo=php)
-![MySQL](https://img.shields.io/badge/MySQL-5.5.27--8.0.x-brightgreen?style=for-the-badge&logo=mysql) or
-![MariaDB](https://img.shields.io/badge/MariaDB-5.5--10.5.x-brightgreen?style=for-the-badge&logo=mariadb)
+# Hello and welcome to LGSL Wiki! [![GitHub stars](https://img.shields.io/github/stars/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/stargazers) [![GitHub forks](https://img.shields.io/github/forks/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/fork)
+<div align="right">Visit for the first time? => Leave the Star and Fork LGSL Repo!</div>
 
-# Main links
+## Download
+<table>
+<th></th>
+<th>v6 (TLS, stable)</th>
+<th>v7 (DEV, unstable)</th>
+<tr>
+<th>Download</th>
+<td><a href="https://github.com/tltneon/lgsl/archive/master.zip">Download latest</a></td>
+<td><a href="https://github.com/tltneon/lgsl/archive/lgsl7.zip">Download latest</a></td>
+</tr>
+<tr>
+<th>Environment</th>
+<td><img src="https://img.shields.io/badge/PHP-5.4+-brightgreen?style=for-the-badge&logo=php">
+<img src="https://img.shields.io/badge/MySQL-5.5+-brightgreen?style=for-the-badge&logo=mysql">
+<img src="https://img.shields.io/badge/MariaDB-5.5+-brightgreen?style=for-the-badge&logo=mariadb"></td>
+<td><img src="https://img.shields.io/badge/PHP-7.1+-brightgreen?style=for-the-badge&logo=php">
+<img src="https://img.shields.io/badge/MySQL-5.5+-brightgreen?style=for-the-badge&logo=mysql">
+<img src="https://img.shields.io/badge/MariaDB-5.5+-brightgreen?style=for-the-badge&logo=mariadb">
+<img src="https://img.shields.io/badge/SQLite-3-brightgreen?style=for-the-badge&logo=sqlite">
+<img src="https://img.shields.io/badge/PostgreSQL-12+-brightgreen?style=for-the-badge&logo=postgresql"></td>
+</tr>
+<tr>
+<th></th>
+<td>Easily updates from oldest versions of LGSL</td>
+<td>May be incompatible with older versions</td>
+</tr>
+</table>
+
+## Install with Composer
+```
+composer require tltneon/lgsl 7.0.0
+```
+Querying:
+```php
+<?php
+include("vendor/autoload.php");
+$server = new tltneon\LGSL\Server([
+	'type' => 'urbanterror',
+	'ip' => '85.27.184.76',
+	'c_port' => 27961,
+	'q_port' => 27961,
+]);
+$server->lgsl_live_query();
+?>
+```
+Printing:
+```php
+<p>Name: <?= $server->get_name(); ?></p>
+<p>Players: <?= $server->get_players_count(); ?></p>
+<p>Map: <?= $server->get_map(); ?></p>
+<p>IP: <?= $server->get_ip(); ?>:<?= $server->get_c_port(); ?></p>
+<p><a href="<?= $server->get_software_link(); ?>">Connect!</a></p>
+```
+
+# Top links
 ### [Guide: How to install LGSL (standalone)](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
 ### [Guide: Make custom style](https://github.com/tltneon/lgsl/wiki/How-to-Make-own-style)
 ### [Help us: Translate LGSL](https://github.com/tltneon/lgsl/wiki#how-do-i-change-language)
@@ -17,18 +66,6 @@
 [![Packagist](https://img.shields.io/packagist/l/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/blob/master/LICENSE)
 
 # FAQ
-## Fast start? (using LGSL as PHP library)
-1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl`
-2. Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:
-**protocol** - _server query protocol_, **ip** - _your server ip_, **connect_port** - _server connection port_, **query_port** - _server query port_, **software_port** - _server software port (mostly equal to 0)_, **flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
-**Example of using LGSL:**<br />
-```php
-<?php
-  include('lgsl/lgsl_files/lgsl_class.php');
-  $result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
-  print_r($result); // there is will be an array of result of querying
-?>
-```
 ## How to upgrade LGSL?
 1. Download [stable version](https://github.com/tltneon/lgsl/releases) or [latest commit](https://github.com/tltneon/lgsl/archive/master.zip). _(*Note that commit can have any bugs)_
 2. Backup your LGSL.
