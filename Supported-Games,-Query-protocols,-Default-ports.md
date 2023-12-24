@@ -59,7 +59,7 @@ Counter-Strike 1.6 | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Counter-Strike 2D | Counter-Strike 2D | 36963
 Counter-Strike Condition Zero | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Counter Strike: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
-Counter-Strike: Global Offensive |  **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
+Counter-Strike 2 |  **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 Cryofall | Cryofall | 6000<br>C = Q | 
 Crysis | Crysis | 
 Crysis Wars | Crysis Wars | 
@@ -69,6 +69,7 @@ Day of Defeat | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
 Day of Defeat: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | bz2
 DayZ Standalone | **Source Protocol ( Half-Life 2, etc. )** | 27016<br />27116<br />27216 | bz2
 Deer Hunter 2005 | Deer Hunter 2005 | 34567
+Dino D-Day | **Source Protocol ( Half-Life 2, etc. )** | 
 Discord | Discord | - | cUrl
 Doom | Doom - Skulltag<br />Doom - ZDaemon | 
 Doom 3 | Doom 3 | 
@@ -141,6 +142,7 @@ Project Zomboid | **Source Protocol ( Half-Life 2, etc. )** | 16261 | bz2
 Quake 2 | Quake 2 | 
 Quake 3 | Quake 3 | 27960
 Quake 4 | Quake 4 | 
+Quake Live | **Source Protocol ( Half-Life 2, etc. )** | C = Q
 Quake World | Quake World | 
 Raven Shield | Raven Shield | 
 Red Orchestra | Red Orchestra | 7759
@@ -185,6 +187,7 @@ TeaSpeak | TeaSpeak | 10101
 Teeworlds | Teeworlds | 8303
 Terraria | Terraria | 7878
 The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016
+The Ship | **Source Protocol ( Half-Life 2, etc. )** | 27016
 Tribes ( Starsiege ) | Tribes ( Starsiege ) | 7778
 Tribes 2 | Tribes 2 | 7778
 Tribes Vengeance | Tribes Vengeance | 7778
