@@ -36,14 +36,14 @@ composer require tltneon/lgsl 7.0.0
 Querying:
 ```php
 <?php
-include("vendor/autoload.php");
-$server = new tltneon\LGSL\Server([
+  include("vendor/autoload.php");
+  $server = new tltneon\LGSL\Server([
 	'type' => 'urbanterror',
 	'ip' => '85.27.184.76',
 	'c_port' => 27961,
 	'q_port' => 27961,
-]);
-$server->lgsl_live_query();
+  ]);
+  $server->lgsl_live_query();
 ?>
 ```
 Printing:
@@ -56,10 +56,10 @@ Printing:
 ```
 
 # Top links
-### [Guide: How to install LGSL (standalone)](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
+### [Guide: How to install LGSL v6](https://github.com/tltneon/lgsl/wiki/How-to-install-LGSL)
+### [Supported games](https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports)
 ### [Guide: Make custom style](https://github.com/tltneon/lgsl/wiki/How-to-Make-own-style)
-### [Help us: Translate LGSL](https://github.com/tltneon/lgsl/wiki#how-do-i-change-language)
-### [Leave the feedback](https://docs.google.com/forms/d/e/1FAIpQLScx9zlMNvjpR3xUE-OZSttdGRojmncMU037LOk-c9mYIFYBdQ/viewform)
+### [Translate LGSL](https://github.com/tltneon/lgsl/wiki#how-do-i-change-language)
 ### [Donate on Patreon!](https://www.patreon.com/ru_neon)
 
 [![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/tltneon/lgsl?style=for-the-badge)](https://github.com/tltneon/lgsl/archive/master.zip)
@@ -73,21 +73,13 @@ Printing:
 3.1 Check out your **lgsl_config.php** and new one - there are can be several changes.
 4. If everything is good - now you have most latest version of LGSL.
 * In other cases just roll back to your backup version.
+If you try to upgrade to LGSL v7, I recommend to do clean install.
 ## How to go to Admin panel?
 There are two ways you can enter the Admin panel: _(Note that you need to install LGSL first)_
 1. Just typing http://*your_website*/lgsl_folder/admin.php (For example: http://*your_website*/lgsl/admin.php)
-2. Clicking on the top right corner of the page. Cheers, you just found a hidden link, ha-ha.
+2. Or clicking on the top right corner of the page. Cheers, you just found a hidden link, ha-ha.
 ## How to add servers to website's sidebar?
-1. Set zone option to 1 at servers you need to show (at admin panel)
-2. Add code to your website:
-```php
-<?php
-  $lgsl_zone_number = 1;
-  $output = "";
-  require "lgsl/lgsl_files/lgsl_zone.php"; // note: you need to check route to that file!
-  echo $output;
-?> 
-```
+There are several ways to do that. See [[Server banners]]
 ## How to make backup?
 1. Open http://*your_website*/lgsl_files/lgsl_export.php
 2. Copy whereever you need and save.
@@ -131,14 +123,17 @@ For example, you can export enabled servers sorted by type as xml: http://*your_
   $lgsl_config['url_path'] = "http://*your_website*/folder/gameservers/lgsl_files/";
 
 # Troubleshooting with adding game server
-## There is no game that I want to add!
-Note that most of games builded on similar query protocols so they are grouped. Note that most of games builded on similar query protocols so they are grouped. To choose right game type, go to: https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports
-## My server won't working!!
+## There is no game that I'm looking for!
+If you not found a game in admin panel, visit [that page](https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports)
+
+Most of games builded on similar query protocols so they are grouped and you can try to find out by yourself.
+
+If you want to add any new game to that list, just create a new issue like [that one](https://github.com/tltneon/lgsl/issues/145).
+## My server isn't working!
 Before you say that LGSL isn't works:
-1. Make sure your web hosting has open ports and allow to sending requests to game servers.
-1. Make sure you're entered right connection port and query port.
 1. Make sure your server is working now and also server's ports is opened.
-1. For some servers uses slightly different query port than connection port. Try to enter query port as "**connection port + 1**". For example: Connection port 27015, so you trying to enter Query port 27016. That often meets with Killing floor, Unturned and some other servers. Also check [that page](https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports).
+1. Make sure you're selected right protocol and entered query port (some servers uses slightly different query port than connection port).
+1. Make sure that your web hosting has open ports and allow to sending requests to game servers.
 
 # Changing visuals
 ## How do I change style?
@@ -167,14 +162,11 @@ You **need to know [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)** an
 ## How can I add map images?
 * All of map images stores at /lgsl_files/maps/
 * Images should be only **.png**, **.gif**, **.jpg**
-* Since LGSL v5.10.2 you can add images with various resolutions (but keep in mind that can affects on page loading speed) 
 
 For example, we have any CS:GO server with map de_dust2. So to add map image we need to look at game type, game name and map name. CS:GO has gametype "**source**", game name "**csgo**" and map name "**de_dust2**". After we get that we can upload map image called de_dust2.jpg into /lgsl_files/maps/**source**/**csgo**/ folder. If it isn't exists - just create! That's all! If you correctly made it default map image will be replaced with yours new.
 [Watch in YouTube](https://www.youtube.com/watch?v=3u30DyWpSh8)
 
 Most common images you can download from [here](https://www.dropbox.com/s/0zzbybp8cokngs6/lgsl_map_images_standard.zip?dl=0).
-
-[lgsl-v6.2.0.zip](https://github.com/tltneon/lgsl/files/11834953/lgsl-v6.2.0.zip)
 
 ## How can I help with .. ?
 Mainly we need to help with finding bugs and to help to translate to any language.<br />
