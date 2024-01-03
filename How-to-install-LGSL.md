@@ -1,46 +1,9 @@
+That guide is for LGSL v6.2+
 ## Youtube video: [How to install LGSL](https://youtu.be/uT2mfsECUrA)
 **Note that your hosting have to be able to send queries to gameservers!**
-# Install with Composer:
-```javascript
-composer require tltneon/lgsl
-```
-
-After that you can use LGSL as regular or as library.
-Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:<br /><br />
-**protocol** - _server query protocol_, <br />
-**ip** - _your server ip_, <br />
-**connect_port** - _server connection port_, <br />
-**query_port** - _server query port_, <br />
-**software_port** - _server software port (mostly equal to 0)_, <br />
-**flags** - _"s" for main info, "e" for extra data and settings, "p" for players data_.<br /><br />
-### Example 1:
-```php
-include('../vendor/tltneon/lgsl/lgsl_files/lgsl_class.php');
-$result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
-// print_r($result); // show full info
-echo('Status:  '. ($result['b']['status'] == 1 ? 'ONLINE' : 'OFFLINE') . '<br />');
-echo('Name:    '.  $result['s']['name'] . '<br />');
-echo('Map:     '.  $result['s']['map'] . '<br />');
-echo('Players: '.  $result['s']['players'] . '/' . $result['s']['playersmax'] . '<br />');
-```
-
-### Example 2:
-
-```php
-include('../vendor/tltneon/lgsl/lgsl_files/lgsl_class.php');
-$result = lgsl_query_live('discord', 'nDuNTC6', 1, 1, 0, "sep");
-// print_r($result); // show full info
-echo('Status:  '. ($result['b']['status'] == 1 ? 'ONLINE' : 'OFFLINE') . '<br />');
-echo('Name:    '.  $result['s']['name'] . '<br />');
-echo('Map:     '.  $result['s']['map'] . '<br />');
-echo('Players: '.  $result['s']['players'] . '/' . $result['s']['playersmax'] . '<br />');
-```
-
-
-# Default install:
 ### If you want to setup on your PC
 * Download and Setup WebServer ([NginX](https://nginx.org/en/download.html) or [Apache](http://httpd.apache.org/download.cgi))
-* Download and Setup PHP ([PHP](https://www.php.net/downloads))
+* Download and Setup PHP 5.4+ ([PHP](https://www.php.net/downloads))
 
 * Download and Setup prefered database: [MySQL](https://dev.mysql.com/downloads/mysql/) or [MariaDB](https://mariadb.org/download/).
 > Create empty database (for example: **lgsl**)
@@ -53,19 +16,15 @@ _Note: For easiest way you may use [WinNMP](https://sourceforge.net/projects/wtn
 
 ![](https://i.imgur.com/91fj3ve.png)
 
-3. Open your LGSL (for example: **http://**_your.awesome.website.com_**/lgsl/**)
-
-![](https://i.imgur.com/xj0knDu.png)
-
-4. Go to **Installation page** and fill inputs with your database credentials (db server ip, db username, db password, database name)
+3. Go to **Installation page** and fill inputs with your database credentials (db server ip, db username, db password, database name)
 
 ![](https://i.imgur.com/PCn9one.png)
 
-5. Choose LGSL table name and click on "**Create table**".
-6. Fill remaining inputs (lgsl admin name, password), choose LGSL style, language and other options.
-7. Click on "**Generate config**"
-8. Copy entire text to **lgsl_files/lgsl_config.php** and save.
-9. !! **Delete install.php**
+4. Choose LGSL table name and click on "**Create table**".
+5. Fill remaining inputs (lgsl admin name, password), choose LGSL style, language and other options.
+6. Click on "**Generate config**"
+7. Copy entire text to **lgsl_files/lgsl_config.php** and save.
+8. !! **Delete install.php**
 
 ### Adding servers
 1. Go to **http://**_your.awesome.website.com_**/lgsl/admin.php**
