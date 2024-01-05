@@ -152,6 +152,7 @@ Red Orchestra 2 | **Source Protocol ( Half-Life 2, etc. )** | 27016 | bz2
 RedM | FiveM / RedM | 30120 | cUrl
 rFactor | RFactor | 34297
 Ricochet | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | bz2
+Risk of Rain 2 | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 1
 Rust | **Source Protocol ( Half-Life 2, etc. )** | 28025 | bz2
 S.T.A.L.K.E.R.| S.T.A.L.K.E.R. | 5445
 S.T.A.L.K.E.R. Call of Pripyat | S.T.A.L.K.E.R. Call of Pripyat | 5445
