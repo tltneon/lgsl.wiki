@@ -202,6 +202,7 @@ Unreal Tournament 2004 | Unreal Tournament 2004 | 7778<br />7787
 Unreal Tournament 3 | Unreal Tournament 3 | 6500
 Unturned | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 UrbanTerror | UrbanTerror | 27960<br />27970
+V Rising | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Valheim | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Vietcong | Vietcong | 15425
 Vietcong 2 | Vietcong 2 | 19967
