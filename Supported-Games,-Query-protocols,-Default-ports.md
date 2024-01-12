@@ -23,8 +23,8 @@ Age of Chivalry: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | so
 Alien Swarm | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Aliens VS. Predator | Aliens VS. Predator ( 2010 By Rebellion ) | | avp2010
 Aliens VS. Predator 2 | Aliens VS. Predator 2 | | avp2
-Americas Army | Americas Army  | 1717
-Americas Army 3 (zlib) | Americas Army 3 | 39300 | 
+Americas Army | Americas Army  | 1717 | aarmy
+Americas Army 3 (zlib) | Americas Army 3 | 39300 | aarmy3
 Arca Sim Racing | Arca Sim Racing | 34297 | arcasimracing
 ARK: Survival Evolved | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 ArmA: Armed Assault | ArmA: Armed Assault | | arma
@@ -159,7 +159,7 @@ Rust | **Source Protocol ( Half-Life 2, etc. )** | 28025 | source
 S.T.A.L.K.E.R.| S.T.A.L.K.E.R. | 5445 | stalker
 S.T.A.L.K.E.R. Call of Pripyat | S.T.A.L.K.E.R. Call of Pripyat | 5445
 S.T.A.L.K.E.R. Clear Sky | S.T.A.L.K.E.R. Clear Sky | 5445
-Satisfactory | Satisfactory<br />_(only online status + version)_ | 15777
+Satisfactory<br />_(only online status + version)_ | | 15777 | satisfactory
 Savage | Savage | 
 Savage 2 | Savage 2 | 
 SCUM | SCUM |  | scum
@@ -190,7 +190,7 @@ Teamspeak | Teamspeak | 51234
 TeamSpeak 3 | TeamSpeak 3 | 10011
 TeaSpeak | TeaSpeak | 10101
 Teeworlds | Teeworlds | 8303
-Terraria | Terraria | 7878
+Terraria<br>_(Server must have TShock)_ | Terraria | 7878
 The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 The Ship | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 Tribes ( Starsiege ) | Tribes ( Starsiege ) | 7778
@@ -208,10 +208,11 @@ Vietcong | Vietcong | 15425
 Vietcong 2 | Vietcong 2 | 19967
 Warfork | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Warsow | Warsow | 
+Windward<br />_(only online status)_ | Windward | 5127 | windward
 Wolfenstein | Wolfenstein | 
 Wolfenstein: Enemy Territory | Wolfenstein: Enemy Territory | 
 Wolfenstein: Return To Castle Wolfenstein | Wolfenstein: Return To Castle Wolfenstein | 
-World of Warcraft | World of Warcraft<br />_(only online status)_ | 8085
+World of Warcraft<br />_(only online status)_ | World of Warcraft | 8085 | wow
 Zombie Master 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Zombie Panic! | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | halflife
 Zombie Panic: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
