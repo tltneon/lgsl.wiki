@@ -1,30 +1,35 @@
 ### CMS Integration
 CMS Name | CMS Version| Link | Author
 -|-|-|-
-e107 | v2.3+ | [Download](https://e107.org/plugins/?id=967) | [@Jimmi08](https://github.com/Jimmi08)
+e107 | v2.3+ | [Download](https://github.com/Jimako-e107-plugins/lgsl) | [@Jimmi08](https://github.com/Jimmi08)
 PHPBB | v3.2+ | [Download](https://github.com/impossibleartist/phpBB_LGSL) / [Mirror](https://drive.google.com/file/d/12Wl9OKtGlDMKX4x22hGUVXsAkmisR2yE/view?usp=sharing) | [@impossibleartist](https://github.com/impossibleartist)
 
-### As library
-1. [Download ZIP](https://github.com/tltneon/lgsl/archive/master.zip) and extract or download via Composer: `composer require tltneon/lgsl`
-2. Include `lgsl_class.php` and query data from server using `lgsl_query_live(protocol, ip, connect_port, query_port, software_port, flags)` function, where:<br /><br />
-**protocol** - _server query protocol_, <br />
-**ip** - _your server ip_, <br />
-**connect_port** - _server connection port_, <br />
-**query_port** - _server query port_, <br />
-**software_port** - _server software port (mostly equal to 0)_, <br />
-**flags** - _"s" for main info, "e" for extra data and settings, "p" for players data, "c" for cached data_.<br /><br />
-**Example of using LGSL:**<br />
+## Install with Composer
+```
+composer require tltneon/lgsl 7.0.0
+```
+Querying:
 ```php
 <?php
-  include('lgsl/lgsl_files/lgsl_class.php');
-  $result = lgsl_query_live('urbanterror', '176.9.28.206', 27971, 27971, 0, "sep");
-  print_r($result); // there is will be an array of result of querying
+  include("vendor/autoload.php");
+  $server = new tltneon\LGSL\Server([
+	'type' => 'urbanterror',
+	'ip' => '85.27.184.76',
+	'c_port' => 27961,
+	'q_port' => 27961,
+  ]);
+  $server->lgsl_live_query();
 ?>
 ```
+Printing:
+```php
+<p>Name: <?= $server->get_name(); ?></p>
+<p>Players: <?= $server->get_players_count(); ?></p>
+<p>Map: <?= $server->get_map(); ?></p>
+<p>IP: <?= $server->get_ip(); ?>:<?= $server->get_c_port(); ?></p>
+<p><a href="<?= $server->get_software_link(); ?>">Connect!</a></p>
+```
 
-### Examples
-
-#### Laravel: https://github.com/tltneon/lgsl/issues/94#issuecomment-1038129731
 ***
 
 #### Outdated (need to upgrade)
