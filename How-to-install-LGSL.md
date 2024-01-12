@@ -1,6 +1,6 @@
-That guide is for LGSL v6.2+
+Guide on this page is for LGSL v6.2+
 
-If you want to use LGSL as a library - [click here](https://github.com/tltneon/lgsl/wiki#install-with-composer).
+If you want to use LGSL with Composer - you should use v7+ [click here](https://github.com/tltneon/lgsl/wiki#install-with-composer).
 ## Youtube video: [How to install LGSL](https://youtu.be/uT2mfsECUrA)
 **Note that your hosting have to be able to send queries to gameservers!**
 ### If you want to setup on your PC
