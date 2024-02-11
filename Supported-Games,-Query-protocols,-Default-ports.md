@@ -10,7 +10,7 @@ Even if game not presented in that list you can try to look any similar protocol
 Explanation of entries of table:
 * Game - game name of server that you play.
 * Query protocol - query protocol that need to be choosed for that game
-* Default Query Port - default port that can frequently servers uses. **C = Q** is when connection port equals to query port.
+* Default Query Port - default port that can frequently servers uses. **Q = C** is when query port equals to connection port.
 * Protocol code
 
 **Tip:** Press Ctrl + F for search game name.
@@ -21,7 +21,7 @@ Game | Query Protocol | Default<br />Query<br />Port | Protocol code
 7 Days To Die | **Source Protocol ( Half-Life 2, etc. )** | 26900 | source
 Age of Chivalry: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Alien Swarm | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
-Aliens VS. Predator | Aliens VS. Predator ( 2010 By Rebellion ) | | avp2010
+Aliens VS. Predator | **Source Protocol ( Half-Life 2, etc. )** | Q = C | source
 Aliens VS. Predator 2 | Aliens VS. Predator 2 | | avp2
 Americas Army | Americas Army  | 1717 | aarmy
 Americas Army 3 (zlib) | Americas Army 3 | 39300 | aarmy3
@@ -31,11 +31,11 @@ ArmA: Armed Assault | ArmA: Armed Assault | | arma
 ArmA 2<br />ArmA 2: DayZ Mod | ArmA 2 | | arma2
 ArmA 3 | ArmA 3 / DayZ | 2303 | arma3
 Atlas | **Source Protocol ( Half-Life 2, etc. )** | 57561 | source
-Battalion 1944 | **Source Protocol ( Half-Life 2, etc. )** | 7777<br>C + 3 | source
+Battalion 1944 | **Source Protocol ( Half-Life 2, etc. )** | 7777<br>Q = C + 3 | source
 Battlefield 1942 | Battlefield 1942 | 23000
-Battlefield 2 | Battlefield 2 | 29900
+Battlefield 2 | Battlefield 2 | 29900 | bf2
 Battlefield 2142 | Battlefield 2142 | 29900
-Battlefield 3 | Battlefield 3 | 47200
+Battlefield 3 | Battlefield 3 | 47200 | bf3
 Battlefield 4 | Battlefield 4 | | bf4
 Battlefield Bad Company 2 | Battlefield Bad Company 2 | 48888 | bfbc2
 Battlefield Vietnam | Battlefield Vietnam | 23000 | bfvietnam
@@ -44,13 +44,13 @@ Black Mesa | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 BrainBreed 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Call Of Duty | Call Of Duty | 
 Call of Duty 2 | Call of Duty 2 | 
-Call Of Duty 4: Modern Warfare (CoD4X Mod)<br />Call of Duty: Black Ops 2 (T6) | Call Of Duty 4 / CoD4X | C = Q
+Call Of Duty 4: Modern Warfare (CoD4X Mod)<br />Call of Duty: Black Ops 2 (T6) | Call Of Duty 4 / CoD4X | Q = C
 Call of Duty: Black Ops 3 | Call of Duty: Black Ops 3 | 27017
-Call Of Duty 4: Modern Warfare (IW3xo)<br>Call of Duty: Advanced Warfare (S1)<br>Call of Duty: Ghosts (IW6)<br>Call of Duty: Modern Warfare 2 (IW4x)<br>Call of Duty: Modern Warfare 3 (IW5)<br />Call Of Duty: World at War (IW6x)<br>Call Of Duty: Modern Warfare Remastered (H1) | Call Of Duty (IW5, IW6x) | C = Q
-Call of Duty: Modern Warfare 2 | **Call Of Duty 4 / CoD4X** | C = Q
+Call Of Duty 4: Modern Warfare (IW3xo)<br>Call of Duty: Advanced Warfare (S1)<br>Call of Duty: Ghosts (IW6)<br>Call of Duty: Modern Warfare 2 (IW4x)<br>Call of Duty: Modern Warfare 3 (IW5)<br />Call Of Duty: World at War (IW6x)<br>Call Of Duty: Modern Warfare Remastered (H1) | Call Of Duty (IW5, IW6x) | Q = C
+Call of Duty: Modern Warfare 2 | **Call Of Duty 4 / CoD4X** | Q = C
 Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017 | source
 Call Of Duty: United Offensive | Call Of Duty: United Offensive | 
-Call Of Duty: World at War | Call Of Duty: World at War | C = Q
+Call Of Duty: World at War | Call Of Duty: World at War | Q = C
 Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015  | source
 Command and Conquer: Renegade | Command and Conquer: Renegade |
 Conan Exiles | **Source Protocol ( Half-Life 2, etc. )** | 27015  | source
@@ -62,7 +62,7 @@ Counter-Strike Condition Zero | **Half-life Steam Protocol (CS 1.6, etc)** | 270
 Counter Strike: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015  | source
 Counter-Strike: Global Offensive |  **Source Protocol ( Half-Life 2, etc. )** | 27015  | source
 Counter-Strike 2 |  **Source Protocol ( Half-Life 2, etc. )** | 27015  | source
-Cryofall | Cryofall | 6000<br>C = Q | cryofall
+Cryofall | Cryofall | 6000<br>Q = C | cryofall
 Crysis | Crysis | 
 Crysis Wars | Crysis Wars | 
 Cube Engine<br />AssaultCube<br />Cube 2: Sauerbraten<br />Blood Frontier | Cube Engine | 28786
@@ -95,9 +95,9 @@ Ghost Recon: Advanced Warfighter | Ghost Recon: Advanced Warfighter |
 Ghost Recon: Advanced Warfighter 2 | Ghost Recon: Advanced Warfighter 2 | 34298
 GTA Connected | GTA Connected | 22000 | gtac
 GTA: Multi Theft Auto (MTA) | Multi Theft Auto | 22126 | mta
-GTA: San Andreas Multiplayer (SA:MP)<br>GTA: Criminal Russia (CR:MP)<br>GTA: Underground Multiplayer (UG:MP) | **San Andreas Multiplayer** | 7777<br />C = Q
+GTA: San Andreas Multiplayer (SA:MP)<br>GTA: Criminal Russia (CR:MP)<br>GTA: Underground Multiplayer (UG:MP) | **San Andreas Multiplayer** | 7777<br />Q = C
 GTA: RAGE Multiplayer | Rage:MP | 22005 | ragemp
-GTA: Vice City Multiplayer (VC:MP) | Vice City Multiplayer | 8192<br />C = Q
+GTA: Vice City Multiplayer (VC:MP) | Vice City Multiplayer | 8192<br />Q = C
 GTR 2 | GTR 2 | 
 Half-Life | Half-life Steam Protocol (CS 1.6, etc)<br />Half-Life WON Protocol [OLD] (CS 1.5) | 27015
 Half-Life: Opposing Force | Half-life Steam Protocol (CS 1.6, etc) | 27015
@@ -146,7 +146,7 @@ Project Zomboid | **Source Protocol ( Half-Life 2, etc. )** | 16261 | source
 Quake 2 | Quake 2 | 
 Quake 3 | Quake 3 | 27960
 Quake 4 | Quake 4 | 
-Quake Live | **Source Protocol ( Half-Life 2, etc. )** | C = Q | source
+Quake Live | **Source Protocol ( Half-Life 2, etc. )** | Q = C | source
 Quake World | Quake World | 
 Raven Shield | Raven Shield | 
 Red Orchestra | Red Orchestra | 7759
@@ -166,8 +166,8 @@ SCUM | SCUM |  | scum
 Serious Sam: The First Encounter | Serious Sam: The First Encounter | 25601
 Serious Sam: The Second Encounter | Serious Sam: The Second Encounter | 25601
 Serious Sam 2 | Serious Sam 2 | 
-Serious Sam: The First Encounter HD | **Source Protocol ( Half-Life 2, etc. )** |    | source
-Serious Sam: The Second Encounter HD | **Source Protocol ( Half-Life 2, etc. )** |   | source
+Serious Sam: The First Encounter HD | **Source Protocol ( Half-Life 2, etc. )** |  | source
+Serious Sam: The Second Encounter HD | **Source Protocol ( Half-Life 2, etc. )** |  | source
 Serious Sam 3 | **Source Protocol ( Half-Life 2, etc. )** |   | source
 Shattered Horizon | Shattered Horizon | 
 Sonic Robo Blast 2 | Sonic Robo Blast 2 | 5029 | srb2
