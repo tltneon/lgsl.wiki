@@ -26,6 +26,7 @@ Aliens VS. Predator 2 | Aliens VS. Predator 2 | | avp2
 Americas Army | Americas Army  | 1717 | aarmy
 Americas Army 3 (zlib) | Americas Army 3 | 39300 | aarmy3
 Arca Sim Racing | Arca Sim Racing | 34297 | arcasimracing
+ARK: Survival Ascended | ARK: Survival Ascended |
 ARK: Survival Evolved | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 ArmA: Armed Assault | ArmA: Armed Assault | | arma
 ArmA 2<br />ArmA 2: DayZ Mod | ArmA 2 | | arma2
@@ -77,6 +78,7 @@ Doom | Doom - Skulltag<br />Doom - ZDaemon |
 Doom 3 | Doom 3 | 
 ECO | ECO | Q = C + 1 | eco
 Enemy Territory: Quake Wars | Enemy Territory: Quake Wars | 
+Enshrouded | **Source Protocol ( Half-Life 2, etc. )** | | source
 Euro Truck Simulator 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015<br />Q = C + 1 | source
 Exterminatus | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 F.E.A.R. | F.E.A.R. | 
@@ -138,6 +140,7 @@ Obsidian Conflict | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 Open Transport Tycoon Deluxe | Open Transport Tycoon Deluxe | 
 Operation Flashpoint | Operation Flashpoint | 
 PainKiller | PainKiller | 3578
+Palworld | Palworld |
 Pirates, Vikings and Knights II | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Plain Sight | Plain Sight | 
 Post Scriptum | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
