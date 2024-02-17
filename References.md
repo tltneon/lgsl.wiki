@@ -15,5 +15,6 @@ Minecraft | https://wiki.vg/Query
 RakNet Protocol Minecraft Bedrock | https://wiki.bedrock.dev/servers/raknet-and-mcpe.html , https://wiki.vg/Raknet_Protocol
 SAMP | https://sampwiki.blast.hk/wiki/Query
 Teeworlds | https://chillerdragon.github.io/teeworlds-protocol/07.html
+OpenTTD | https://wiki.openttd.org/en/Archive/Source/Network%20Protocol
 
 Some protocols & examples: https://int64.org/docs/gamestat-protocols/
