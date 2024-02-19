@@ -79,6 +79,7 @@ Doom Zandronum | Doom (Zandronum) | | doomskulltag
 Doom ZDaemon<br>_v1.09 and below_ | Doom - ZDaemon<br>_LGSL v6 only_ | | doomzdaemon
 Doom 3 | Doom 3 | 
 Double Action: Boogaloo | **Source Protocol ( Half-Life 2, etc. )** |  | source
+Duke Nukem Forever | **Unreal Tournament** | Q = C + 1 | ut
 ECO | ECO | Q = C + 1 | eco
 Enemy Territory: Quake Wars | Enemy Territory: Quake Wars | 
 Enshrouded | **Source Protocol ( Half-Life 2, etc. )** | | source
@@ -108,6 +109,7 @@ Half-Life | Half-life Steam Protocol (CS 1.6, etc)<br />Half-Life WON Protocol [
 Half-Life: Opposing Force | Half-life Steam Protocol (CS 1.6, etc) | 27015
 Half-Life 2 Deathmatch | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Halo | Halo | 
+Heretic II | **Unreal Tournament** | Q = C + 1 | ut
 Hidden: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Hidden and Dangerous 2 | Hidden and Dangerous 2 | 
 Hurtworld | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
@@ -149,6 +151,7 @@ Palworld | Palworld |
 Pirates, Vikings and Knights II | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Plain Sight | Plain Sight | 
 Post Scriptum | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
+Postal 2 | **Unreal Tournament** | Q = C + 1 | ut
 Prey | Prey | 
 Project Zomboid | **Source Protocol ( Half-Life 2, etc. )** | 16261 | source
 Quake 2 | Quake 2 | 
@@ -163,6 +166,7 @@ RedM | FiveM / RedM | 30120 | redm
 rFactor | RFactor | 34297
 Ricochet | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | source
 Risk of Rain 2 | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 1 | source
+Rune | **Unreal Tournament** | Q = C + 1 | ut
 Rust | **Source Protocol ( Half-Life 2, etc. )** | 28025 | source
 S.T.A.L.K.E.R.| S.T.A.L.K.E.R. | 5445 | stalker
 S.T.A.L.K.E.R. Call of Pripyat | S.T.A.L.K.E.R. Call of Pripyat | 5445
@@ -180,6 +184,7 @@ Serious Sam 3 | **Source Protocol ( Half-Life 2, etc. )** |   | source
 Shattered Horizon | Shattered Horizon | 
 Sonic Robo Blast 2 | Sonic Robo Blast 2 | 5029 | srb2
 Soldat | Soldat | 23196
+Soldier of Fortune: Retail | **Unreal Tournament** | Q = C + 1 | ut
 Soldier of Fortune 2 | Soldier of Fortune 2 | 
 Space Engineers | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 Squad | **Source Protocol ( Half-Life 2, etc. )** | 27165 | source
