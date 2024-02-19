@@ -24,7 +24,7 @@ Alien Swarm | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Aliens VS. Predator | **Source Protocol ( Half-Life 2, etc. )** | Q = C | source
 Aliens VS. Predator 2 | Aliens VS. Predator 2 | | avp2
 Americas Army | Americas Army  | 1717 | aarmy
-Americas Army 3 (zlib) | Americas Army 3 | 39300 | aarmy3
+Americas Army 3 (zlib) | Americas Army 3<br>_LGSL v6 only_ | 39300 | aarmy3
 Arca Sim Racing | Arca Sim Racing | 34297 | arcasimracing
 ARK: Survival Ascended | ARK: Survival Ascended |
 ARK: Survival Evolved | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
@@ -72,9 +72,11 @@ Day of Defeat | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | source
 Day of Defeat: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 DayZ Standalone | **Source Protocol ( Half-Life 2, etc. )** | 27016<br />27116<br />27216 | source
 Deer Hunter 2005 | Deer Hunter 2005 | 34567
+Deus Ex | **Unreal Tournament** | Q = C + 1 | ut
 Dino D-Day | **Source Protocol ( Half-Life 2, etc. )** |  | source
 Discord | Discord | - | discord
-Doom | Doom - Skulltag<br />Doom - ZDaemon | 
+Doom Zandronum | Doom (Zandronum) | | doomskulltag
+Doom ZDaemon<br>_v1.09 and below_ | Doom - ZDaemon<br>_LGSL v6 only_ | | doomzdaemon
 Doom 3 | Doom 3 | 
 ECO | ECO | Q = C + 1 | eco
 Enemy Territory: Quake Wars | Enemy Territory: Quake Wars | 
@@ -100,7 +102,7 @@ GTA: Multi Theft Auto (MTA) | Multi Theft Auto | 22126 | mta
 GTA: San Andreas Multiplayer (SA:MP)<br>GTA: Criminal Russia (CR:MP)<br>GTA: Underground Multiplayer (UG:MP) | **San Andreas Multiplayer** | 7777<br />Q = C
 GTA: RAGE Multiplayer | Rage:MP | 22005 | ragemp
 GTA: Vice City Multiplayer (VC:MP) | Vice City Multiplayer | 8192<br />Q = C
-GTR 2 | GTR 2 | 
+GTR 2 | GTR 2<br>_LGSL v6 only_ | | gtr2
 Half-Life | Half-life Steam Protocol (CS 1.6, etc)<br />Half-Life WON Protocol [OLD] (CS 1.5) | 27015
 Half-Life: Opposing Force | Half-life Steam Protocol (CS 1.6, etc) | 27015
 Half-Life 2 Deathmatch | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
@@ -111,14 +113,15 @@ Hurtworld | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 IL-2 Sturmovik | IL-2 Sturmovik | 
 Insurgency | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Insurgency: Sandstorm | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
-JediKnight 2: Jedi Outcast | JediKnight 2: Jedi Outcast | 
 JediKnight: Jedi Academy | JediKnight: Jedi Academy | 
+JediKnight 2: Jedi Outcast | JediKnight 2: Jedi Outcast | 
 Just Cause 2 Multiplayer | **Source Protocol ( Half-Life 2, etc. )** | | source
 Killing Floor | Killing Floor | 7708<br />7709
 Killing Floor 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Kingpin: Life of Crime | Kingpin: Life of Crime | 31500
 Lambda Wars | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
-Left 4 Dead<br />Left 4 Dead 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
+Left 4 Dead | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
+Left 4 Dead 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Medal of Honor: Allied Assault | Medal of Honor: Allied Assault | 12300
 Medal of Honor: Allied Assault Breakthrough | Medal of Honor: Allied Assault Breakthrough | 12300
 Medal of Honor: Allied Assault Spearhead | Medal of Honor: Allied Assault Spearhead | 12300
@@ -163,8 +166,8 @@ S.T.A.L.K.E.R.| S.T.A.L.K.E.R. | 5445 | stalker
 S.T.A.L.K.E.R. Call of Pripyat | S.T.A.L.K.E.R. Call of Pripyat | 5445
 S.T.A.L.K.E.R. Clear Sky | S.T.A.L.K.E.R. Clear Sky | 5445
 Satisfactory<br />_(only online status + version)_ | | 15777 | satisfactory
-Savage | Savage | 
-Savage 2 | Savage 2 | 
+Savage | Savage<br>_LGSL v6 only_ | | savage
+Savage 2 | Savage 2 | savage2
 SCUM | SCUM |  | scum
 Serious Sam: The First Encounter | Serious Sam: The First Encounter | 25601
 Serious Sam: The Second Encounter | Serious Sam: The Second Encounter | 25601
@@ -196,7 +199,7 @@ Teeworlds | Teeworlds | 8303
 Terraria<br>_(Server must have TShock)_ | Terraria | 7878
 The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 The Ship | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
-Tribes ( Starsiege ) | Tribes ( Starsiege ) | 7778
+Tribes (Starsiege) | Tribes (Starsiege)<br>_LGSL v6 only_ | 7778
 Tribes 2 | Tribes 2 | 7778
 Tribes Vengeance | Tribes Vengeance | 7778
 Unreal Tournament | Unreal Tournament | 7778
