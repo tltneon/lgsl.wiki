@@ -78,6 +78,7 @@ Discord | Discord | - | discord
 Doom Zandronum | Doom (Zandronum) | | doomskulltag
 Doom ZDaemon<br>_v1.09 and below_ | Doom - ZDaemon<br>_LGSL v6 only_ | | doomzdaemon
 Doom 3 | Doom 3 | 
+Double Action: Boogaloo | **Source Protocol ( Half-Life 2, etc. )** |  | source
 ECO | ECO | Q = C + 1 | eco
 Enemy Territory: Quake Wars | Enemy Territory: Quake Wars | 
 Enshrouded | **Source Protocol ( Half-Life 2, etc. )** | | source
@@ -142,6 +143,7 @@ No More Room In Hell | **Source Protocol ( Half-Life 2, etc. )** | 27016 | sourc
 Obsidian Conflict | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 Open Transport Tycoon Deluxe | Open Transport Tycoon Deluxe | 
 Operation Flashpoint | Operation Flashpoint | 
+Outlaws of the Old West | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source
 PainKiller | PainKiller | 3578
 Palworld | Palworld |
 Pirates, Vikings and Knights II | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
