@@ -132,7 +132,7 @@ Medal of Honor: Pacific Assault | Medal of Honor: Pacific Assault | 13300
 Mafia Connected | Mafia Connected | | mafiac
 Mafia II Multiplayer | Mafia II Multiplayer | Q = C + 1 | m2mp
 Minecraft | Minecraft | 25565 | minecraft
-Minecraft: Bedrock Edition<br />Minecraft: Pocket Edition | **Minecraft** | 19132
+Minecraft: Bedrock Edition<br />Minecraft: Pocket Edition | Minecraft: Pocket/Bedrock Edition| 19132
 Mordhau | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Mumble <br>_(Mumble must have [CVP](https://wiki.mumble.info/wiki/Channel_Viewer_Protocol))_ | Mumble | 64738 | mumble
 Nascar Thunder 2004 | Nascar Thunder 2004 | 
