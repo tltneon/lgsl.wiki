@@ -19,7 +19,7 @@ https://lgsl.cristalfriosbrodowski.net.br | v 7.0.0
 https://vps.catalin.es/game/ | v 7.0.0
 http://kreedz.club/ | v 7.0.0
 ||
-https://overclockedlan.com/servers/all | v 6.2.1 | Multi-LGSL; Custom HTML
+https://overclockedlan.com/servers/all | v 6.2.1 | v 6.2.1 | Multi-LGSL; Custom HTML
 https://mrejata.eu | v 6.2.0 | v 6.2.0 |
 https://www.foxtare.com/lgsl/ | v 6.1.1 | v 6.1.1 | Custom style
 https://servers.atomicgamerz.com | v 6.1.1 | v 6.1.1 |
