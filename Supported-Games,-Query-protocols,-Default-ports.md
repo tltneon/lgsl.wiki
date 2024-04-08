@@ -90,7 +90,7 @@ F1 Challenge 99-02 | F1 Challenge 99-02 |
 Factorio | Factorio | 34197 | factorio
 Far Cry | Far Cry | 49124
 Farming Simulator 19 | Farming Simulator<br />_(only online status + name)_ | 8080
-Farming Simulator 2022 | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 1 | source
+Farming Simulator 2022 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 FiveM | FiveM / RedM | 30120 | fivem
 Fistful of Frags | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Fortress Forever | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
