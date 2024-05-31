@@ -31,6 +31,7 @@ ARK: Survival Evolved | **Source Protocol ( Half-Life 2, etc. )** | 27016 | sour
 ArmA: Armed Assault | ArmA: Armed Assault | | arma
 ArmA 2<br />ArmA 2: DayZ Mod | ArmA 2 | | arma2
 ArmA 3 | ArmA 3 / DayZ | 2303 | arma3
+Arma Reforged | **Source Protocol ( Half-Life 2, etc. )** | 17777  | source
 Atlas | **Source Protocol ( Half-Life 2, etc. )** | 57561 | source
 Battalion 1944 | **Source Protocol ( Half-Life 2, etc. )** | 7777<br>Q = C + 3 | source
 Battlefield 1942 | Battlefield 1942 | 23000
