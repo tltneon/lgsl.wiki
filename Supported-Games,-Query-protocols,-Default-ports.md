@@ -242,7 +242,7 @@ Server's API requires login and password so you need to specify it in Comment se
 #### Mumble
 Mumble must have CVP - https://wiki.mumble.info/wiki/Channel_Viewer_Protocol
 #### Terraria
-Server must have TShock plugin
+Server must have TShock plugin - https://github.com/Pryaxis/TShock
 
 ## Troubleshooting
 Still trouble?
