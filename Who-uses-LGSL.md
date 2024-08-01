@@ -22,6 +22,7 @@ https://lgsl.headcrab.monster/ | v 6.2.1 | v 6.2.1 |
 https://arena.igloocafe.xyz/lgsl/ | v 6.2.0 | v 6.2.1 | Custom style
 https://mrejata.eu | v 6.2.0 | v 6.2.0 |
 https://www.foxtare.com/lgsl/ | v 6.1.1 | v 6.1.1 | Custom style
+http://drn0.site.nfoservers.com/hub/serverquery/ | v 6.2.1 | v 6.2.1 | Custom style
 https://servers.atomicgamerz.com | v 6.1.1 | v 6.1.1 |
 https://lgsl.pgaming.hu | v 6.1.1 | v 6.2.0 |
 http://g-tracker.de | v 6.1.1 | v 6.2.0 |
