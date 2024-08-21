@@ -122,6 +122,12 @@ For example, you can export enabled servers sorted by type as xml: http://*your_
 
   $lgsl_config['url_path'] = "http://*your_website*/folder/gameservers/lgsl_files/";
 
+## Server banner shows ▯▯ instead glyphs
+
+You can replace default font *cousine.ttf* with another one
+
+For Chinese: https://fonts.gstatic.com/s/lxgwwenkaitc/v5/w8gDH20td8wNsI3f40DmtXZb48uK.ttf
+
 # Troubleshooting with adding game server
 ## There is no game that I'm looking for!
 If you not found a game in admin panel, visit [that page](https://github.com/tltneon/lgsl/wiki/Supported-Games,-Query-protocols,-Default-ports)
