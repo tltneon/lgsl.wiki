@@ -19,6 +19,7 @@ Explanation of entries of table:
 Game | Query Protocol | Default<br />Query<br />Port | Protocol code
 -|-|-|-
 7 Days To Die | **Source Protocol ( Half-Life 2, etc. )** | 26900 | source
+A Nights Haunting | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Age of Chivalry: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Alien Swarm | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Aliens VS. Predator | **Source Protocol ( Half-Life 2, etc. )** | Q = C | source
@@ -101,6 +102,7 @@ Garry's Mod | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Ghost Recon | Ghost Recon | 2348 | ghostrecon
 Ghost Recon: Advanced Warfighter | Ghost Recon: Advanced Warfighter | | graw
 Ghost Recon: Advanced Warfighter 2 | Ghost Recon: Advanced Warfighter 2 | 34298 | graw2
+GoldenEye: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 GTA Connected | GTA Connected | 22000 | gtac
 GTA: Multi Theft Auto (MTA) | Multi Theft Auto | 22126 | mta
 GTA: San Andreas Multiplayer (SA:MP)<br>GTA: Criminal Russia (CR:MP)<br>GTA: Underground Multiplayer (UG:MP) | **San Andreas Multiplayer** | 7777<br />Q = C | samp
@@ -209,6 +211,7 @@ Teeworlds | Teeworlds | 8303 | teeworlds
 Terraria [[Req]](#terraria) | Terraria | 7878 | terraria
 The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
 The Ship | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source
+Treason | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source
 Tribes (Starsiege) **[LGSL v6]** | Tribes (Starsiege) | 7778
 Tribes 2 | Tribes 2 | 7778 | tribes2
 Tribes Vengeance | Tribes Vengeance | 7778 | tribesv
