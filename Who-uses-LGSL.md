@@ -58,7 +58,7 @@ http://bans.noaim.cloud/gs/ | v 6.0.0 | v 6.2.0
 https://valek.net.ru/ | v 6.0.0 | v 6.2.1
 ||
 http://anarchist-fortress.com/servers/ | v 5.10.3 | v 6.2.1
-https://urbangamers.dk/LGSL/ | v 5.10.3 | v 7.0.0
+https://urbangamers.dk/LGSL/ | v 5.10.3 | v 6.2.1
 ||
 http://synergy.tf/servers/ | v 5.10.2 | v 6.2.1
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2 | v 6.2.0
