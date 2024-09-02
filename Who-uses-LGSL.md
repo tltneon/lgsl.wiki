@@ -16,6 +16,7 @@ https://urbangamers.dk/LGSL/ | v 5.10.3
 Website | From | Current | Features
 -|-|-|-
 https://urbangamers.dk/lgsl7/ | v 7.0.0 | v 7.0.0 | Custom style
+https://csomod.com | v 7.0.0 | v 7.0.0 | iframe
 https://lgsl.cristalfriosbrodowski.net.br | v 7.0.0 | v 7.0.0 
 http://kreedz.club/ | v 7.0.0 | v 7.0.0 
 https://status.motoit.net | v 7.0.0 | v 7.0.0
