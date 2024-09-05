@@ -42,7 +42,6 @@ https://lgsl.raidgaming.net | v 6.2.0 | v 6.2.0 |
 https://mrejata.eu | v 6.2.0 | v 6.2.0 |
 https://lsdc.grupotd.nat.cu | v 6.2.0 | v 6.2.0 |
 https://oghf.org.uk/LGSL/ | v 6.2.0 | v 6.2.0 |
-https://treegaming.myds.me/lgsl-master/ | v 6.2.0 | v 6.2.0 |
 https://psychoid.ru | v 6.2.0 | v 6.2.0 | Custom style
 https://servers.oniplay.eu | v 6.2.0 | v 6.2.0 | Custom style
 https://sanandreas.net.br/servers/index.php | v 6.2.0 | v 6.2.0 | 
