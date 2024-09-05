@@ -21,7 +21,6 @@ https://lgsl.cristalfriosbrodowski.net.br | v 7.0.0 | v 7.0.0
 http://kreedz.club/ | v 7.0.0 | v 7.0.0 
 https://status.motoit.net | v 7.0.0 | v 7.0.0
 https://www.wlg.ge/lgsl/ | v 7.0.0 | v 7.0.0
-https://lgsl.cristalfriosbrodowski.net.br | v 7.0.0 | v 7.0.0
 ||
 http://drn0.site.nfoservers.com/hub/serverquery/ | v 6.2.1 | v 6.2.1 | Custom style
 https://servers.sirphr.com | v 6.2.1 | v 6.2.1
