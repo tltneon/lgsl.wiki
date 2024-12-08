@@ -34,7 +34,6 @@ http://lgsl.cs-crossfire.net | v 6.2.1 | v 6.2.1 |
 http://www.lgsl.eu/index.php | v 6.2.1 | v 6.2.1 | 
 https://bjnhookers.com | v 6.2.1 | v 6.2.1 | 
 https://nebunaticii.com | v 6.2.1 | v 6.2.1 | 
-https://arena.igloocafe.xyz/lgsl/ | v 6.2.0 | v 6.2.1 | Custom style
 https://servers.hl2go.com | v 6.2.0 | v 6.2.0 |
 http://panel.entrysoft.ro/servere/ | v 6.2.0 | v 6.2.0 |
 https://lgsl.raidgaming.net | v 6.2.0 | v 6.2.0 |
