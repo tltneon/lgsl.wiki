@@ -117,9 +117,10 @@ Explanation of entries of table:
 | Halo | Halo | | halo |
 | Heretic II | **Unreal Tournament** | Q = C + 1 | ut |
 | Hidden: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
-| Hidden and Dangerous 2 | Hidden and Dangerous 2 |  | |
+| Hidden and Dangerous 2 | Hidden and Dangerous 2 | | |
+| HumanitZ | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 1 | source |
 | Hurtworld | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
-| IL-2 Sturmovik | IL-2 Sturmovik |  | |
+| IL-2 Sturmovik | IL-2 Sturmovik | | |
 | Insurgency | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Insurgency: Sandstorm | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | JediKnight: Jedi Academy | JediKnight: Jedi Academy | | jediknightja |
@@ -131,16 +132,17 @@ Explanation of entries of table:
 | Lambda Wars | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Left 4 Dead | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Left 4 Dead 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
+| Mafia Connected | Mafia Connected | | mafiac |
+| Mafia II Multiplayer | Mafia II Multiplayer | Q = C + 1 | m2mp |
 | Medal of Honor: Allied Assault | Medal of Honor: Allied Assault | 12300 | mohaa |
 | Medal of Honor: Allied Assault Breakthrough | Medal of Honor: Allied Assault Breakthrough | 12300 | mohaab |
 | Medal of Honor: Allied Assault Spearhead | Medal of Honor: Allied Assault Spearhead | 12300 | mohaas |
 | Medal of Honor: Pacific Assault | Medal of Honor: Pacific Assault | 13300 | mohpa |
-| Mafia Connected | Mafia Connected | | mafiac |
-| Mafia II Multiplayer | Mafia II Multiplayer | Q = C + 1 | m2mp |
 | Minecraft | Minecraft | 25565 | minecraft |
 | Minecraft: Bedrock Edition<br />Minecraft: Pocket Edition | Minecraft: Pocket/Bedrock Edition | 19132 | minecraftpe |
 | Mordhau | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Mumble [[Req]](#mumble) | Mumble | 64738 | mumble |
+| Myth of Empires | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 1 | source |
 | Nascar Thunder 2004 | Nascar Thunder 2004 | | |
 | Necesse | Necesse | 14159 | necesse |
 | NeoTokyo | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
