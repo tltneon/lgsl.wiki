@@ -20,6 +20,7 @@ Explanation of entries of table:
 |-|-|-|-|
 | 7 Days To Die | **Source Protocol ( Half-Life 2, etc. )** | 26900 | source |
 | A Nights Haunting | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
+| Abiotic Factor | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source |
 | Age of Chivalry: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Alien Swarm | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Aliens VS. Predator | **Source Protocol ( Half-Life 2, etc. )** | Q = C | source |
@@ -54,14 +55,15 @@ Explanation of entries of table:
 | Call of Duty: Modern Warfare 3 | **Source Protocol ( Half-Life 2, etc. )** | 27017 | source |
 | Call Of Duty: United Offensive | Call Of Duty: United Offensive | | callofdutyuo |
 | Call Of Duty: World at War | Call Of Duty: World at War | Q = C | callofdutywaw |
-| Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015  | source |
+| Codename CURE | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Command and Conquer: Renegade | Command and Conquer: Renegade | | cncrenegade |
-| Conan Exiles | **Source Protocol ( Half-Life 2, etc. )** | 27015  | source |
-| Contagion | **Source Protocol ( Half-Life 2, etc. )** | 27015  | source |
+| Conan Exiles | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
+| Contagion | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
+| Core Keeper | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 1 | source |
 | Counter-Strike 1.5 | **Half-Life WON Protocol [OLD] (CS 1.5)** | 27015 | halflifewon |
 | Counter-Strike 1.6 | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | halflife |
 | Counter-Strike 2D | Counter-Strike 2D | 36963 | cs2d |
-| Counter-Strike Condition Zero | **Half-life Steam Protocol (CS 1.6, etc)** | 27015  | halflife |
+| Counter-Strike Condition Zero | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | halflife |
 | Counter Strike: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015  | source |
 | Counter-Strike: Global Offensive |  **Source Protocol ( Half-Life 2, etc. )** | 27015  | source |
 | Counter-Strike 2 |  **Source Protocol ( Half-Life 2, etc. )** | 27015  | source |
@@ -139,7 +141,7 @@ Explanation of entries of table:
 | Minecraft: Bedrock Edition<br />Minecraft: Pocket Edition | Minecraft: Pocket/Bedrock Edition | 19132 | minecraftpe |
 | Mordhau | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Mumble [[Req]](#mumble) | Mumble | 64738 | mumble |
-| Nascar Thunder 2004 | Nascar Thunder 2004 |  | |
+| Nascar Thunder 2004 | Nascar Thunder 2004 | | |
 | Necesse | Necesse | 14159 | necesse |
 | NeoTokyo | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | NeverWinter Nights | NeverWinter Nights | | neverwinter |
@@ -148,7 +150,7 @@ Explanation of entries of table:
 | No More Room In Hell | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | Obsidian Conflict | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | Open Transport Tycoon Deluxe | Open Transport Tycoon Deluxe | | openttd |
-| Operation Flashpoint | Operation Flashpoint |  | |
+| Operation Flashpoint | Operation Flashpoint | | |
 | Outlaws of the Old West | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source |
 | PainKiller | PainKiller | 3578 | painkiller |
 | Palworld | Palworld | Q = C | palworld |
@@ -179,25 +181,27 @@ Explanation of entries of table:
 | Satisfactory **[Status only]** | | 15777 | satisfactory |
 | Savage **[LGSL v6]** | Savage | | savage |
 | Savage 2 | Savage 2 | | savage2 |
-| SCUM | SCUM |  | scum |
+| SCUM | SCUM | | scum |
 | Serious Sam: The First Encounter | Serious Sam: The First Encounter | 25601 | |
 | Serious Sam: The Second Encounter | Serious Sam: The Second Encounter | 25601 | |
-| Serious Sam 2 | Serious Sam 2 |  | |
-| Serious Sam: The First Encounter HD | **Source Protocol ( Half-Life 2, etc. )** |  | source |
-| Serious Sam: The Second Encounter HD | **Source Protocol ( Half-Life 2, etc. )** |  | source |
-| Serious Sam 3 | **Source Protocol ( Half-Life 2, etc. )** |   | source |
+| Serious Sam 2 | Serious Sam 2 | | |
+| Serious Sam: The First Encounter HD | **Source Protocol ( Half-Life 2, etc. )** | | source |
+| Serious Sam: The Second Encounter HD | **Source Protocol ( Half-Life 2, etc. )** | | source |
+| Serious Sam 3 | **Source Protocol ( Half-Life 2, etc. )** | | source |
 | Shattered Horizon | Shattered Horizon | | shatteredh |
 | Sonic Robo Blast 2 | Sonic Robo Blast 2 | 5029 | srb2 |
+| Sons Of The Forest | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source |
 | Soldat | Soldat | 23196 | soldat |
 | Soldier of Fortune: Retail | **Unreal Tournament** | Q = C + 1 | ut |
 | Soldier of Fortune 2 | Soldier of Fortune 2 | | sof2 |
+| Soulmask | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 1 | source |
 | Space Engineers | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | Squad | **Source Protocol ( Half-Life 2, etc. )** | 27165 | source |
 | Star Wars: Battlefront | Star Wars: Battlefront | | starwarsbf |
 | Star Wars: Battlefront 2 | Star Wars: Battlefront 2 |  | starwarsbf2 |
 | Star Wars: Republic Commando | Star Wars: Republic Commando | 11138 | starwarsrc |
-| Starbound | Starbound |  | |
-| StarTrek Elite-Force | StarTrek Elite-Force |  | |
+| Starbound | Starbound | | |
+| StarTrek Elite-Force | StarTrek Elite-Force | | |
 | Stationeer | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Sven Co-op | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | halflife |
 | SWAT 4 | SWAT 4 | 10781 | swat4 |
@@ -210,6 +214,7 @@ Explanation of entries of table:
 | Teeworlds | Teeworlds | 8303 | teeworlds |
 | Terraria [[Req]](#terraria) | Terraria | 7878 | terraria |
 | The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
+| The Front | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source |
 | The Ship | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | Treason | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Tribes (Starsiege) **[LGSL v6]** | Tribes (Starsiege) | 7778 | |
@@ -226,7 +231,7 @@ Explanation of entries of table:
 | Vietcong | Vietcong | 15425 | vietcong |
 | Vietcong 2 | Vietcong 2 | 19967 | vietcong2 |
 | Warfork | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
-| Warsow | Warsow |  | |
+| Warsow | Warsow | | |
 | Windward **[Status only]** | Windward | 5127 | windward |
 | Wolfenstein | Wolfenstein | | wolf2009 |
 | Wolfenstein: Enemy Territory | Wolfenstein: Enemy Territory | | wolfet |
