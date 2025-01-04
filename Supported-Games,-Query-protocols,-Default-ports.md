@@ -148,10 +148,11 @@ Explanation of entries of table:
 | NeoTokyo | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | NeverWinter Nights | NeverWinter Nights | | neverwinter |
 | NeverWinter Nights 2 | NeverWinter Nights 2 | | neverwinter2 |
-| Nexuiz | Nexuiz | | nexuiz |
+| Nexuiz | Nexuiz | 26000 | nexuiz |
 | No More Room In Hell | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | Obsidian Conflict | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | Open Transport Tycoon Deluxe | Open Transport Tycoon Deluxe | | openttd |
+| Open Arena | **UrbanTerror** | 27960 | urbanterror |
 | Operation Flashpoint | Operation Flashpoint | | |
 | Outlaws of the Old West | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source |
 | PainKiller | PainKiller | 3578 | painkiller |
@@ -218,7 +219,9 @@ Explanation of entries of table:
 | The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | The Front | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source |
 | The Ship | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
+| Transfusion | **UrbanTerror** | 26000 | urbanterror |
 | Treason | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
+| Tremulous | **UrbanTerror** | 30720 | urbanterror |
 | Tribes (Starsiege) **[LGSL v6]** | Tribes (Starsiege) | 7778 | |
 | Tribes 2 | Tribes 2 | 7778 | tribes2 |
 | Tribes Vengeance | Tribes Vengeance | 7778 | tribesv |
@@ -233,12 +236,13 @@ Explanation of entries of table:
 | Vietcong | Vietcong | 15425 | vietcong |
 | Vietcong 2 | Vietcong 2 | 19967 | vietcong2 |
 | Warfork | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
-| Warsow | Warsow | | |
+| Warsow | Warsow | 44400 | warsow |
 | Windward **[Status only]** | Windward | 5127 | windward |
 | Wolfenstein | Wolfenstein | | wolf2009 |
 | Wolfenstein: Enemy Territory | Wolfenstein: Enemy Territory | | wolfet |
 | Wolfenstein: Return To Castle Wolfenstein | Wolfenstein: Return To Castle Wolfenstein | | wolfrtcw |
 | World of Warcraft **[Status only]** | World of Warcraft | 8085 | wow |
+| Xonotic | **UrbanTerror** | 26000 | urbanterror |
 | Zombie Master 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
 | Zombie Panic! | **Half-life Steam Protocol (CS 1.6, etc)** | 27015 | halflife |
 | Zombie Panic: Source | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
