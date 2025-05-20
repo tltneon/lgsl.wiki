@@ -28,7 +28,7 @@ Explanation of entries of table:
 | Americas Army | Americas Army  | 1717 | aarmy |
 | Americas Army 3 **[zlib] [LGSL v6]** | Americas Army 3 | 39300 | aarmy3 |
 | Arca Sim Racing | Arca Sim Racing | 34297 | arcasimracing |
-| ARK: Survival Ascended | ARK: Survival Ascended | | arkascended |
+| <s>ARK: Survival Ascended</s> <i>Broken</i> | ARK: Survival Ascended | | arkascended |
 | ARK: Survival Evolved | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | ArmA: Armed Assault | ArmA: Armed Assault | | arma |
 | ArmA 2<br />ArmA 2: DayZ Mod | ArmA 2 | | arma2 |
@@ -214,7 +214,7 @@ Explanation of entries of table:
 | Teamspeak | Teamspeak | 51234 | ts |
 | TeamSpeak 3 | TeamSpeak 3 | 10011 | ts3 |
 | TeaSpeak | TeaSpeak | 10101 | ts3 |
-| Teeworlds | Teeworlds | 8303 | teeworlds |
+| Teeworlds<br>DDraceNetwork | Teeworlds | C = Q | teeworlds |
 | Terraria [[Req]](#terraria) | Terraria | 7878 | terraria |
 | The Forest | **Source Protocol ( Half-Life 2, etc. )** | 27016 | source |
 | The Front | **Source Protocol ( Half-Life 2, etc. )** | Q = C + 15 | source |
