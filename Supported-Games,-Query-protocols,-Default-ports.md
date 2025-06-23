@@ -85,7 +85,7 @@ Explanation of entries of table:
 | Double Action: Boogaloo | **Source Protocol ( Half-Life 2, etc. )** |  | source |
 | Duke Nukem Forever | **Unreal Tournament** | Q = C + 1 | ut |
 | ECO | ECO | Q = C + 1 | eco |
-| Enemy Territory: Quake Wars | Enemy Territory: Quake Wars |  | |
+| Enemy Territory: Quake Wars | Enemy Territory: Quake Wars |  | doom3 |
 | Enshrouded | **Source Protocol ( Half-Life 2, etc. )** | | source |
 | Euro Truck Simulator 2 | **Source Protocol ( Half-Life 2, etc. )** | 27015<br />Q = C + 1 | source |
 | Exterminatus | **Source Protocol ( Half-Life 2, etc. )** | 27015 | source |
