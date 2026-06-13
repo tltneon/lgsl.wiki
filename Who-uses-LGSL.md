@@ -58,7 +58,7 @@ https://valek.net.ru/ | v 6.0.0 | v 6.2.1
 http://anarchist-fortress.com/servers/ | v 5.10.3 | v 6.2.1
 https://urbangamers.dk/LGSL/ | v 5.10.3 | v 6.2.1 | e107 version
 ||
-http://synergy.tf/servers/ | v 5.10.2 | v 6.2.1
+https://servers.synergy.tf/ | v 5.10.2 | v 6.2.1
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2 | v 6.2.0
 
 _Sites who removed credits (not shut down) were dropped from this list._
