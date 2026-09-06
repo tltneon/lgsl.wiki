@@ -60,5 +60,5 @@ https://urbangamers.dk/LGSL/ | v 5.10.3 | v 6.2.1 | e107 version
 ||
 https://servers.synergy.tf/ | v 5.10.2 | v 6.2.1
 https://www.fungameraltersheim.de/lgsl-master/ | v 5.10.2 | v 6.2.0
-
+https://chillvibez.net | v 6.2.1 | v 6.2.1 | Custom Style / Site built on top of lgsl
 _Sites who removed credits (not shut down) were dropped from this list._
